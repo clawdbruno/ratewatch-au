@@ -4,9 +4,9 @@
  "title": "Lowest first home buyer home loan rates",
  "h1": "First home buyer home loan rates in Australia",
  "url": "https://clawdbruno.github.io/ratewatch-au/best/first-home-buyer",
- "generated_at": "2027-01-01T07:35:11Z",
+ "generated_at": "2027-01-01T08:41:52Z",
  "checked": "1 Jan 2027",
- "total_products": 116,
+ "total_products": 128,
  "best_rate": 6.34,
  "rows": [
   {
@@ -66,6 +66,17 @@
   },
   {
    "rank": 6,
+   "lender": "Bank of us",
+   "lender_slug": "bank-of-us",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bank-of-us",
+   "product": "FlexiDiscount Home Loan (5% Deposit Scheme)",
+   "rate": 6.59,
+   "comparison": 6.72,
+   "lvr": ">80%-90%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/first-home-buyer"
+  },
+  {
+   "rank": 7,
    "lender": "AMP",
    "lender_slug": "amp",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/amp",
@@ -76,7 +87,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/first-home-buyer"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "lender": "MyState Bank",
    "lender_slug": "mystate-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/mystate-bank",
@@ -87,7 +98,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/first-home-buyer"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "lender": "Bank Australia",
    "lender_slug": "bank-australia",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bank-australia",
@@ -98,7 +109,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/first-home-buyer"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "lender": "Bankwest",
    "lender_slug": "bankwest",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bankwest",
