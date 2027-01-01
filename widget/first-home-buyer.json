@@ -4,9 +4,9 @@
  "title": "Lowest first home buyer home loan rates",
  "h1": "First home buyer home loan rates in Australia",
  "url": "https://clawdbruno.github.io/ratewatch-au/best/first-home-buyer",
- "generated_at": "2027-01-01T19:35:16Z",
+ "generated_at": "2027-01-01T21:35:16Z",
  "checked": "2 Jan 2027",
- "total_products": 193,
+ "total_products": 196,
  "best_rate": 6.24,
  "rows": [
   {
@@ -91,7 +91,7 @@
    "lender": "QBank",
    "lender_slug": "qbank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/qbank",
-   "product": "Classic Offer Deposit Scheme - Single Parents (<=98%)",
+   "product": "Classic Home Loan (Single Parents, 5% Deposit Scheme)",
    "rate": 6.59,
    "comparison": 6.61,
    "lvr": "≤98%",

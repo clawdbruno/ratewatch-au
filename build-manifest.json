@@ -1,21 +1,21 @@
 {
- "built_at": "2027-01-01T19:35:16+00:00",
- "built_at_aedt": "2027-01-02T06:35:16+11:00",
+ "built_at": "2027-01-01T21:35:16+00:00",
+ "built_at_aedt": "2027-01-02T08:35:16+11:00",
  "base_url": "https://clawdbruno.github.io",
  "base_path": "/ratewatch-au",
  "forced_noindex": false,
  "site_dir": "site-pages",
  "counts": {
-  "products": 9794,
+  "products": 9926,
   "lenders_raw_rows": 72,
   "lenders_canonical_with_products": 66,
-  "sources": 59,
+  "sources": 60,
   "rba_observations": 57963,
   "changes_rows_90d": 0,
   "categories": 16,
   "categories_indexable": 15,
   "lender_pages": 66,
-  "lender_pages_indexable": 56,
+  "lender_pages_indexable": 57,
   "html_pages": 166,
   "widget_categories": 15,
   "rba_decision_pages": 24,
@@ -72,7 +72,7 @@
    "label": "January 2027",
    "current": true,
    "snapshot_date": "2 Jan 2027",
-   "n_products": 9794
+   "n_products": 9926
   },
   {
    "ym": "2026-12",
@@ -391,91 +391,91 @@
  "categories": [
   {
    "slug": "variable-owner-occupier",
-   "n": 1083,
+   "n": 1121,
    "best_rate": 5.99,
    "indexable": true,
    "snapshot_n": 236
   },
   {
    "slug": "fixed-rate",
-   "n": 1980,
+   "n": 1987,
    "best_rate": 6.14,
    "indexable": true,
    "snapshot_n": 476
   },
   {
    "slug": "fixed-1-year",
-   "n": 342,
+   "n": 343,
    "best_rate": 6.34,
    "indexable": true,
    "snapshot_n": 101
   },
   {
    "slug": "fixed-2-year",
-   "n": 404,
+   "n": 405,
    "best_rate": 6.29,
    "indexable": true,
    "snapshot_n": 91
   },
   {
    "slug": "fixed-3-year",
-   "n": 418,
+   "n": 421,
    "best_rate": 6.14,
    "indexable": true,
    "snapshot_n": 99
   },
   {
    "slug": "fixed-4-year",
-   "n": 275,
+   "n": 276,
    "best_rate": 6.29,
    "indexable": true,
    "snapshot_n": 91
   },
   {
    "slug": "fixed-5-year",
-   "n": 401,
+   "n": 402,
    "best_rate": 6.29,
    "indexable": true,
    "snapshot_n": 94
   },
   {
    "slug": "investor-variable",
-   "n": 921,
+   "n": 956,
    "best_rate": 6.49,
    "indexable": true,
    "snapshot_n": 137
   },
   {
    "slug": "investor-fixed-3-year",
-   "n": 361,
+   "n": 362,
    "best_rate": 6.32,
    "indexable": true,
    "snapshot_n": 74
   },
   {
    "slug": "interest-only",
-   "n": 4095,
+   "n": 4142,
    "best_rate": 6.34,
    "indexable": true,
    "snapshot_n": 816
   },
   {
    "slug": "offset",
-   "n": 3629,
+   "n": 3719,
    "best_rate": 6.24,
    "indexable": true,
    "snapshot_n": 547
   },
   {
    "slug": "no-annual-fee",
-   "n": 2649,
+   "n": 2674,
    "best_rate": 5.99,
    "indexable": true,
    "snapshot_n": 207
   },
   {
    "slug": "high-lvr",
-   "n": 3017,
+   "n": 3045,
    "best_rate": 6.29,
    "indexable": true,
    "snapshot_n": 505
@@ -496,7 +496,7 @@
   },
   {
    "slug": "first-home-buyer",
-   "n": 193,
+   "n": 196,
    "best_rate": 6.24,
    "indexable": true,
    "snapshot_n": 115
@@ -595,7 +595,7 @@
    "slug": "bank-of-melbourne",
    "name": "Bank of Melbourne",
    "kind": "bank",
-   "n": 315,
+   "n": 332,
    "indexable": true,
    "aliases": []
   },
@@ -861,7 +861,7 @@
    "slug": "pepper-money",
    "name": "Pepper Money",
    "kind": "non_bank",
-   "n": 1849,
+   "n": 1929,
    "indexable": true,
    "aliases": []
   },
@@ -877,8 +877,8 @@
    "slug": "qbank",
    "name": "QBank",
    "kind": "bank",
-   "n": 2,
-   "indexable": false,
+   "n": 37,
+   "indexable": true,
    "aliases": []
   },
   {
@@ -1043,7 +1043,7 @@
   {
    "path": "/",
    "file": "index.html",
-   "title": "Australian mortgage rates: 9,794 loans, 66 lenders",
+   "title": "Australian mortgage rates: 9,926 loans, 66 lenders",
    "title_len": 50,
    "desc_len": 147,
    "gate_indexable": true,
@@ -1923,11 +1923,11 @@
   {
    "path": "/lenders/qbank",
    "file": "lenders/qbank.html",
-   "title": "QBank home loan rates from 6.59% | RateWatch AU",
+   "title": "QBank home loan rates from 6.49% | RateWatch AU",
    "title_len": 47,
-   "desc_len": 149,
-   "gate_indexable": false,
-   "noindex": true,
+   "desc_len": 150,
+   "gate_indexable": true,
+   "noindex": false,
    "lastmod": "2027-01-02"
   },
   {
@@ -2613,7 +2613,7 @@
   "/best/investor": "/best/investor-variable"
  },
  "sitemap": {
-  "count": 142,
+  "count": 143,
   "urls": [
    "https://clawdbruno.github.io/ratewatch-au/",
    "https://clawdbruno.github.io/ratewatch-au/lenders",
@@ -2695,6 +2695,7 @@
    "https://clawdbruno.github.io/ratewatch-au/lenders/people-first-bank",
    "https://clawdbruno.github.io/ratewatch-au/lenders/pepper-money",
    "https://clawdbruno.github.io/ratewatch-au/lenders/police-bank",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/qbank",
    "https://clawdbruno.github.io/ratewatch-au/lenders/qudos-bank",
    "https://clawdbruno.github.io/ratewatch-au/lenders/reduce",
    "https://clawdbruno.github.io/ratewatch-au/lenders/regional-australia-bank",
@@ -2760,7 +2761,7 @@
   ]
  },
  "validation": {
-  "links_checked": 13863,
+  "links_checked": 13944,
   "errors": []
  },
  "warnings": []
