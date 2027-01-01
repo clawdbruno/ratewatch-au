@@ -1,21 +1,21 @@
 {
- "built_at": "2027-01-01T09:35:09+00:00",
- "built_at_aedt": "2027-01-01T20:35:09+11:00",
+ "built_at": "2027-01-01T11:35:15+00:00",
+ "built_at_aedt": "2027-01-01T22:35:15+11:00",
  "base_url": "https://clawdbruno.github.io",
  "base_path": "/ratewatch-au",
  "forced_noindex": false,
  "site_dir": "site-pages",
  "counts": {
-  "products": 7100,
+  "products": 7431,
   "lenders_raw_rows": 72,
   "lenders_canonical_with_products": 66,
-  "sources": 47,
+  "sources": 49,
   "rba_observations": 57963,
   "changes_rows_90d": 0,
   "categories": 16,
   "categories_indexable": 15,
   "lender_pages": 66,
-  "lender_pages_indexable": 50,
+  "lender_pages_indexable": 51,
   "html_pages": 166,
   "widget_categories": 15,
   "rba_decision_pages": 24,
@@ -72,7 +72,7 @@
    "label": "January 2027",
    "current": true,
    "snapshot_date": "1 Jan 2027",
-   "n_products": 7100
+   "n_products": 7431
   },
   {
    "ym": "2026-12",
@@ -86,7 +86,7 @@
   "version": "0.1",
   "script": "https://clawdbruno.github.io/ratewatch-au/widget.js",
   "script_bytes": 10030,
-  "payload_bytes": 64309,
+  "payload_bytes": 64032,
   "default_category": "variable-owner-occupier",
   "top_n": 10,
   "dedupe": "one row per lender (best rate; official lender row wins ties)",
@@ -391,98 +391,98 @@
  "categories": [
   {
    "slug": "variable-owner-occupier",
-   "n": 774,
+   "n": 831,
    "best_rate": 5.99,
    "indexable": true,
    "snapshot_n": 236
   },
   {
    "slug": "fixed-rate",
-   "n": 1460,
+   "n": 1528,
    "best_rate": 6.24,
    "indexable": true,
    "snapshot_n": 476
   },
   {
    "slug": "fixed-1-year",
-   "n": 304,
+   "n": 318,
    "best_rate": 6.34,
    "indexable": true,
    "snapshot_n": 101
   },
   {
    "slug": "fixed-2-year",
-   "n": 298,
+   "n": 312,
    "best_rate": 6.29,
    "indexable": true,
    "snapshot_n": 91
   },
   {
    "slug": "fixed-3-year",
-   "n": 312,
+   "n": 326,
    "best_rate": 6.24,
    "indexable": true,
    "snapshot_n": 99
   },
   {
    "slug": "fixed-4-year",
-   "n": 243,
+   "n": 255,
    "best_rate": 6.29,
    "indexable": true,
    "snapshot_n": 91
   },
   {
    "slug": "fixed-5-year",
-   "n": 299,
+   "n": 313,
    "best_rate": 6.29,
    "indexable": true,
    "snapshot_n": 94
   },
   {
    "slug": "investor-variable",
-   "n": 660,
+   "n": 710,
    "best_rate": 6.49,
    "indexable": true,
    "snapshot_n": 137
   },
   {
    "slug": "investor-fixed-3-year",
-   "n": 261,
+   "n": 266,
    "best_rate": 6.39,
    "indexable": true,
    "snapshot_n": 74
   },
   {
    "slug": "interest-only",
-   "n": 2983,
+   "n": 3104,
    "best_rate": 6.34,
    "indexable": true,
    "snapshot_n": 816
   },
   {
    "slug": "offset",
-   "n": 2574,
+   "n": 2761,
    "best_rate": 6.24,
    "indexable": true,
    "snapshot_n": 547
   },
   {
    "slug": "no-annual-fee",
-   "n": 2126,
+   "n": 2262,
    "best_rate": 5.99,
    "indexable": true,
    "snapshot_n": 207
   },
   {
    "slug": "high-lvr",
-   "n": 2275,
+   "n": 2402,
    "best_rate": 6.34,
    "indexable": true,
    "snapshot_n": 505
   },
   {
    "slug": "big-four-bank-rates",
-   "n": 246,
+   "n": 251,
    "best_rate": 6.39,
    "indexable": true,
    "snapshot_n": 133
@@ -496,8 +496,8 @@
   },
   {
    "slug": "first-home-buyer",
-   "n": 154,
-   "best_rate": 6.34,
+   "n": 176,
+   "best_rate": 6.24,
    "indexable": true,
    "snapshot_n": 115
   }
@@ -515,7 +515,7 @@
    "slug": "amp",
    "name": "AMP",
    "kind": "bank",
-   "n": 278,
+   "n": 302,
    "indexable": true,
    "aliases": []
   },
@@ -757,7 +757,7 @@
    "slug": "horizon-bank",
    "name": "Horizon Bank",
    "kind": "bank",
-   "n": 3,
+   "n": 43,
    "indexable": true,
    "aliases": []
   },
@@ -765,8 +765,8 @@
    "slug": "hume-bank",
    "name": "Hume Bank",
    "kind": "bank",
-   "n": 1,
-   "indexable": false,
+   "n": 119,
+   "indexable": true,
    "aliases": []
   },
   {
@@ -797,7 +797,7 @@
    "slug": "me-bank",
    "name": "ME Bank",
    "kind": "bank",
-   "n": 482,
+   "n": 494,
    "indexable": true,
    "aliases": []
   },
@@ -861,7 +861,7 @@
    "slug": "pepper-money",
    "name": "Pepper Money",
    "kind": "non_bank",
-   "n": 266,
+   "n": 292,
    "indexable": true,
    "aliases": []
   },
@@ -919,7 +919,7 @@
    "slug": "st-george",
    "name": "St.George Bank",
    "kind": "bank",
-   "n": 156,
+   "n": 254,
    "indexable": true,
    "aliases": []
   },
@@ -1018,7 +1018,7 @@
    "slug": "westpac",
    "name": "Westpac",
    "kind": "big4",
-   "n": 351,
+   "n": 364,
    "indexable": true,
    "aliases": []
   },
@@ -1043,7 +1043,7 @@
   {
    "path": "/",
    "file": "index.html",
-   "title": "Australian mortgage rates: 7,100 loans, 66 lenders",
+   "title": "Australian mortgage rates: 7,431 loans, 66 lenders",
    "title_len": 50,
    "desc_len": 147,
    "gate_indexable": true,
@@ -1773,9 +1773,9 @@
   {
    "path": "/lenders/horizon-bank",
    "file": "lenders/horizon-bank.html",
-   "title": "Horizon Bank home loan rates from 6.34% | RateWatch AU",
+   "title": "Horizon Bank home loan rates from 6.24% | RateWatch AU",
    "title_len": 54,
-   "desc_len": 140,
+   "desc_len": 141,
    "gate_indexable": true,
    "noindex": false,
    "lastmod": "2027-01-01"
@@ -1783,11 +1783,11 @@
   {
    "path": "/lenders/hume-bank",
    "file": "lenders/hume-bank.html",
-   "title": "Hume Bank home loan rates from 7.09% | RateWatch AU",
+   "title": "Hume Bank home loan rates from 6.49% | RateWatch AU",
    "title_len": 51,
-   "desc_len": 153,
-   "gate_indexable": false,
-   "noindex": true,
+   "desc_len": 155,
+   "gate_indexable": true,
+   "noindex": false,
    "lastmod": "2027-01-01"
   },
   {
@@ -1973,7 +1973,7 @@
   {
    "path": "/lenders/st-george",
    "file": "lenders/st-george.html",
-   "title": "St.George Bank home loan rates from 6.74% | RateWatch AU",
+   "title": "St.George Bank home loan rates from 6.68% | RateWatch AU",
    "title_len": 56,
    "desc_len": 144,
    "gate_indexable": true,
@@ -2273,7 +2273,7 @@
   {
    "path": "/best/first-home-buyer",
    "file": "best/first-home-buyer.html",
-   "title": "Lowest first home buyer home loan rates: 6.34%",
+   "title": "Lowest first home buyer home loan rates: 6.24%",
    "title_len": 46,
    "desc_len": 150,
    "gate_indexable": true,
@@ -2613,7 +2613,7 @@
   "/best/investor": "/best/investor-variable"
  },
  "sitemap": {
-  "count": 136,
+  "count": 137,
   "urls": [
    "https://clawdbruno.github.io/ratewatch-au/",
    "https://clawdbruno.github.io/ratewatch-au/lenders",
@@ -2681,6 +2681,7 @@
    "https://clawdbruno.github.io/ratewatch-au/lenders/heritage-bank",
    "https://clawdbruno.github.io/ratewatch-au/lenders/homestar-finance",
    "https://clawdbruno.github.io/ratewatch-au/lenders/horizon-bank",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/hume-bank",
    "https://clawdbruno.github.io/ratewatch-au/lenders/imb",
    "https://clawdbruno.github.io/ratewatch-au/lenders/ing",
    "https://clawdbruno.github.io/ratewatch-au/lenders/me-bank",
@@ -2754,7 +2755,7 @@
   ]
  },
  "validation": {
-  "links_checked": 12847,
+  "links_checked": 13096,
   "errors": []
  },
  "warnings": []

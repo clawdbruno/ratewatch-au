@@ -4,13 +4,24 @@
  "title": "Lowest offset home loan rates",
  "h1": "Lowest home loan rates with an offset account",
  "url": "https://clawdbruno.github.io/ratewatch-au/best/offset",
- "generated_at": "2027-01-01T09:35:09Z",
+ "generated_at": "2027-01-01T11:35:15Z",
  "checked": "1 Jan 2027",
- "total_products": 2574,
+ "total_products": 2761,
  "best_rate": 6.24,
  "rows": [
   {
    "rank": 1,
+   "lender": "Horizon Bank",
+   "lender_slug": "horizon-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/horizon-bank",
+   "product": "First Home Buyer Loan",
+   "rate": 6.24,
+   "comparison": 6.25,
+   "lvr": "≤70%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/offset"
+  },
+  {
+   "rank": 2,
    "lender": "Unity Bank",
    "lender_slug": "unity-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/unity-bank",
@@ -21,7 +32,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/offset"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "lender": "Macquarie Bank",
    "lender_slug": "macquarie",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/macquarie",
@@ -32,7 +43,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/offset"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "lender": "Police Bank",
    "lender_slug": "police-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/police-bank",
@@ -40,17 +51,6 @@
    "rate": 6.34,
    "comparison": 6.41,
    "lvr": ">80%-98%",
-   "url": "https://clawdbruno.github.io/ratewatch-au/best/offset"
-  },
-  {
-   "rank": 4,
-   "lender": "Horizon Bank",
-   "lender_slug": "horizon-bank",
-   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/horizon-bank",
-   "product": "Horizon Bank Fixed Rate Home Loan",
-   "rate": 6.34,
-   "comparison": 7.02,
-   "lvr": "≤70%",
    "url": "https://clawdbruno.github.io/ratewatch-au/best/offset"
   },
   {

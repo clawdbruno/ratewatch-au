@@ -4,9 +4,9 @@
  "title": "Lowest interest-only home loan rates",
  "h1": "Lowest interest-only home loan rates in Australia",
  "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only",
- "generated_at": "2027-01-01T09:35:09Z",
+ "generated_at": "2027-01-01T11:35:15Z",
  "checked": "1 Jan 2027",
- "total_products": 2983,
+ "total_products": 3104,
  "best_rate": 6.34,
  "rows": [
   {
@@ -22,6 +22,17 @@
   },
   {
    "rank": 2,
+   "lender": "Horizon Bank",
+   "lender_slug": "horizon-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/horizon-bank",
+   "product": "First Home Buyer Loan",
+   "rate": 6.44,
+   "comparison": 6.45,
+   "lvr": "≤70%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
+  },
+  {
+   "rank": 3,
    "lender": "BankVic",
    "lender_slug": "bankvic",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bankvic",
@@ -32,7 +43,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "lender": "ING",
    "lender_slug": "ing",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/ing",
@@ -43,7 +54,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "lender": "ME Bank",
    "lender_slug": "me-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/me-bank",
@@ -54,7 +65,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "lender": "Bank Orange",
    "lender_slug": "bank-orange",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bank-orange",
@@ -65,7 +76,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "lender": "NAB",
    "lender_slug": "nab",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/nab",
@@ -76,7 +87,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "lender": "AFG Home Loans - Alpha",
    "lender_slug": "afg-home-loans-alpha",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/afg-home-loans-alpha",
@@ -87,7 +98,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "lender": "Bendigo Bank",
    "lender_slug": "bendigo-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bendigo-bank",
@@ -98,7 +109,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "lender": "Macquarie Bank",
    "lender_slug": "macquarie",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/macquarie",
@@ -106,17 +117,6 @@
    "rate": 6.59,
    "comparison": 6.79,
    "lvr": "≤70%",
-   "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
-  },
-  {
-   "rank": 10,
-   "lender": "UBank",
-   "lender_slug": "ubank",
-   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/ubank",
-   "product": "Flex Fixed Rate Home Loan (3yr fixed)",
-   "rate": 6.59,
-   "comparison": 6.82,
-   "lvr": "≤60%",
    "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
   }
  ],

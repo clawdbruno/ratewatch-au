@@ -4,9 +4,9 @@
  "title": "Lowest low-deposit home loan rates",
  "h1": "Lowest home loan rates for 80%+ LVR (small deposit)",
  "url": "https://clawdbruno.github.io/ratewatch-au/best/high-lvr",
- "generated_at": "2027-01-01T09:35:09Z",
+ "generated_at": "2027-01-01T11:35:15Z",
  "checked": "1 Jan 2027",
- "total_products": 2275,
+ "total_products": 2402,
  "best_rate": 6.34,
  "rows": [
   {
@@ -55,6 +55,17 @@
   },
   {
    "rank": 5,
+   "lender": "Horizon Bank",
+   "lender_slug": "horizon-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/horizon-bank",
+   "product": "First Home Buyer Loan",
+   "rate": 6.39,
+   "comparison": 6.4,
+   "lvr": ">70%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/high-lvr"
+  },
+  {
+   "rank": 6,
    "lender": "loans.com.au",
    "lender_slug": "loans-com-au",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/loans-com-au",
@@ -65,7 +76,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/high-lvr"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "lender": "Unity Bank",
    "lender_slug": "unity-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/unity-bank",
@@ -76,7 +87,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/high-lvr"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "lender": "Up",
    "lender_slug": "up",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/up",
@@ -87,35 +98,24 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/high-lvr"
   },
   {
-   "rank": 8,
+   "rank": 9,
+   "lender": "Hume Bank",
+   "lender_slug": "hume-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/hume-bank",
+   "product": "liteBlue Variable Rate Home Loan (First Home Buyer)",
+   "rate": 6.49,
+   "comparison": 6.5,
+   "lvr": "≤98%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/high-lvr"
+  },
+  {
+   "rank": 10,
    "lender": "IMB",
    "lender_slug": "imb",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/imb",
    "product": "Fixed Rate Home Loan (3yr fixed)",
    "rate": 6.49,
    "comparison": 6.74,
-   "lvr": "≤95%",
-   "url": "https://clawdbruno.github.io/ratewatch-au/best/high-lvr"
-  },
-  {
-   "rank": 9,
-   "lender": "Beyond Bank Australia",
-   "lender_slug": "beyond-bank",
-   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/beyond-bank",
-   "product": "First Home Buyer Package Fixed Rate Home Loan (5% Deposit Scheme) (3yr fixed)",
-   "rate": 6.49,
-   "comparison": 7.29,
-   "lvr": "≤95%",
-   "url": "https://clawdbruno.github.io/ratewatch-au/best/high-lvr"
-  },
-  {
-   "rank": 10,
-   "lender": "Commonwealth Bank",
-   "lender_slug": "commonwealth-bank",
-   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/commonwealth-bank",
-   "product": "Fixed Rate with Wealth Package (Owner Occupier, Principal and Interest, max lvr 95%) (1 year)",
-   "rate": 6.49,
-   "comparison": 8.28,
    "lvr": "≤95%",
    "url": "https://clawdbruno.github.io/ratewatch-au/best/high-lvr"
   }

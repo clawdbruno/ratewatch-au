@@ -4,13 +4,24 @@
  "title": "Lowest investor variable home loan rates",
  "h1": "Lowest investor variable home loan rates in Australia",
  "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable",
- "generated_at": "2027-01-01T09:35:09Z",
+ "generated_at": "2027-01-01T11:35:15Z",
  "checked": "1 Jan 2027",
- "total_products": 660,
+ "total_products": 710,
  "best_rate": 6.49,
  "rows": [
   {
    "rank": 1,
+   "lender": "Horizon Bank",
+   "lender_slug": "horizon-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/horizon-bank",
+   "product": "Investment First Home Buyer Loan",
+   "rate": 6.49,
+   "comparison": 6.5,
+   "lvr": "≤70%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable"
+  },
+  {
+   "rank": 2,
    "lender": "Virgin Money",
    "lender_slug": "virgin-money",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/virgin-money",
@@ -21,7 +32,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "lender": "Unloan",
    "lender_slug": "unloan",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/unloan",
@@ -32,7 +43,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "lender": "Bank Australia",
    "lender_slug": "bank-australia",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bank-australia",
@@ -43,7 +54,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "lender": "Tiimely Home",
    "lender_slug": "tiimely-home",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/tiimely-home",
@@ -54,7 +65,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "lender": "ING",
    "lender_slug": "ing",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/ing",
@@ -65,7 +76,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "lender": "AMP",
    "lender_slug": "amp",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/amp",
@@ -76,7 +87,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "lender": "Bank First",
    "lender_slug": "bank-first",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bank-first",
@@ -87,7 +98,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "lender": "Bendigo Bank",
    "lender_slug": "bendigo-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bendigo-bank",
@@ -98,7 +109,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "lender": "Up",
    "lender_slug": "up",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/up",
@@ -106,17 +117,6 @@
    "rate": 6.6,
    "comparison": 6.6,
    "lvr": null,
-   "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable"
-  },
-  {
-   "rank": 10,
-   "lender": "Unity Bank",
-   "lender_slug": "unity-bank",
-   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/unity-bank",
-   "product": "Momentum Home Loan (Investor)",
-   "rate": 6.6,
-   "comparison": 6.65,
-   "lvr": "≤60%",
    "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable"
   }
  ],
