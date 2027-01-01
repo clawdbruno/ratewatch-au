@@ -4,9 +4,9 @@
  "title": "Lowest interest-only home loan rates",
  "h1": "Lowest interest-only home loan rates in Australia",
  "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only",
- "generated_at": "2027-01-01T08:41:52Z",
+ "generated_at": "2027-01-01T09:35:09Z",
  "checked": "1 Jan 2027",
- "total_products": 2127,
+ "total_products": 2983,
  "best_rate": 6.34,
  "rows": [
   {
@@ -33,6 +33,28 @@
   },
   {
    "rank": 3,
+   "lender": "ING",
+   "lender_slug": "ing",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/ing",
+   "product": "1 Year Fixed >$150k <70% LVR Owner Occupied IO",
+   "rate": 6.49,
+   "comparison": 6.57,
+   "lvr": "≤70%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
+  },
+  {
+   "rank": 4,
+   "lender": "ME Bank",
+   "lender_slug": "me-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/me-bank",
+   "product": "EconoME 1 Year Fixed Owner Occupied <60% LVR IO",
+   "rate": 6.54,
+   "comparison": 6.63,
+   "lvr": "≤60%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
+  },
+  {
+   "rank": 5,
    "lender": "Bank Orange",
    "lender_slug": "bank-orange",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bank-orange",
@@ -43,7 +65,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
   },
   {
-   "rank": 4,
+   "rank": 6,
    "lender": "NAB",
    "lender_slug": "nab",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/nab",
@@ -54,7 +76,18 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
   },
   {
-   "rank": 5,
+   "rank": 7,
+   "lender": "AFG Home Loans - Alpha",
+   "lender_slug": "afg-home-loans-alpha",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/afg-home-loans-alpha",
+   "product": "Basic Home Loan 1 Year Fixed <50% LVR Owner Occupied IO",
+   "rate": 6.59,
+   "comparison": 6.67,
+   "lvr": "≤50%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
+  },
+  {
+   "rank": 8,
    "lender": "Bendigo Bank",
    "lender_slug": "bendigo-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bendigo-bank",
@@ -65,7 +98,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
   },
   {
-   "rank": 6,
+   "rank": 9,
    "lender": "Macquarie Bank",
    "lender_slug": "macquarie",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/macquarie",
@@ -76,46 +109,13 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
   },
   {
-   "rank": 7,
+   "rank": 10,
    "lender": "UBank",
    "lender_slug": "ubank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/ubank",
    "product": "Flex Fixed Rate Home Loan (3yr fixed)",
    "rate": 6.59,
    "comparison": 6.82,
-   "lvr": "≤60%",
-   "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
-  },
-  {
-   "rank": 8,
-   "lender": "Commonwealth Bank",
-   "lender_slug": "commonwealth-bank",
-   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/commonwealth-bank",
-   "product": "Digi Home Loan (Owner Occupier, Interest Only, max lvr 80%)",
-   "rate": 6.63,
-   "comparison": 6.47,
-   "lvr": "≤80%",
-   "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
-  },
-  {
-   "rank": 9,
-   "lender": "Teachers Mutual Bank",
-   "lender_slug": "teachers-mutual-bank",
-   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/teachers-mutual-bank",
-   "product": "Your Way Plus Home Loan (1yr fixed)",
-   "rate": 6.64,
-   "comparison": 6.75,
-   "lvr": "≤60%",
-   "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
-  },
-  {
-   "rank": 10,
-   "lender": "UniBank",
-   "lender_slug": "unibank",
-   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/unibank",
-   "product": "Your Way Plus Home Loan (1yr fixed)",
-   "rate": 6.64,
-   "comparison": 6.75,
    "lvr": "≤60%",
    "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
   }
