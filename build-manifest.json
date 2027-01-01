@@ -1,21 +1,21 @@
 {
- "built_at": "2027-01-01T22:09:52+00:00",
- "built_at_aedt": "2027-01-02T09:09:52+11:00",
+ "built_at": "2027-01-01T23:35:16+00:00",
+ "built_at_aedt": "2027-01-02T10:35:16+11:00",
  "base_url": "https://clawdbruno.github.io",
  "base_path": "/ratewatch-au",
  "forced_noindex": false,
  "site_dir": "site-pages",
  "counts": {
-  "products": 9995,
+  "products": 10227,
   "lenders_raw_rows": 72,
   "lenders_canonical_with_products": 66,
-  "sources": 61,
+  "sources": 62,
   "rba_observations": 57963,
   "changes_rows_90d": 0,
   "categories": 16,
   "categories_indexable": 15,
   "lender_pages": 66,
-  "lender_pages_indexable": 58,
+  "lender_pages_indexable": 59,
   "html_pages": 166,
   "widget_categories": 15,
   "rba_decision_pages": 24,
@@ -72,7 +72,7 @@
    "label": "January 2027",
    "current": true,
    "snapshot_date": "2 Jan 2027",
-   "n_products": 9995
+   "n_products": 10227
   },
   {
    "ym": "2026-12",
@@ -86,7 +86,7 @@
   "version": "0.1",
   "script": "https://clawdbruno.github.io/ratewatch-au/widget.js",
   "script_bytes": 10030,
-  "payload_bytes": 64249,
+  "payload_bytes": 64271,
   "default_category": "variable-owner-occupier",
   "top_n": 10,
   "dedupe": "one row per lender (best rate; official lender row wins ties)",
@@ -391,91 +391,91 @@
  "categories": [
   {
    "slug": "variable-owner-occupier",
-   "n": 1123,
+   "n": 1137,
    "best_rate": 6.24,
    "indexable": true,
    "snapshot_n": 236
   },
   {
    "slug": "fixed-rate",
-   "n": 1997,
+   "n": 2042,
    "best_rate": 6.14,
    "indexable": true,
    "snapshot_n": 476
   },
   {
    "slug": "fixed-1-year",
-   "n": 346,
+   "n": 355,
    "best_rate": 6.34,
    "indexable": true,
    "snapshot_n": 101
   },
   {
    "slug": "fixed-2-year",
-   "n": 409,
+   "n": 418,
    "best_rate": 6.29,
    "indexable": true,
    "snapshot_n": 91
   },
   {
    "slug": "fixed-3-year",
-   "n": 424,
+   "n": 433,
    "best_rate": 6.14,
    "indexable": true,
    "snapshot_n": 99
   },
   {
    "slug": "fixed-4-year",
-   "n": 276,
+   "n": 285,
    "best_rate": 6.29,
    "indexable": true,
    "snapshot_n": 91
   },
   {
    "slug": "fixed-5-year",
-   "n": 402,
+   "n": 411,
    "best_rate": 6.29,
    "indexable": true,
    "snapshot_n": 94
   },
   {
    "slug": "investor-variable",
-   "n": 964,
+   "n": 977,
    "best_rate": 6.49,
    "indexable": true,
    "snapshot_n": 137
   },
   {
    "slug": "investor-fixed-3-year",
-   "n": 366,
+   "n": 375,
    "best_rate": 6.32,
    "indexable": true,
    "snapshot_n": 74
   },
   {
    "slug": "interest-only",
-   "n": 4179,
+   "n": 4294,
    "best_rate": 6.34,
    "indexable": true,
    "snapshot_n": 816
   },
   {
    "slug": "offset",
-   "n": 3732,
+   "n": 3852,
    "best_rate": 6.24,
    "indexable": true,
    "snapshot_n": 547
   },
   {
    "slug": "no-annual-fee",
-   "n": 2746,
+   "n": 2841,
    "best_rate": 6.14,
    "indexable": true,
    "snapshot_n": 207
   },
   {
    "slug": "high-lvr",
-   "n": 3042,
+   "n": 3071,
    "best_rate": 6.29,
    "indexable": true,
    "snapshot_n": 505
@@ -595,7 +595,7 @@
    "slug": "bank-of-melbourne",
    "name": "Bank of Melbourne",
    "kind": "bank",
-   "n": 332,
+   "n": 349,
    "indexable": true,
    "aliases": []
   },
@@ -951,8 +951,8 @@
    "slug": "tiimely-home",
    "name": "Tiimely Home",
    "kind": "non_bank",
-   "n": 2,
-   "indexable": false,
+   "n": 217,
+   "indexable": true,
    "aliases": []
   },
   {
@@ -1043,9 +1043,9 @@
   {
    "path": "/",
    "file": "index.html",
-   "title": "Australian mortgage rates: 9,995 loans, 66 lenders",
-   "title_len": 50,
-   "desc_len": 147,
+   "title": "Australian mortgage rates: 10,227 loans, 66 lenders",
+   "title_len": 51,
+   "desc_len": 148,
    "gate_indexable": true,
    "noindex": false,
    "lastmod": "2027-01-02"
@@ -2013,11 +2013,11 @@
   {
    "path": "/lenders/tiimely-home",
    "file": "lenders/tiimely-home.html",
-   "title": "Tiimely Home home loan rates from 6.59% | RateWatch AU",
+   "title": "Tiimely Home home loan rates from 6.45% | RateWatch AU",
    "title_len": 54,
-   "desc_len": 140,
-   "gate_indexable": false,
-   "noindex": true,
+   "desc_len": 142,
+   "gate_indexable": true,
+   "noindex": false,
    "lastmod": "2027-01-02"
   },
   {
@@ -2613,7 +2613,7 @@
   "/best/investor": "/best/investor-variable"
  },
  "sitemap": {
-  "count": 144,
+  "count": 145,
   "urls": [
    "https://clawdbruno.github.io/ratewatch-au/",
    "https://clawdbruno.github.io/ratewatch-au/lenders",
@@ -2704,6 +2704,7 @@
    "https://clawdbruno.github.io/ratewatch-au/lenders/summerland-bank",
    "https://clawdbruno.github.io/ratewatch-au/lenders/teachers-mutual-bank",
    "https://clawdbruno.github.io/ratewatch-au/lenders/the-capricornian",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/tiimely-home",
    "https://clawdbruno.github.io/ratewatch-au/lenders/ubank",
    "https://clawdbruno.github.io/ratewatch-au/lenders/unibank",
    "https://clawdbruno.github.io/ratewatch-au/lenders/unity-bank",
@@ -2762,7 +2763,7 @@
   ]
  },
  "validation": {
-  "links_checked": 14074,
+  "links_checked": 14203,
   "errors": []
  },
  "warnings": []
