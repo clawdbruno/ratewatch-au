@@ -1,15 +1,15 @@
 {
- "built_at": "2027-01-01T15:35:16+00:00",
- "built_at_aedt": "2027-01-02T02:35:16+11:00",
+ "built_at": "2027-01-01T17:35:16+00:00",
+ "built_at_aedt": "2027-01-02T04:35:16+11:00",
  "base_url": "https://clawdbruno.github.io",
  "base_path": "/ratewatch-au",
  "forced_noindex": false,
  "site_dir": "site-pages",
  "counts": {
-  "products": 7755,
+  "products": 7803,
   "lenders_raw_rows": 72,
   "lenders_canonical_with_products": 66,
-  "sources": 53,
+  "sources": 54,
   "rba_observations": 57963,
   "changes_rows_90d": 0,
   "categories": 16,
@@ -72,7 +72,7 @@
    "label": "January 2027",
    "current": true,
    "snapshot_date": "2 Jan 2027",
-   "n_products": 7755
+   "n_products": 7803
   },
   {
    "ym": "2026-12",
@@ -86,7 +86,7 @@
   "version": "0.1",
   "script": "https://clawdbruno.github.io/ratewatch-au/widget.js",
   "script_bytes": 10030,
-  "payload_bytes": 64320,
+  "payload_bytes": 64302,
   "default_category": "variable-owner-occupier",
   "top_n": 10,
   "dedupe": "one row per lender (best rate; official lender row wins ties)",
@@ -391,7 +391,7 @@
  "categories": [
   {
    "slug": "variable-owner-occupier",
-   "n": 890,
+   "n": 904,
    "best_rate": 5.99,
    "indexable": true,
    "snapshot_n": 236
@@ -440,7 +440,7 @@
   },
   {
    "slug": "investor-variable",
-   "n": 752,
+   "n": 775,
    "best_rate": 6.49,
    "indexable": true,
    "snapshot_n": 137
@@ -454,35 +454,35 @@
   },
   {
    "slug": "interest-only",
-   "n": 3249,
+   "n": 3260,
    "best_rate": 6.34,
    "indexable": true,
    "snapshot_n": 816
   },
   {
    "slug": "offset",
-   "n": 2874,
+   "n": 2895,
    "best_rate": 6.24,
    "indexable": true,
    "snapshot_n": 547
   },
   {
    "slug": "no-annual-fee",
-   "n": 2380,
+   "n": 2400,
    "best_rate": 5.99,
    "indexable": true,
    "snapshot_n": 207
   },
   {
    "slug": "high-lvr",
-   "n": 2510,
+   "n": 2521,
    "best_rate": 6.29,
    "indexable": true,
    "snapshot_n": 505
   },
   {
    "slug": "big-four-bank-rates",
-   "n": 258,
+   "n": 260,
    "best_rate": 6.39,
    "indexable": true,
    "snapshot_n": 133
@@ -829,7 +829,7 @@
    "slug": "nab",
    "name": "NAB",
    "kind": "big4",
-   "n": 328,
+   "n": 336,
    "indexable": true,
    "aliases": []
   },
@@ -893,7 +893,7 @@
    "slug": "reduce",
    "name": "Reduce",
    "kind": "non_bank",
-   "n": 4,
+   "n": 27,
    "indexable": true,
    "aliases": [
     "reduce-home-loans"
@@ -919,7 +919,7 @@
    "slug": "st-george",
    "name": "St.George Bank",
    "kind": "bank",
-   "n": 333,
+   "n": 350,
    "indexable": true,
    "aliases": []
   },
@@ -1043,7 +1043,7 @@
   {
    "path": "/",
    "file": "index.html",
-   "title": "Australian mortgage rates: 7,755 loans, 66 lenders",
+   "title": "Australian mortgage rates: 7,803 loans, 66 lenders",
    "title_len": 50,
    "desc_len": 147,
    "gate_indexable": true,
@@ -1943,9 +1943,9 @@
   {
    "path": "/lenders/reduce",
    "file": "lenders/reduce.html",
-   "title": "Reduce home loan rates from 6.54% | RateWatch AU",
+   "title": "Reduce home loan rates from 6.39% | RateWatch AU",
    "title_len": 48,
-   "desc_len": 150,
+   "desc_len": 151,
    "gate_indexable": true,
    "noindex": false,
    "lastmod": "2027-01-02"
@@ -1973,7 +1973,7 @@
   {
    "path": "/lenders/st-george",
    "file": "lenders/st-george.html",
-   "title": "St.George Bank home loan rates from 6.64% | RateWatch AU",
+   "title": "St.George Bank home loan rates from 6.57% | RateWatch AU",
    "title_len": 56,
    "desc_len": 144,
    "gate_indexable": true,
@@ -2759,7 +2759,7 @@
   ]
  },
  "validation": {
-  "links_checked": 13439,
+  "links_checked": 13496,
   "errors": []
  },
  "warnings": []
