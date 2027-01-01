@@ -1,0 +1,124 @@
+{
+ "widget_version": "0.1",
+ "slug": "offset",
+ "title": "Lowest offset home loan rates",
+ "h1": "Lowest home loan rates with an offset account",
+ "url": "https://clawdbruno.github.io/ratewatch-au/best/offset",
+ "generated_at": "2027-01-01T05:46:54Z",
+ "checked": "1 Jan 2027",
+ "total_products": 1564,
+ "best_rate": 6.24,
+ "rows": [
+  {
+   "rank": 1,
+   "lender": "Unity Bank",
+   "lender_slug": "unity-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/unity-bank",
+   "product": "Momentum Home Loan",
+   "rate": 6.24,
+   "comparison": 6.29,
+   "lvr": "≤60%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/offset"
+  },
+  {
+   "rank": 2,
+   "lender": "Macquarie Bank",
+   "lender_slug": "macquarie",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/macquarie",
+   "product": "Offset Home Loan (3yr fixed)",
+   "rate": 6.24,
+   "comparison": 6.7,
+   "lvr": "≤70%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/offset"
+  },
+  {
+   "rank": 3,
+   "lender": "Police Bank",
+   "lender_slug": "police-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/police-bank",
+   "product": "First Home Loan (5% Deposit Scheme)",
+   "rate": 6.34,
+   "comparison": 6.41,
+   "lvr": ">80%-98%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/offset"
+  },
+  {
+   "rank": 4,
+   "lender": "Horizon Bank",
+   "lender_slug": "horizon-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/horizon-bank",
+   "product": "Horizon Bank Fixed Rate Home Loan",
+   "rate": 6.34,
+   "comparison": 7.02,
+   "lvr": "≤70%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/offset"
+  },
+  {
+   "rank": 5,
+   "lender": "The Capricornian",
+   "lender_slug": "the-capricornian",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/the-capricornian",
+   "product": "The Capricornian Premium Choice Fixed Home Loan",
+   "rate": 6.34,
+   "comparison": 7.24,
+   "lvr": "≤80%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/offset"
+  },
+  {
+   "rank": 6,
+   "lender": "Gateway Bank",
+   "lender_slug": "gateway-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/gateway-bank",
+   "product": "Green Plus Home Loans",
+   "rate": 6.35,
+   "comparison": 6.63,
+   "lvr": "≤80%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/offset"
+  },
+  {
+   "rank": 7,
+   "lender": "Bank Australia",
+   "lender_slug": "bank-australia",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bank-australia",
+   "product": "Clean Energy Home Loan (New Build)",
+   "rate": 6.38,
+   "comparison": 6.7,
+   "lvr": "≤90%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/offset"
+  },
+  {
+   "rank": 8,
+   "lender": "Teachers Mutual Bank",
+   "lender_slug": "teachers-mutual-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/teachers-mutual-bank",
+   "product": "Your Way Plus Home Loan (1yr fixed)",
+   "rate": 6.39,
+   "comparison": 6.73,
+   "lvr": "≤60%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/offset"
+  },
+  {
+   "rank": 9,
+   "lender": "UniBank",
+   "lender_slug": "unibank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/unibank",
+   "product": "Your Way Plus Home Loan (1yr fixed)",
+   "rate": 6.39,
+   "comparison": 6.73,
+   "lvr": "≤60%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/offset"
+  },
+  {
+   "rank": 10,
+   "lender": "Health Professionals Bank",
+   "lender_slug": "health-professionals-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/health-professionals-bank",
+   "product": "Your Way Plus Home Loan (1yr fixed)",
+   "rate": 6.39,
+   "comparison": 6.73,
+   "lvr": "≤60%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/offset"
+  }
+ ],
+ "note": "RateWatch AU is not a credit adviser or mortgage broker. We show advertised rates and facts only; we do not recommend a loan and we do not assess whether you qualify."
+}

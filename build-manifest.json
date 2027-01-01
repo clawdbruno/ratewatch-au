@@ -1,0 +1,2501 @@
+{
+ "built_at": "2027-01-01T05:46:54+00:00",
+ "built_at_aedt": "2027-01-01T16:46:54+11:00",
+ "base_url": "https://clawdbruno.github.io",
+ "base_path": "/ratewatch-au",
+ "forced_noindex": false,
+ "site_dir": "site-pages",
+ "counts": {
+  "products": 4596,
+  "lenders_raw_rows": 69,
+  "lenders_canonical_with_products": 63,
+  "sources": 41,
+  "rba_observations": 57963,
+  "changes_rows_90d": 0,
+  "categories": 16,
+  "categories_indexable": 15,
+  "lender_pages": 63,
+  "lender_pages_indexable": 44,
+  "html_pages": 153,
+  "widget_categories": 15,
+  "rba_decision_pages": 24,
+  "rba_decision_pages_indexable": 23,
+  "rba_news_pages": 4,
+  "rba_news_indexable": 4,
+  "monthly_pages": 2,
+  "tool_pages": 2,
+  "compare_pages": 20,
+  "compare_indexable": 20
+ },
+ "pass_through": {
+  "decisions": 24,
+  "measured": 22,
+  "median_pass_through_pct": 100,
+  "next_decision": {
+   "start": "2027-02-08",
+   "end": "2027-02-09",
+   "decision_date": "2027-02-09",
+   "days_away": 39
+  },
+  "indexable_decisions": [
+   "2026-11-04",
+   "2026-09-30",
+   "2026-05-06",
+   "2026-03-18",
+   "2026-02-04",
+   "2025-08-13",
+   "2025-05-21",
+   "2025-02-19",
+   "2023-11-08",
+   "2023-06-07",
+   "2023-05-03",
+   "2023-03-08",
+   "2023-02-08",
+   "2022-12-07",
+   "2022-11-02",
+   "2022-10-05",
+   "2022-09-07",
+   "2022-08-03",
+   "2022-07-06",
+   "2022-06-08",
+   "2022-05-04",
+   "2020-11-04",
+   "2020-03-20"
+  ],
+  "noindex_decisions": [
+   "2020-03-04"
+  ]
+ },
+ "monthly_updates": [
+  {
+   "ym": "2027-01",
+   "label": "January 2027",
+   "current": true,
+   "snapshot_date": "1 Jan 2027",
+   "n_products": 4596
+  },
+  {
+   "ym": "2026-12",
+   "label": "December 2026",
+   "current": false,
+   "snapshot_date": "31 Dec 2026",
+   "n_products": 3990
+  }
+ ],
+ "widget": {
+  "version": "0.1",
+  "script": "https://clawdbruno.github.io/ratewatch-au/widget.js",
+  "script_bytes": 10030,
+  "payload_bytes": 63853,
+  "default_category": "variable-owner-occupier",
+  "top_n": 10,
+  "dedupe": "one row per lender (best rate; official lender row wins ties)",
+  "page": "https://clawdbruno.github.io/ratewatch-au/widget"
+ },
+ "comparisons": {
+  "gate_min_products": 20,
+  "gate_min_scenarios": 6,
+  "scenarios": [
+   "variable-oo",
+   "variable-oo-80",
+   "fixed-1",
+   "fixed-2",
+   "fixed-3",
+   "fixed-5",
+   "investor-variable",
+   "investor-fixed-3",
+   "interest-only",
+   "offset",
+   "no-fee",
+   "high-lvr"
+  ],
+  "pairs": [
+   {
+    "slug": "anz-vs-nab",
+    "a": "anz",
+    "b": "nab",
+    "shared_scenarios": 12,
+    "best_variable_a": 6.39,
+    "best_variable_b": 6.94,
+    "lower": "anz"
+   },
+   {
+    "slug": "anz-vs-westpac",
+    "a": "anz",
+    "b": "westpac",
+    "shared_scenarios": 12,
+    "best_variable_a": 6.39,
+    "best_variable_b": 6.49,
+    "lower": "anz"
+   },
+   {
+    "slug": "commonwealth-bank-vs-anz",
+    "a": "commonwealth-bank",
+    "b": "anz",
+    "shared_scenarios": 12,
+    "best_variable_a": 6.59,
+    "best_variable_b": 6.39,
+    "lower": "anz"
+   },
+   {
+    "slug": "commonwealth-bank-vs-nab",
+    "a": "commonwealth-bank",
+    "b": "nab",
+    "shared_scenarios": 12,
+    "best_variable_a": 6.59,
+    "best_variable_b": 6.94,
+    "lower": "commonwealth-bank"
+   },
+   {
+    "slug": "commonwealth-bank-vs-westpac",
+    "a": "commonwealth-bank",
+    "b": "westpac",
+    "shared_scenarios": 12,
+    "best_variable_a": 6.59,
+    "best_variable_b": 6.49,
+    "lower": "westpac"
+   },
+   {
+    "slug": "nab-vs-westpac",
+    "a": "nab",
+    "b": "westpac",
+    "shared_scenarios": 12,
+    "best_variable_a": 6.94,
+    "best_variable_b": 6.49,
+    "lower": "westpac"
+   },
+   {
+    "slug": "anz-vs-ing",
+    "a": "anz",
+    "b": "ing",
+    "shared_scenarios": 12,
+    "best_variable_a": 6.39,
+    "best_variable_b": 6.49,
+    "lower": "anz"
+   },
+   {
+    "slug": "anz-vs-macquarie",
+    "a": "anz",
+    "b": "macquarie",
+    "shared_scenarios": 12,
+    "best_variable_a": 6.39,
+    "best_variable_b": 6.54,
+    "lower": "anz"
+   },
+   {
+    "slug": "commonwealth-bank-vs-bendigo-bank",
+    "a": "commonwealth-bank",
+    "b": "bendigo-bank",
+    "shared_scenarios": 12,
+    "best_variable_a": 6.59,
+    "best_variable_b": 6.39,
+    "lower": "bendigo-bank"
+   },
+   {
+    "slug": "commonwealth-bank-vs-ing",
+    "a": "commonwealth-bank",
+    "b": "ing",
+    "shared_scenarios": 12,
+    "best_variable_a": 6.59,
+    "best_variable_b": 6.49,
+    "lower": "ing"
+   },
+   {
+    "slug": "commonwealth-bank-vs-macquarie",
+    "a": "commonwealth-bank",
+    "b": "macquarie",
+    "shared_scenarios": 12,
+    "best_variable_a": 6.59,
+    "best_variable_b": 6.54,
+    "lower": "macquarie"
+   },
+   {
+    "slug": "commonwealth-bank-vs-ubank",
+    "a": "commonwealth-bank",
+    "b": "ubank",
+    "shared_scenarios": 12,
+    "best_variable_a": 6.59,
+    "best_variable_b": 6.53,
+    "lower": "ubank"
+   },
+   {
+    "slug": "nab-vs-bendigo-bank",
+    "a": "nab",
+    "b": "bendigo-bank",
+    "shared_scenarios": 12,
+    "best_variable_a": 6.94,
+    "best_variable_b": 6.39,
+    "lower": "bendigo-bank"
+   },
+   {
+    "slug": "nab-vs-ing",
+    "a": "nab",
+    "b": "ing",
+    "shared_scenarios": 12,
+    "best_variable_a": 6.94,
+    "best_variable_b": 6.49,
+    "lower": "ing"
+   },
+   {
+    "slug": "nab-vs-macquarie",
+    "a": "nab",
+    "b": "macquarie",
+    "shared_scenarios": 12,
+    "best_variable_a": 6.94,
+    "best_variable_b": 6.54,
+    "lower": "macquarie"
+   },
+   {
+    "slug": "westpac-vs-ing",
+    "a": "westpac",
+    "b": "ing",
+    "shared_scenarios": 12,
+    "best_variable_a": 6.49,
+    "best_variable_b": 6.49,
+    "lower": null
+   },
+   {
+    "slug": "westpac-vs-macquarie",
+    "a": "westpac",
+    "b": "macquarie",
+    "shared_scenarios": 12,
+    "best_variable_a": 6.49,
+    "best_variable_b": 6.54,
+    "lower": "westpac"
+   },
+   {
+    "slug": "ing-vs-bendigo-bank",
+    "a": "ing",
+    "b": "bendigo-bank",
+    "shared_scenarios": 12,
+    "best_variable_a": 6.49,
+    "best_variable_b": 6.39,
+    "lower": "bendigo-bank"
+   },
+   {
+    "slug": "macquarie-vs-bendigo-bank",
+    "a": "macquarie",
+    "b": "bendigo-bank",
+    "shared_scenarios": 12,
+    "best_variable_a": 6.54,
+    "best_variable_b": 6.39,
+    "lower": "bendigo-bank"
+   },
+   {
+    "slug": "macquarie-vs-ing",
+    "a": "macquarie",
+    "b": "ing",
+    "shared_scenarios": 12,
+    "best_variable_a": 6.54,
+    "best_variable_b": 6.49,
+    "lower": "ing"
+   }
+  ],
+  "skipped": []
+ },
+ "gates": {
+  "lender_min_products": 3,
+  "category_min_products": 20,
+  "changes_min_rows": 10
+ },
+ "categories": [
+  {
+   "slug": "variable-owner-occupier",
+   "n": 486,
+   "best_rate": 5.99,
+   "indexable": true,
+   "snapshot_n": 236
+  },
+  {
+   "slug": "fixed-rate",
+   "n": 955,
+   "best_rate": 6.24,
+   "indexable": true,
+   "snapshot_n": 476
+  },
+  {
+   "slug": "fixed-1-year",
+   "n": 198,
+   "best_rate": 6.34,
+   "indexable": true,
+   "snapshot_n": 101
+  },
+  {
+   "slug": "fixed-2-year",
+   "n": 192,
+   "best_rate": 6.29,
+   "indexable": true,
+   "snapshot_n": 91
+  },
+  {
+   "slug": "fixed-3-year",
+   "n": 204,
+   "best_rate": 6.24,
+   "indexable": true,
+   "snapshot_n": 99
+  },
+  {
+   "slug": "fixed-4-year",
+   "n": 164,
+   "best_rate": 6.29,
+   "indexable": true,
+   "snapshot_n": 91
+  },
+  {
+   "slug": "fixed-5-year",
+   "n": 193,
+   "best_rate": 6.29,
+   "indexable": true,
+   "snapshot_n": 94
+  },
+  {
+   "slug": "investor-variable",
+   "n": 399,
+   "best_rate": 6.49,
+   "indexable": true,
+   "snapshot_n": 137
+  },
+  {
+   "slug": "investor-fixed-3-year",
+   "n": 174,
+   "best_rate": 6.39,
+   "indexable": true,
+   "snapshot_n": 74
+  },
+  {
+   "slug": "interest-only",
+   "n": 1937,
+   "best_rate": 6.34,
+   "indexable": true,
+   "snapshot_n": 816
+  },
+  {
+   "slug": "offset",
+   "n": 1564,
+   "best_rate": 6.24,
+   "indexable": true,
+   "snapshot_n": 547
+  },
+  {
+   "slug": "no-annual-fee",
+   "n": 1897,
+   "best_rate": 5.99,
+   "indexable": true,
+   "snapshot_n": 207
+  },
+  {
+   "slug": "high-lvr",
+   "n": 1541,
+   "best_rate": 6.34,
+   "indexable": true,
+   "snapshot_n": 505
+  },
+  {
+   "slug": "big-four-bank-rates",
+   "n": 133,
+   "best_rate": 6.39,
+   "indexable": true,
+   "snapshot_n": 133
+  },
+  {
+   "slug": "green-home-loans",
+   "n": 11,
+   "best_rate": 6.04,
+   "indexable": false,
+   "snapshot_n": 11
+  },
+  {
+   "slug": "first-home-buyer",
+   "n": 116,
+   "best_rate": 6.34,
+   "indexable": true,
+   "snapshot_n": 115
+  }
+ ],
+ "lenders": [
+  {
+   "slug": "amp",
+   "name": "AMP",
+   "kind": "bank",
+   "n": 193,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "anz",
+   "name": "ANZ",
+   "kind": "big4",
+   "n": 101,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "athena-home-loans",
+   "name": "Athena Home Loans",
+   "kind": "non_bank",
+   "n": 2,
+   "indexable": false,
+   "aliases": []
+  },
+  {
+   "slug": "aussie",
+   "name": "Aussie",
+   "kind": "non_bank",
+   "n": 1,
+   "indexable": false,
+   "aliases": []
+  },
+  {
+   "slug": "australian-mutual-bank",
+   "name": "Australian Mutual Bank",
+   "kind": "bank",
+   "n": 1,
+   "indexable": false,
+   "aliases": []
+  },
+  {
+   "slug": "bcu-bank",
+   "name": "BCU Bank",
+   "kind": "bank",
+   "n": 2,
+   "indexable": false,
+   "aliases": []
+  },
+  {
+   "slug": "bank-australia",
+   "name": "Bank Australia",
+   "kind": "bank",
+   "n": 141,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "bank-first",
+   "name": "Bank First",
+   "kind": "bank",
+   "n": 140,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "bank-orange",
+   "name": "Bank Orange",
+   "kind": "bank",
+   "n": 1,
+   "indexable": false,
+   "aliases": []
+  },
+  {
+   "slug": "bank-of-melbourne",
+   "name": "Bank of Melbourne",
+   "kind": "bank",
+   "n": 154,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "bank-of-queensland",
+   "name": "Bank of Queensland",
+   "kind": "bank",
+   "n": 54,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "banksa",
+   "name": "BankSA",
+   "kind": "bank",
+   "n": 152,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "bankvic",
+   "name": "BankVic",
+   "kind": "bank",
+   "n": 32,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "bankwest",
+   "name": "Bankwest",
+   "kind": "bank",
+   "n": 120,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "bendigo-bank",
+   "name": "Bendigo Bank",
+   "kind": "bank",
+   "n": 289,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "beyond-bank",
+   "name": "Beyond Bank Australia",
+   "kind": "bank",
+   "n": 79,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "commonwealth-bank",
+   "name": "Commonwealth Bank",
+   "kind": "big4",
+   "n": 80,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "dnister",
+   "name": "Dnister",
+   "kind": "non_bank",
+   "n": 1,
+   "indexable": false,
+   "aliases": []
+  },
+  {
+   "slug": "firefighters-mutual-bank",
+   "name": "Firefighters Mutual Bank",
+   "kind": "bank",
+   "n": 160,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "first-option-bank",
+   "name": "First Option Bank",
+   "kind": "bank",
+   "n": 2,
+   "indexable": false,
+   "aliases": []
+  },
+  {
+   "slug": "freedom-lend",
+   "name": "Freedom Lend",
+   "kind": "non_bank",
+   "n": 1,
+   "indexable": false,
+   "aliases": []
+  },
+  {
+   "slug": "gateway-bank",
+   "name": "Gateway Bank",
+   "kind": "bank",
+   "n": 4,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "great-southern-bank",
+   "name": "Great Southern Bank",
+   "kind": "bank",
+   "n": 44,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "greater-bank",
+   "name": "Greater Bank",
+   "kind": "bank",
+   "n": 30,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "hsbc",
+   "name": "HSBC",
+   "kind": "bank",
+   "n": 115,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "health-professionals-bank",
+   "name": "Health Professionals Bank",
+   "kind": "bank",
+   "n": 163,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "heritage-bank",
+   "name": "Heritage Bank",
+   "kind": "bank",
+   "n": 32,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "homestar-finance",
+   "name": "Homestar Finance",
+   "kind": "non_bank",
+   "n": 3,
+   "indexable": true,
+   "aliases": [
+    "homestar"
+   ]
+  },
+  {
+   "slug": "horizon-bank",
+   "name": "Horizon Bank",
+   "kind": "bank",
+   "n": 3,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "hume-bank",
+   "name": "Hume Bank",
+   "kind": "bank",
+   "n": 1,
+   "indexable": false,
+   "aliases": []
+  },
+  {
+   "slug": "imb",
+   "name": "IMB",
+   "kind": "bank",
+   "n": 65,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "ing",
+   "name": "ING",
+   "kind": "bank",
+   "n": 128,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "liberty-financial",
+   "name": "Liberty Financial",
+   "kind": "non_bank",
+   "n": 1,
+   "indexable": false,
+   "aliases": []
+  },
+  {
+   "slug": "me-bank",
+   "name": "ME Bank",
+   "kind": "bank",
+   "n": 290,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "macquarie",
+   "name": "Macquarie Bank",
+   "kind": "bank",
+   "n": 155,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "movebank",
+   "name": "MoveBank",
+   "kind": "non_bank",
+   "n": 2,
+   "indexable": false,
+   "aliases": []
+  },
+  {
+   "slug": "mystate-bank",
+   "name": "MyState Bank",
+   "kind": "bank",
+   "n": 81,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "nab",
+   "name": "NAB",
+   "kind": "big4",
+   "n": 192,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "nrma-home-loans",
+   "name": "NRMA Home Loans",
+   "kind": "non_bank",
+   "n": 5,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "newcastle-permanent",
+   "name": "Newcastle Permanent",
+   "kind": "bank",
+   "n": 111,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "people-first-bank",
+   "name": "People First Bank",
+   "kind": "bank",
+   "n": 38,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "pepper-money",
+   "name": "Pepper Money",
+   "kind": "non_bank",
+   "n": 1,
+   "indexable": false,
+   "aliases": []
+  },
+  {
+   "slug": "police-bank",
+   "name": "Police Bank",
+   "kind": "bank",
+   "n": 133,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "qbank",
+   "name": "QBank",
+   "kind": "bank",
+   "n": 2,
+   "indexable": false,
+   "aliases": []
+  },
+  {
+   "slug": "qudos-bank",
+   "name": "Qudos Bank",
+   "kind": "bank",
+   "n": 1,
+   "indexable": false,
+   "aliases": []
+  },
+  {
+   "slug": "reduce",
+   "name": "Reduce",
+   "kind": "non_bank",
+   "n": 4,
+   "indexable": true,
+   "aliases": [
+    "reduce-home-loans"
+   ]
+  },
+  {
+   "slug": "regional-australia-bank",
+   "name": "Regional Australia Bank",
+   "kind": "bank",
+   "n": 3,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "skip",
+   "name": "Skip",
+   "kind": "non_bank",
+   "n": 1,
+   "indexable": false,
+   "aliases": []
+  },
+  {
+   "slug": "st-george",
+   "name": "St.George Bank",
+   "kind": "bank",
+   "n": 156,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "summerland-bank",
+   "name": "Summerland Bank",
+   "kind": "bank",
+   "n": 2,
+   "indexable": false,
+   "aliases": []
+  },
+  {
+   "slug": "teachers-mutual-bank",
+   "name": "Teachers Mutual Bank",
+   "kind": "bank",
+   "n": 163,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "the-capricornian",
+   "name": "The Capricornian",
+   "kind": "non_bank",
+   "n": 1,
+   "indexable": false,
+   "aliases": []
+  },
+  {
+   "slug": "tiimely-home",
+   "name": "Tiimely Home",
+   "kind": "non_bank",
+   "n": 2,
+   "indexable": false,
+   "aliases": []
+  },
+  {
+   "slug": "ubank",
+   "name": "UBank",
+   "kind": "bank",
+   "n": 94,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "unibank",
+   "name": "UniBank",
+   "kind": "bank",
+   "n": 163,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "unity-bank",
+   "name": "Unity Bank",
+   "kind": "credit_union",
+   "n": 56,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "unloan",
+   "name": "Unloan",
+   "kind": "non_bank",
+   "n": 9,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "up",
+   "name": "Up",
+   "kind": "bank",
+   "n": 19,
+   "indexable": true,
+   "aliases": [
+    "up-home-loan",
+    "up-home"
+   ]
+  },
+  {
+   "slug": "virgin-money",
+   "name": "Virgin Money",
+   "kind": "non_bank",
+   "n": 328,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "wlth",
+   "name": "WLTH",
+   "kind": "non_bank",
+   "n": 3,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "westpac",
+   "name": "Westpac",
+   "kind": "big4",
+   "n": 191,
+   "indexable": true,
+   "aliases": []
+  },
+  {
+   "slug": "homeloans-com-au",
+   "name": "homeloans.com.au",
+   "kind": "non_bank",
+   "n": 1,
+   "indexable": false,
+   "aliases": []
+  },
+  {
+   "slug": "loans-com-au",
+   "name": "loans.com.au",
+   "kind": "non_bank",
+   "n": 94,
+   "indexable": true,
+   "aliases": []
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "file": "index.html",
+   "title": "Australian mortgage rates: 4,596 loans, 63 lenders",
+   "title_len": 50,
+   "desc_len": 147,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders",
+   "file": "lenders/index.html",
+   "title": "Compare 63 Australian lenders' home loan rates",
+   "title_len": 46,
+   "desc_len": 150,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/best",
+   "file": "best/index.html",
+   "title": "Lowest home loan rates by category | RateWatch AU",
+   "title_len": 49,
+   "desc_len": 153,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/rba",
+   "file": "rba.html",
+   "title": "RBA cash rate 4.85% and mortgage averages | RateWatch AU",
+   "title_len": 56,
+   "desc_len": 150,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2026-12-31"
+  },
+  {
+   "path": "/rba/pass-through",
+   "file": "rba/pass-through.html",
+   "title": "RBA cash rate pass-through: 24 decisions compared",
+   "title_len": 49,
+   "desc_len": 147,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2026-12-30"
+  },
+  {
+   "path": "/rba/next-decision",
+   "file": "rba/next-decision.html",
+   "title": "Next RBA rate decision: 9 Feb 2027 | RateWatch AU",
+   "title_len": 49,
+   "desc_len": 151,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/rba/decisions/2026-11-04",
+   "file": "rba/decisions/2026-11-04.html",
+   "title": "RBA cash rate decision 3 Nov 2026: +0.25 pp to 4.85%",
+   "title_len": 52,
+   "desc_len": 147,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2026-11-30"
+  },
+  {
+   "path": "/rba/decisions/2026-09-30",
+   "file": "rba/decisions/2026-09-30.html",
+   "title": "RBA cash rate decision 29 Sep 2026: +0.25 pp to 4.60%",
+   "title_len": 53,
+   "desc_len": 140,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2026-11-30"
+  },
+  {
+   "path": "/rba/decisions/2026-05-06",
+   "file": "rba/decisions/2026-05-06.html",
+   "title": "RBA cash rate decision 5 May 2026: +0.25 pp to 4.35%",
+   "title_len": 52,
+   "desc_len": 142,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2026-07-31"
+  },
+  {
+   "path": "/rba/decisions/2026-03-18",
+   "file": "rba/decisions/2026-03-18.html",
+   "title": "RBA cash rate decision 17 Mar 2026: +0.25 pp to 4.10%",
+   "title_len": 53,
+   "desc_len": 145,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2026-05-31"
+  },
+  {
+   "path": "/rba/decisions/2026-02-04",
+   "file": "rba/decisions/2026-02-04.html",
+   "title": "RBA cash rate decision 3 Feb 2026: +0.25 pp to 3.85%",
+   "title_len": 52,
+   "desc_len": 147,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2026-04-30"
+  },
+  {
+   "path": "/rba/decisions/2025-08-13",
+   "file": "rba/decisions/2025-08-13.html",
+   "title": "RBA cash rate decision 12 Aug 2025: −0.25 pp to 3.60%",
+   "title_len": 53,
+   "desc_len": 143,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2025-10-31"
+  },
+  {
+   "path": "/rba/decisions/2025-05-21",
+   "file": "rba/decisions/2025-05-21.html",
+   "title": "RBA cash rate decision 20 May 2025: −0.25 pp to 3.85%",
+   "title_len": 53,
+   "desc_len": 140,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2025-07-31"
+  },
+  {
+   "path": "/rba/decisions/2025-02-19",
+   "file": "rba/decisions/2025-02-19.html",
+   "title": "RBA cash rate decision 18 Feb 2025: −0.25 pp to 4.10%",
+   "title_len": 53,
+   "desc_len": 145,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2025-04-30"
+  },
+  {
+   "path": "/rba/decisions/2023-11-08",
+   "file": "rba/decisions/2023-11-08.html",
+   "title": "RBA cash rate decision 7 Nov 2023: +0.25 pp to 4.35%",
+   "title_len": 52,
+   "desc_len": 147,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2024-01-31"
+  },
+  {
+   "path": "/rba/decisions/2023-06-07",
+   "file": "rba/decisions/2023-06-07.html",
+   "title": "RBA cash rate decision 6 Jun 2023: +0.25 pp to 4.10%",
+   "title_len": 52,
+   "desc_len": 143,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2023-08-31"
+  },
+  {
+   "path": "/rba/decisions/2023-05-03",
+   "file": "rba/decisions/2023-05-03.html",
+   "title": "RBA cash rate decision 2 May 2023: +0.25 pp to 3.85%",
+   "title_len": 52,
+   "desc_len": 142,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2023-07-31"
+  },
+  {
+   "path": "/rba/decisions/2023-03-08",
+   "file": "rba/decisions/2023-03-08.html",
+   "title": "RBA cash rate decision 7 Mar 2023: +0.25 pp to 3.60%",
+   "title_len": 52,
+   "desc_len": 144,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2023-05-31"
+  },
+  {
+   "path": "/rba/decisions/2023-02-08",
+   "file": "rba/decisions/2023-02-08.html",
+   "title": "RBA cash rate decision 7 Feb 2023: +0.25 pp to 3.35%",
+   "title_len": 52,
+   "desc_len": 147,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2023-04-30"
+  },
+  {
+   "path": "/rba/decisions/2022-12-07",
+   "file": "rba/decisions/2022-12-07.html",
+   "title": "RBA cash rate decision 6 Dec 2022: +0.25 pp to 3.10%",
+   "title_len": 52,
+   "desc_len": 147,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2023-02-28"
+  },
+  {
+   "path": "/rba/decisions/2022-11-02",
+   "file": "rba/decisions/2022-11-02.html",
+   "title": "RBA cash rate decision 1 Nov 2022: +0.25 pp to 2.85%",
+   "title_len": 52,
+   "desc_len": 147,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2023-01-31"
+  },
+  {
+   "path": "/rba/decisions/2022-10-05",
+   "file": "rba/decisions/2022-10-05.html",
+   "title": "RBA cash rate decision 4 Oct 2022: +0.25 pp to 2.60%",
+   "title_len": 52,
+   "desc_len": 146,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2022-12-31"
+  },
+  {
+   "path": "/rba/decisions/2022-09-07",
+   "file": "rba/decisions/2022-09-07.html",
+   "title": "RBA cash rate decision 6 Sep 2022: +0.50 pp to 2.35%",
+   "title_len": 52,
+   "desc_len": 148,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2022-11-30"
+  },
+  {
+   "path": "/rba/decisions/2022-08-03",
+   "file": "rba/decisions/2022-08-03.html",
+   "title": "RBA cash rate decision 2 Aug 2022: +0.50 pp to 1.85%",
+   "title_len": 52,
+   "desc_len": 145,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2022-10-31"
+  },
+  {
+   "path": "/rba/decisions/2022-07-06",
+   "file": "rba/decisions/2022-07-06.html",
+   "title": "RBA cash rate decision 5 Jul 2022: +0.50 pp to 1.35%",
+   "title_len": 52,
+   "desc_len": 143,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2022-09-30"
+  },
+  {
+   "path": "/rba/decisions/2022-06-08",
+   "file": "rba/decisions/2022-06-08.html",
+   "title": "RBA cash rate decision 7 Jun 2022: +0.50 pp to 0.85%",
+   "title_len": 52,
+   "desc_len": 143,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2022-08-31"
+  },
+  {
+   "path": "/rba/decisions/2022-05-04",
+   "file": "rba/decisions/2022-05-04.html",
+   "title": "RBA cash rate decision 3 May 2022: +0.25 pp to 0.35%",
+   "title_len": 52,
+   "desc_len": 142,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2022-07-31"
+  },
+  {
+   "path": "/rba/decisions/2020-11-04",
+   "file": "rba/decisions/2020-11-04.html",
+   "title": "RBA cash rate decision 3 Nov 2020: −0.15 pp to 0.10%",
+   "title_len": 52,
+   "desc_len": 144,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2021-01-31"
+  },
+  {
+   "path": "/rba/decisions/2020-03-20",
+   "file": "rba/decisions/2020-03-20.html",
+   "title": "RBA cash rate decision 19 Mar 2020: −0.25 pp to 0.25%",
+   "title_len": 53,
+   "desc_len": 142,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2020-05-31"
+  },
+  {
+   "path": "/rba/decisions/2020-03-04",
+   "file": "rba/decisions/2020-03-04.html",
+   "title": "RBA cash rate decision 3 Mar 2020: −0.25 pp to 0.50%",
+   "title_len": 52,
+   "desc_len": 141,
+   "gate_indexable": false,
+   "noindex": true,
+   "lastmod": "2020-05-31"
+  },
+  {
+   "path": "/news",
+   "file": "news/index.html",
+   "title": "Monthly Australian home loan rate updates | RateWatch AU",
+   "title_len": 56,
+   "desc_len": 146,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/news/rba/2026-12-08",
+   "file": "news/rba/2026-12-08.html",
+   "title": "RBA holds cash rate at 4.85%: what it means for your rate",
+   "title_len": 57,
+   "desc_len": 148,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2026-12-08"
+  },
+  {
+   "path": "/news/rba/2026-11-03",
+   "file": "news/rba/2026-11-03.html",
+   "title": "RBA raises cash rate to 4.85%: what it means for your rate",
+   "title_len": 58,
+   "desc_len": 145,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2026-11-03"
+  },
+  {
+   "path": "/news/rba/2026-09-29",
+   "file": "news/rba/2026-09-29.html",
+   "title": "RBA raises cash rate to 4.60%: what it means for your rate",
+   "title_len": 58,
+   "desc_len": 147,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2026-09-29"
+  },
+  {
+   "path": "/news/rba/2026-08-11",
+   "file": "news/rba/2026-08-11.html",
+   "title": "RBA holds cash rate at 4.35%: what it means for your rate",
+   "title_len": 57,
+   "desc_len": 147,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2026-08-11"
+  },
+  {
+   "path": "/news/2027-01",
+   "file": "news/2027-01.html",
+   "title": "Best home loan rates January 2027 | RateWatch AU",
+   "title_len": 48,
+   "desc_len": 145,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/news/2026-12",
+   "file": "news/2026-12.html",
+   "title": "Best home loan rates December 2026 | RateWatch AU",
+   "title_len": 49,
+   "desc_len": 146,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2026-12-31"
+  },
+  {
+   "path": "/changes",
+   "file": "changes.html",
+   "title": "Latest home loan rate changes | RateWatch AU",
+   "title_len": 44,
+   "desc_len": 141,
+   "gate_indexable": false,
+   "noindex": true,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/about",
+   "file": "about.html",
+   "title": "Methodology and sources | RateWatch AU",
+   "title_len": 38,
+   "desc_len": 144,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/api",
+   "file": "api.html",
+   "title": "Mortgage rate data API and CSV | RateWatch AU",
+   "title_len": 45,
+   "desc_len": 144,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/rate-match",
+   "file": "rate-match.html",
+   "title": "Rate match: what rate applies at your LVR? | RateWatch AU",
+   "title_len": 57,
+   "desc_len": 153,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/refinance",
+   "file": "refinance.html",
+   "title": "Refinance calculator: what switching could save",
+   "title_len": 47,
+   "desc_len": 147,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/amp",
+   "file": "lenders/amp.html",
+   "title": "AMP home loan rates from 6.41% | RateWatch AU",
+   "title_len": 45,
+   "desc_len": 149,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/anz",
+   "file": "lenders/anz.html",
+   "title": "ANZ home loan rates from 6.39% | RateWatch AU",
+   "title_len": 45,
+   "desc_len": 149,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/athena-home-loans",
+   "file": "lenders/athena-home-loans.html",
+   "title": "Athena Home Loans home loan rates from 7.09% | RateWatch AU",
+   "title_len": 59,
+   "desc_len": 145,
+   "gate_indexable": false,
+   "noindex": true,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/aussie",
+   "file": "lenders/aussie.html",
+   "title": "Aussie home loan rates from 6.94% | RateWatch AU",
+   "title_len": 48,
+   "desc_len": 150,
+   "gate_indexable": false,
+   "noindex": true,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/australian-mutual-bank",
+   "file": "lenders/australian-mutual-bank.html",
+   "title": "Australian Mutual Bank home loan rates from 7.24%",
+   "title_len": 49,
+   "desc_len": 150,
+   "gate_indexable": false,
+   "noindex": true,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/bcu-bank",
+   "file": "lenders/bcu-bank.html",
+   "title": "BCU Bank home loan rates from 6.34% | RateWatch AU",
+   "title_len": 50,
+   "desc_len": 152,
+   "gate_indexable": false,
+   "noindex": true,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/bank-australia",
+   "file": "lenders/bank-australia.html",
+   "title": "Bank Australia home loan rates from 6.38% | RateWatch AU",
+   "title_len": 56,
+   "desc_len": 144,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/bank-first",
+   "file": "lenders/bank-first.html",
+   "title": "Bank First home loan rates from 6.39% | RateWatch AU",
+   "title_len": 52,
+   "desc_len": 140,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/bank-orange",
+   "file": "lenders/bank-orange.html",
+   "title": "Bank Orange home loan rates from 6.54% | RateWatch AU",
+   "title_len": 53,
+   "desc_len": 155,
+   "gate_indexable": false,
+   "noindex": true,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/bank-of-melbourne",
+   "file": "lenders/bank-of-melbourne.html",
+   "title": "Bank of Melbourne home loan rates from 6.74% | RateWatch AU",
+   "title_len": 59,
+   "desc_len": 147,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/bank-of-queensland",
+   "file": "lenders/bank-of-queensland.html",
+   "title": "Bank of Queensland home loan rates from 6.53% | RateWatch AU",
+   "title_len": 60,
+   "desc_len": 147,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/banksa",
+   "file": "lenders/banksa.html",
+   "title": "BankSA home loan rates from 6.74% | RateWatch AU",
+   "title_len": 48,
+   "desc_len": 152,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/bankvic",
+   "file": "lenders/bankvic.html",
+   "title": "BankVic home loan rates from 6.34% | RateWatch AU",
+   "title_len": 49,
+   "desc_len": 152,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/bankwest",
+   "file": "lenders/bankwest.html",
+   "title": "Bankwest home loan rates from 6.69% | RateWatch AU",
+   "title_len": 50,
+   "desc_len": 154,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/bendigo-bank",
+   "file": "lenders/bendigo-bank.html",
+   "title": "Bendigo Bank home loan rates from 6.39% | RateWatch AU",
+   "title_len": 54,
+   "desc_len": 142,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/beyond-bank",
+   "file": "lenders/beyond-bank.html",
+   "title": "Beyond Bank Australia home loan rates from 6.49%",
+   "title_len": 48,
+   "desc_len": 150,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/commonwealth-bank",
+   "file": "lenders/commonwealth-bank.html",
+   "title": "Commonwealth Bank home loan rates from 6.49% | RateWatch AU",
+   "title_len": 59,
+   "desc_len": 146,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/dnister",
+   "file": "lenders/dnister.html",
+   "title": "Dnister home loan rates from 6.72% | RateWatch AU",
+   "title_len": 49,
+   "desc_len": 151,
+   "gate_indexable": false,
+   "noindex": true,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/firefighters-mutual-bank",
+   "file": "lenders/firefighters-mutual-bank.html",
+   "title": "Firefighters Mutual Bank home loan rates from 6.39%",
+   "title_len": 51,
+   "desc_len": 154,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/first-option-bank",
+   "file": "lenders/first-option-bank.html",
+   "title": "First Option Bank home loan rates from 6.59% | RateWatch AU",
+   "title_len": 59,
+   "desc_len": 145,
+   "gate_indexable": false,
+   "noindex": true,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/freedom-lend",
+   "file": "lenders/freedom-lend.html",
+   "title": "Freedom Lend home loan rates from 7.69% | RateWatch AU",
+   "title_len": 54,
+   "desc_len": 140,
+   "gate_indexable": false,
+   "noindex": true,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/gateway-bank",
+   "file": "lenders/gateway-bank.html",
+   "title": "Gateway Bank home loan rates from 6.35% | RateWatch AU",
+   "title_len": 54,
+   "desc_len": 140,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/great-southern-bank",
+   "file": "lenders/great-southern-bank.html",
+   "title": "Great Southern Bank home loan rates from 6.54%",
+   "title_len": 46,
+   "desc_len": 148,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/greater-bank",
+   "file": "lenders/greater-bank.html",
+   "title": "Greater Bank home loan rates from 6.34% | RateWatch AU",
+   "title_len": 54,
+   "desc_len": 141,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/hsbc",
+   "file": "lenders/hsbc.html",
+   "title": "HSBC home loan rates from 6.49% | RateWatch AU",
+   "title_len": 46,
+   "desc_len": 150,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/health-professionals-bank",
+   "file": "lenders/health-professionals-bank.html",
+   "title": "Health Professionals Bank home loan rates from 6.39%",
+   "title_len": 52,
+   "desc_len": 155,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/heritage-bank",
+   "file": "lenders/heritage-bank.html",
+   "title": "Heritage Bank home loan rates from 6.59% | RateWatch AU",
+   "title_len": 55,
+   "desc_len": 142,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/homestar-finance",
+   "file": "lenders/homestar-finance.html",
+   "title": "Homestar Finance home loan rates from 6.47% | RateWatch AU",
+   "title_len": 58,
+   "desc_len": 144,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/horizon-bank",
+   "file": "lenders/horizon-bank.html",
+   "title": "Horizon Bank home loan rates from 6.34% | RateWatch AU",
+   "title_len": 54,
+   "desc_len": 140,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/hume-bank",
+   "file": "lenders/hume-bank.html",
+   "title": "Hume Bank home loan rates from 7.09% | RateWatch AU",
+   "title_len": 51,
+   "desc_len": 153,
+   "gate_indexable": false,
+   "noindex": true,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/imb",
+   "file": "lenders/imb.html",
+   "title": "IMB home loan rates from 6.44% | RateWatch AU",
+   "title_len": 45,
+   "desc_len": 148,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/ing",
+   "file": "lenders/ing.html",
+   "title": "ING home loan rates from 6.49% | RateWatch AU",
+   "title_len": 45,
+   "desc_len": 149,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/liberty-financial",
+   "file": "lenders/liberty-financial.html",
+   "title": "Liberty Financial home loan rates from 6.59% | RateWatch AU",
+   "title_len": 59,
+   "desc_len": 145,
+   "gate_indexable": false,
+   "noindex": true,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/me-bank",
+   "file": "lenders/me-bank.html",
+   "title": "ME Bank home loan rates from 6.54% | RateWatch AU",
+   "title_len": 49,
+   "desc_len": 153,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/macquarie",
+   "file": "lenders/macquarie.html",
+   "title": "Macquarie Bank home loan rates from 6.24% | RateWatch AU",
+   "title_len": 56,
+   "desc_len": 144,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/movebank",
+   "file": "lenders/movebank.html",
+   "title": "MoveBank home loan rates from 6.59% | RateWatch AU",
+   "title_len": 50,
+   "desc_len": 152,
+   "gate_indexable": false,
+   "noindex": true,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/mystate-bank",
+   "file": "lenders/mystate-bank.html",
+   "title": "MyState Bank home loan rates from 6.54% | RateWatch AU",
+   "title_len": 54,
+   "desc_len": 141,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/nab",
+   "file": "lenders/nab.html",
+   "title": "NAB home loan rates from 6.44% | RateWatch AU",
+   "title_len": 45,
+   "desc_len": 149,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/nrma-home-loans",
+   "file": "lenders/nrma-home-loans.html",
+   "title": "NRMA Home Loans home loan rates from 6.44% | RateWatch AU",
+   "title_len": 57,
+   "desc_len": 143,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/newcastle-permanent",
+   "file": "lenders/newcastle-permanent.html",
+   "title": "Newcastle Permanent home loan rates from 6.44%",
+   "title_len": 46,
+   "desc_len": 149,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/people-first-bank",
+   "file": "lenders/people-first-bank.html",
+   "title": "People First Bank home loan rates from 6.54% | RateWatch AU",
+   "title_len": 59,
+   "desc_len": 146,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/pepper-money",
+   "file": "lenders/pepper-money.html",
+   "title": "Pepper Money home loan rates from 7.09% | RateWatch AU",
+   "title_len": 54,
+   "desc_len": 140,
+   "gate_indexable": false,
+   "noindex": true,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/police-bank",
+   "file": "lenders/police-bank.html",
+   "title": "Police Bank home loan rates from 6.34% | RateWatch AU",
+   "title_len": 53,
+   "desc_len": 141,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/qbank",
+   "file": "lenders/qbank.html",
+   "title": "QBank home loan rates from 6.59% | RateWatch AU",
+   "title_len": 47,
+   "desc_len": 149,
+   "gate_indexable": false,
+   "noindex": true,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/qudos-bank",
+   "file": "lenders/qudos-bank.html",
+   "title": "Qudos Bank home loan rates from 6.89% | RateWatch AU",
+   "title_len": 52,
+   "desc_len": 154,
+   "gate_indexable": false,
+   "noindex": true,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/reduce",
+   "file": "lenders/reduce.html",
+   "title": "Reduce home loan rates from 6.54% | RateWatch AU",
+   "title_len": 48,
+   "desc_len": 150,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/regional-australia-bank",
+   "file": "lenders/regional-australia-bank.html",
+   "title": "Regional Australia Bank home loan rates from 6.39%",
+   "title_len": 50,
+   "desc_len": 151,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/skip",
+   "file": "lenders/skip.html",
+   "title": "Skip home loan rates from 6.60% | RateWatch AU",
+   "title_len": 46,
+   "desc_len": 148,
+   "gate_indexable": false,
+   "noindex": true,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/st-george",
+   "file": "lenders/st-george.html",
+   "title": "St.George Bank home loan rates from 6.74% | RateWatch AU",
+   "title_len": 56,
+   "desc_len": 144,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/summerland-bank",
+   "file": "lenders/summerland-bank.html",
+   "title": "Summerland Bank home loan rates from 5.99% | RateWatch AU",
+   "title_len": 57,
+   "desc_len": 143,
+   "gate_indexable": false,
+   "noindex": true,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/teachers-mutual-bank",
+   "file": "lenders/teachers-mutual-bank.html",
+   "title": "Teachers Mutual Bank home loan rates from 6.39%",
+   "title_len": 47,
+   "desc_len": 150,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/the-capricornian",
+   "file": "lenders/the-capricornian.html",
+   "title": "The Capricornian home loan rates from 6.34% | RateWatch AU",
+   "title_len": 58,
+   "desc_len": 144,
+   "gate_indexable": false,
+   "noindex": true,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/tiimely-home",
+   "file": "lenders/tiimely-home.html",
+   "title": "Tiimely Home home loan rates from 6.59% | RateWatch AU",
+   "title_len": 54,
+   "desc_len": 140,
+   "gate_indexable": false,
+   "noindex": true,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/ubank",
+   "file": "lenders/ubank.html",
+   "title": "UBank home loan rates from 6.39% | RateWatch AU",
+   "title_len": 47,
+   "desc_len": 150,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/unibank",
+   "file": "lenders/unibank.html",
+   "title": "UniBank home loan rates from 6.39% | RateWatch AU",
+   "title_len": 49,
+   "desc_len": 153,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/unity-bank",
+   "file": "lenders/unity-bank.html",
+   "title": "Unity Bank home loan rates from 6.24% | RateWatch AU",
+   "title_len": 52,
+   "desc_len": 155,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/unloan",
+   "file": "lenders/unloan.html",
+   "title": "Unloan home loan rates from 6.39% | RateWatch AU",
+   "title_len": 48,
+   "desc_len": 150,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/up",
+   "file": "lenders/up.html",
+   "title": "Up home loan rates from 6.45% | RateWatch AU",
+   "title_len": 44,
+   "desc_len": 147,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/virgin-money",
+   "file": "lenders/virgin-money.html",
+   "title": "Virgin Money home loan rates from 6.34% | RateWatch AU",
+   "title_len": 54,
+   "desc_len": 142,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/wlth",
+   "file": "lenders/wlth.html",
+   "title": "WLTH home loan rates from 6.79% | RateWatch AU",
+   "title_len": 46,
+   "desc_len": 148,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/westpac",
+   "file": "lenders/westpac.html",
+   "title": "Westpac home loan rates from 6.49% | RateWatch AU",
+   "title_len": 49,
+   "desc_len": 153,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/homeloans-com-au",
+   "file": "lenders/homeloans-com-au.html",
+   "title": "homeloans.com.au home loan rates from 7.29% | RateWatch AU",
+   "title_len": 58,
+   "desc_len": 144,
+   "gate_indexable": false,
+   "noindex": true,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/lenders/loans-com-au",
+   "file": "lenders/loans-com-au.html",
+   "title": "loans.com.au home loan rates from 6.34% | RateWatch AU",
+   "title_len": 54,
+   "desc_len": 141,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/best/variable-owner-occupier",
+   "file": "best/variable-owner-occupier.html",
+   "title": "Lowest variable home loan rates: 5.99% | RateWatch AU",
+   "title_len": 53,
+   "desc_len": 142,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/best/fixed-rate",
+   "file": "best/fixed-rate.html",
+   "title": "Lowest fixed home loan rates: 6.24% | RateWatch AU",
+   "title_len": 50,
+   "desc_len": 149,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/best/fixed-1-year",
+   "file": "best/fixed-1-year.html",
+   "title": "Lowest 1-year fixed home loan rates: 6.34% | RateWatch AU",
+   "title_len": 57,
+   "desc_len": 146,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/best/fixed-2-year",
+   "file": "best/fixed-2-year.html",
+   "title": "Lowest 2-year fixed home loan rates: 6.29% | RateWatch AU",
+   "title_len": 57,
+   "desc_len": 146,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/best/fixed-3-year",
+   "file": "best/fixed-3-year.html",
+   "title": "Lowest 3-year fixed home loan rates: 6.24% | RateWatch AU",
+   "title_len": 57,
+   "desc_len": 146,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/best/fixed-4-year",
+   "file": "best/fixed-4-year.html",
+   "title": "Lowest 4-year fixed home loan rates: 6.29% | RateWatch AU",
+   "title_len": 57,
+   "desc_len": 146,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/best/fixed-5-year",
+   "file": "best/fixed-5-year.html",
+   "title": "Lowest 5-year fixed home loan rates: 6.29% | RateWatch AU",
+   "title_len": 57,
+   "desc_len": 146,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/best/investor-variable",
+   "file": "best/investor-variable.html",
+   "title": "Lowest investor variable home loan rates: 6.49%",
+   "title_len": 47,
+   "desc_len": 151,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/best/investor-fixed-3-year",
+   "file": "best/investor-fixed-3-year.html",
+   "title": "Lowest investor 3-year fixed home loan rates: 6.39%",
+   "title_len": 51,
+   "desc_len": 155,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/best/interest-only",
+   "file": "best/interest-only.html",
+   "title": "Lowest interest-only home loan rates: 6.34% | RateWatch AU",
+   "title_len": 58,
+   "desc_len": 148,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/best/offset",
+   "file": "best/offset.html",
+   "title": "Lowest offset home loan rates: 6.24% | RateWatch AU",
+   "title_len": 51,
+   "desc_len": 141,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/best/no-annual-fee",
+   "file": "best/no-annual-fee.html",
+   "title": "Lowest no-annual-fee home loan rates: 5.99% | RateWatch AU",
+   "title_len": 58,
+   "desc_len": 148,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/best/high-lvr",
+   "file": "best/high-lvr.html",
+   "title": "Lowest low-deposit home loan rates: 6.34% | RateWatch AU",
+   "title_len": 56,
+   "desc_len": 146,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/best/big-four-bank-rates",
+   "file": "best/big-four-bank-rates.html",
+   "title": "Lowest big four bank home loan rates: 6.39% | RateWatch AU",
+   "title_len": 58,
+   "desc_len": 147,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/best/green-home-loans",
+   "file": "best/green-home-loans.html",
+   "title": "Lowest green home loan rates: 6.04% | RateWatch AU",
+   "title_len": 50,
+   "desc_len": 148,
+   "gate_indexable": false,
+   "noindex": true,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/best/first-home-buyer",
+   "file": "best/first-home-buyer.html",
+   "title": "Lowest first home buyer home loan rates: 6.34%",
+   "title_len": 46,
+   "desc_len": 150,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/compare",
+   "file": "compare/index.html",
+   "title": "Compare Australian lenders' home loan rates side by side",
+   "title_len": 56,
+   "desc_len": 151,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/compare/anz-vs-nab",
+   "file": "compare/anz-vs-nab.html",
+   "title": "ANZ vs NAB home loan rates | RateWatch AU",
+   "title_len": 41,
+   "desc_len": 141,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/compare/anz-vs-westpac",
+   "file": "compare/anz-vs-westpac.html",
+   "title": "ANZ vs Westpac home loan rates | RateWatch AU",
+   "title_len": 45,
+   "desc_len": 143,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/compare/commonwealth-bank-vs-anz",
+   "file": "compare/commonwealth-bank-vs-anz.html",
+   "title": "Commonwealth Bank vs ANZ home loan rates | RateWatch AU",
+   "title_len": 55,
+   "desc_len": 149,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/compare/commonwealth-bank-vs-nab",
+   "file": "compare/commonwealth-bank-vs-nab.html",
+   "title": "Commonwealth Bank vs NAB home loan rates | RateWatch AU",
+   "title_len": 55,
+   "desc_len": 149,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/compare/commonwealth-bank-vs-westpac",
+   "file": "compare/commonwealth-bank-vs-westpac.html",
+   "title": "Commonwealth Bank vs Westpac home loan rates | RateWatch AU",
+   "title_len": 59,
+   "desc_len": 153,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/compare/nab-vs-westpac",
+   "file": "compare/nab-vs-westpac.html",
+   "title": "NAB vs Westpac home loan rates | RateWatch AU",
+   "title_len": 45,
+   "desc_len": 143,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/compare/anz-vs-ing",
+   "file": "compare/anz-vs-ing.html",
+   "title": "ANZ vs ING home loan rates | RateWatch AU",
+   "title_len": 41,
+   "desc_len": 141,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/compare/anz-vs-macquarie",
+   "file": "compare/anz-vs-macquarie.html",
+   "title": "ANZ vs Macquarie Bank home loan rates | RateWatch AU",
+   "title_len": 52,
+   "desc_len": 146,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/compare/commonwealth-bank-vs-bendigo-bank",
+   "file": "compare/commonwealth-bank-vs-bendigo-bank.html",
+   "title": "Commonwealth Bank vs Bendigo Bank home loan rates",
+   "title_len": 49,
+   "desc_len": 142,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/compare/commonwealth-bank-vs-ing",
+   "file": "compare/commonwealth-bank-vs-ing.html",
+   "title": "Commonwealth Bank vs ING home loan rates | RateWatch AU",
+   "title_len": 55,
+   "desc_len": 149,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/compare/commonwealth-bank-vs-macquarie",
+   "file": "compare/commonwealth-bank-vs-macquarie.html",
+   "title": "Commonwealth Bank vs Macquarie Bank home loan rates",
+   "title_len": 51,
+   "desc_len": 144,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/compare/commonwealth-bank-vs-ubank",
+   "file": "compare/commonwealth-bank-vs-ubank.html",
+   "title": "Commonwealth Bank vs UBank home loan rates | RateWatch AU",
+   "title_len": 57,
+   "desc_len": 151,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/compare/nab-vs-bendigo-bank",
+   "file": "compare/nab-vs-bendigo-bank.html",
+   "title": "NAB vs Bendigo Bank home loan rates | RateWatch AU",
+   "title_len": 50,
+   "desc_len": 144,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/compare/nab-vs-ing",
+   "file": "compare/nab-vs-ing.html",
+   "title": "NAB vs ING home loan rates | RateWatch AU",
+   "title_len": 41,
+   "desc_len": 141,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/compare/nab-vs-macquarie",
+   "file": "compare/nab-vs-macquarie.html",
+   "title": "NAB vs Macquarie Bank home loan rates | RateWatch AU",
+   "title_len": 52,
+   "desc_len": 146,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/compare/westpac-vs-ing",
+   "file": "compare/westpac-vs-ing.html",
+   "title": "Westpac vs ING home loan rates | RateWatch AU",
+   "title_len": 45,
+   "desc_len": 143,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/compare/westpac-vs-macquarie",
+   "file": "compare/westpac-vs-macquarie.html",
+   "title": "Westpac vs Macquarie Bank home loan rates | RateWatch AU",
+   "title_len": 56,
+   "desc_len": 150,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/compare/ing-vs-bendigo-bank",
+   "file": "compare/ing-vs-bendigo-bank.html",
+   "title": "ING vs Bendigo Bank home loan rates | RateWatch AU",
+   "title_len": 50,
+   "desc_len": 144,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/compare/macquarie-vs-bendigo-bank",
+   "file": "compare/macquarie-vs-bendigo-bank.html",
+   "title": "Macquarie Bank vs Bendigo Bank home loan rates",
+   "title_len": 46,
+   "desc_len": 155,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/compare/macquarie-vs-ing",
+   "file": "compare/macquarie-vs-ing.html",
+   "title": "Macquarie Bank vs ING home loan rates | RateWatch AU",
+   "title_len": 52,
+   "desc_len": 146,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-01"
+  },
+  {
+   "path": "/widget",
+   "file": "widget.html",
+   "title": "Embed live Australian home loan rates on your site",
+   "title_len": 50,
+   "desc_len": 150,
+   "gate_indexable": false,
+   "noindex": true,
+   "lastmod": "2027-01-01"
+  }
+ ],
+ "alias_stubs": {
+  "/lenders/up-home": "/lenders/up",
+  "/lenders/up-home-loan": "/lenders/up",
+  "/lenders/homestar": "/lenders/homestar-finance",
+  "/lenders/reduce-home-loans": "/lenders/reduce",
+  "/best/cheapest-variable": "/best/variable-owner-occupier",
+  "/best/3-year-fixed": "/best/fixed-3-year",
+  "/best/no-fee": "/best/no-annual-fee",
+  "/best/low-deposit": "/best/high-lvr",
+  "/best/investor": "/best/investor-variable"
+ },
+ "sitemap": {
+  "count": 120,
+  "urls": [
+   "https://clawdbruno.github.io/ratewatch-au/",
+   "https://clawdbruno.github.io/ratewatch-au/lenders",
+   "https://clawdbruno.github.io/ratewatch-au/best",
+   "https://clawdbruno.github.io/ratewatch-au/rba",
+   "https://clawdbruno.github.io/ratewatch-au/rba/pass-through",
+   "https://clawdbruno.github.io/ratewatch-au/rba/next-decision",
+   "https://clawdbruno.github.io/ratewatch-au/rba/decisions/2026-11-04",
+   "https://clawdbruno.github.io/ratewatch-au/rba/decisions/2026-09-30",
+   "https://clawdbruno.github.io/ratewatch-au/rba/decisions/2026-05-06",
+   "https://clawdbruno.github.io/ratewatch-au/rba/decisions/2026-03-18",
+   "https://clawdbruno.github.io/ratewatch-au/rba/decisions/2026-02-04",
+   "https://clawdbruno.github.io/ratewatch-au/rba/decisions/2025-08-13",
+   "https://clawdbruno.github.io/ratewatch-au/rba/decisions/2025-05-21",
+   "https://clawdbruno.github.io/ratewatch-au/rba/decisions/2025-02-19",
+   "https://clawdbruno.github.io/ratewatch-au/rba/decisions/2023-11-08",
+   "https://clawdbruno.github.io/ratewatch-au/rba/decisions/2023-06-07",
+   "https://clawdbruno.github.io/ratewatch-au/rba/decisions/2023-05-03",
+   "https://clawdbruno.github.io/ratewatch-au/rba/decisions/2023-03-08",
+   "https://clawdbruno.github.io/ratewatch-au/rba/decisions/2023-02-08",
+   "https://clawdbruno.github.io/ratewatch-au/rba/decisions/2022-12-07",
+   "https://clawdbruno.github.io/ratewatch-au/rba/decisions/2022-11-02",
+   "https://clawdbruno.github.io/ratewatch-au/rba/decisions/2022-10-05",
+   "https://clawdbruno.github.io/ratewatch-au/rba/decisions/2022-09-07",
+   "https://clawdbruno.github.io/ratewatch-au/rba/decisions/2022-08-03",
+   "https://clawdbruno.github.io/ratewatch-au/rba/decisions/2022-07-06",
+   "https://clawdbruno.github.io/ratewatch-au/rba/decisions/2022-06-08",
+   "https://clawdbruno.github.io/ratewatch-au/rba/decisions/2022-05-04",
+   "https://clawdbruno.github.io/ratewatch-au/rba/decisions/2020-11-04",
+   "https://clawdbruno.github.io/ratewatch-au/rba/decisions/2020-03-20",
+   "https://clawdbruno.github.io/ratewatch-au/news",
+   "https://clawdbruno.github.io/ratewatch-au/news/rba/2026-12-08",
+   "https://clawdbruno.github.io/ratewatch-au/news/rba/2026-11-03",
+   "https://clawdbruno.github.io/ratewatch-au/news/rba/2026-09-29",
+   "https://clawdbruno.github.io/ratewatch-au/news/rba/2026-08-11",
+   "https://clawdbruno.github.io/ratewatch-au/news/2027-01",
+   "https://clawdbruno.github.io/ratewatch-au/news/2026-12",
+   "https://clawdbruno.github.io/ratewatch-au/about",
+   "https://clawdbruno.github.io/ratewatch-au/api",
+   "https://clawdbruno.github.io/ratewatch-au/rate-match",
+   "https://clawdbruno.github.io/ratewatch-au/refinance",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/amp",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/anz",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/bank-australia",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/bank-first",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/bank-of-melbourne",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/bank-of-queensland",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/banksa",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/bankvic",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/bankwest",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/bendigo-bank",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/beyond-bank",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/commonwealth-bank",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/firefighters-mutual-bank",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/gateway-bank",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/great-southern-bank",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/greater-bank",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/hsbc",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/health-professionals-bank",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/heritage-bank",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/homestar-finance",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/horizon-bank",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/imb",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/ing",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/me-bank",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/macquarie",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/mystate-bank",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/nab",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/nrma-home-loans",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/newcastle-permanent",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/people-first-bank",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/police-bank",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/reduce",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/regional-australia-bank",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/st-george",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/teachers-mutual-bank",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/ubank",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/unibank",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/unity-bank",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/unloan",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/up",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/virgin-money",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/wlth",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/westpac",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/loans-com-au",
+   "https://clawdbruno.github.io/ratewatch-au/best/variable-owner-occupier",
+   "https://clawdbruno.github.io/ratewatch-au/best/fixed-rate",
+   "https://clawdbruno.github.io/ratewatch-au/best/fixed-1-year",
+   "https://clawdbruno.github.io/ratewatch-au/best/fixed-2-year",
+   "https://clawdbruno.github.io/ratewatch-au/best/fixed-3-year",
+   "https://clawdbruno.github.io/ratewatch-au/best/fixed-4-year",
+   "https://clawdbruno.github.io/ratewatch-au/best/fixed-5-year",
+   "https://clawdbruno.github.io/ratewatch-au/best/investor-variable",
+   "https://clawdbruno.github.io/ratewatch-au/best/investor-fixed-3-year",
+   "https://clawdbruno.github.io/ratewatch-au/best/interest-only",
+   "https://clawdbruno.github.io/ratewatch-au/best/offset",
+   "https://clawdbruno.github.io/ratewatch-au/best/no-annual-fee",
+   "https://clawdbruno.github.io/ratewatch-au/best/high-lvr",
+   "https://clawdbruno.github.io/ratewatch-au/best/big-four-bank-rates",
+   "https://clawdbruno.github.io/ratewatch-au/best/first-home-buyer",
+   "https://clawdbruno.github.io/ratewatch-au/compare",
+   "https://clawdbruno.github.io/ratewatch-au/compare/anz-vs-nab",
+   "https://clawdbruno.github.io/ratewatch-au/compare/anz-vs-westpac",
+   "https://clawdbruno.github.io/ratewatch-au/compare/commonwealth-bank-vs-anz",
+   "https://clawdbruno.github.io/ratewatch-au/compare/commonwealth-bank-vs-nab",
+   "https://clawdbruno.github.io/ratewatch-au/compare/commonwealth-bank-vs-westpac",
+   "https://clawdbruno.github.io/ratewatch-au/compare/nab-vs-westpac",
+   "https://clawdbruno.github.io/ratewatch-au/compare/anz-vs-ing",
+   "https://clawdbruno.github.io/ratewatch-au/compare/anz-vs-macquarie",
+   "https://clawdbruno.github.io/ratewatch-au/compare/commonwealth-bank-vs-bendigo-bank",
+   "https://clawdbruno.github.io/ratewatch-au/compare/commonwealth-bank-vs-ing",
+   "https://clawdbruno.github.io/ratewatch-au/compare/commonwealth-bank-vs-macquarie",
+   "https://clawdbruno.github.io/ratewatch-au/compare/commonwealth-bank-vs-ubank",
+   "https://clawdbruno.github.io/ratewatch-au/compare/nab-vs-bendigo-bank",
+   "https://clawdbruno.github.io/ratewatch-au/compare/nab-vs-ing",
+   "https://clawdbruno.github.io/ratewatch-au/compare/nab-vs-macquarie",
+   "https://clawdbruno.github.io/ratewatch-au/compare/westpac-vs-ing",
+   "https://clawdbruno.github.io/ratewatch-au/compare/westpac-vs-macquarie",
+   "https://clawdbruno.github.io/ratewatch-au/compare/ing-vs-bendigo-bank",
+   "https://clawdbruno.github.io/ratewatch-au/compare/macquarie-vs-bendigo-bank",
+   "https://clawdbruno.github.io/ratewatch-au/compare/macquarie-vs-ing"
+  ]
+ },
+ "validation": {
+  "links_checked": 11352,
+  "errors": []
+ },
+ "warnings": []
+}

@@ -1,0 +1,124 @@
+{
+ "widget_version": "0.1",
+ "slug": "fixed-5-year",
+ "title": "Lowest 5-year fixed home loan rates",
+ "h1": "Lowest 5-year fixed home loan rates in Australia",
+ "url": "https://clawdbruno.github.io/ratewatch-au/best/fixed-5-year",
+ "generated_at": "2027-01-01T05:46:54Z",
+ "checked": "1 Jan 2027",
+ "total_products": 193,
+ "best_rate": 6.29,
+ "rows": [
+  {
+   "rank": 1,
+   "lender": "Macquarie Bank",
+   "lender_slug": "macquarie",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/macquarie",
+   "product": "Basic Home Loan (5yr fixed)",
+   "rate": 6.29,
+   "comparison": 6.45,
+   "lvr": "≤70%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/fixed-5-year"
+  },
+  {
+   "rank": 2,
+   "lender": "Bank First",
+   "lender_slug": "bank-first",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bank-first",
+   "product": "Premier Package Home Loan (5yr fixed)",
+   "rate": 6.39,
+   "comparison": 6.94,
+   "lvr": "≤80%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/fixed-5-year"
+  },
+  {
+   "rank": 3,
+   "lender": "UBank",
+   "lender_slug": "ubank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/ubank",
+   "product": "Flex Fixed Rate Home Loan (5yr fixed)",
+   "rate": 6.49,
+   "comparison": 6.78,
+   "lvr": "≤60%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/fixed-5-year"
+  },
+  {
+   "rank": 4,
+   "lender": "Unity Bank",
+   "lender_slug": "unity-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/unity-bank",
+   "product": "Fixed Rate Home Loan (5yr fixed)",
+   "rate": 6.55,
+   "comparison": 6.65,
+   "lvr": null,
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/fixed-5-year"
+  },
+  {
+   "rank": 5,
+   "lender": "NAB",
+   "lender_slug": "nab",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/nab",
+   "product": "NAB Tailored Home Loan - Principal and Interest - Owner Occupier (5yr fixed)",
+   "rate": 6.59,
+   "comparison": 7.1,
+   "lvr": "≤60%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/fixed-5-year"
+  },
+  {
+   "rank": 6,
+   "lender": "Greater Bank",
+   "lender_slug": "greater-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/greater-bank",
+   "product": "Ultimate Home Loan (5yr fixed)",
+   "rate": 6.59,
+   "comparison": 7.79,
+   "lvr": null,
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/fixed-5-year"
+  },
+  {
+   "rank": 7,
+   "lender": "Newcastle Permanent",
+   "lender_slug": "newcastle-permanent",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/newcastle-permanent",
+   "product": "Premium Plus Package Fixed Rate Home Loan (5yr fixed)",
+   "rate": 6.59,
+   "comparison": 7.84,
+   "lvr": "≤80%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/fixed-5-year"
+  },
+  {
+   "rank": 8,
+   "lender": "Police Bank",
+   "lender_slug": "police-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/police-bank",
+   "product": "Police Value Home Loan (5yr fixed)",
+   "rate": 6.64,
+   "comparison": 6.6,
+   "lvr": "≤60%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/fixed-5-year"
+  },
+  {
+   "rank": 9,
+   "lender": "People First Bank",
+   "lender_slug": "people-first-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/people-first-bank",
+   "product": "Fixed Rate Home Loan (5yr fixed)",
+   "rate": 6.64,
+   "comparison": 6.64,
+   "lvr": "≤80%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/fixed-5-year"
+  },
+  {
+   "rank": 10,
+   "lender": "Horizon Bank",
+   "lender_slug": "horizon-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/horizon-bank",
+   "product": "Horizon Bank Fixed Rate Home Loan",
+   "rate": 6.64,
+   "comparison": 6.94,
+   "lvr": "≤70%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/fixed-5-year"
+  }
+ ],
+ "note": "RateWatch AU is not a credit adviser or mortgage broker. We show advertised rates and facts only; we do not recommend a loan and we do not assess whether you qualify."
+}

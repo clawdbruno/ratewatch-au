@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mortgage rate data API and CSV | RateWatch AU</title>
+<meta name="description" content="Australian home loan rate data via API or CSV: all lenders, products, comparison rates and rate history. Starter $99/mo, Pro $299/mo, free demo.">
+<link rel="canonical" href="https://clawdbruno.github.io/ratewatch-au/api">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RateWatch AU">
+<meta property="og:title" content="Mortgage rate data API and CSV | RateWatch AU">
+<meta property="og:description" content="Australian home loan rate data via API or CSV: all lenders, products, comparison rates and rate history. Starter $99/mo, Pro $299/mo, free demo.">
+<meta property="og:url" content="https://clawdbruno.github.io/ratewatch-au/api">
+<link rel="stylesheet" href="/ratewatch-au/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://clawdbruno.github.io/ratewatch-au/api#webpage", "name": "Mortgage rate data API and CSV | RateWatch AU", "description": "Australian home loan rate data via API or CSV: all lenders, products, comparison rates and rate history. Starter $99/mo, Pro $299/mo, free demo.", "url": "https://clawdbruno.github.io/ratewatch-au/api", "dateModified": "2027-01-01T05:46:54Z", "inLanguage": "en-AU", "isPartOf": {"@type": "WebSite", "name": "RateWatch AU", "url": "https://clawdbruno.github.io/ratewatch-au/"}, "publisher": {"@type": "Organization", "name": "RateWatch AU", "url": "https://clawdbruno.github.io/ratewatch-au/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://clawdbruno.github.io/ratewatch-au/"}, {"@type": "ListItem", "position": 2, "name": "Data API", "item": "https://clawdbruno.github.io/ratewatch-au/api"}]}, {"@type": "SoftwareApplication", "name": "RateWatch AU Data API", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (HTTP JSON/CSV)", "url": "https://clawdbruno.github.io/ratewatch-au/api", "offers": [{"@type": "Offer", "name": "Starter", "price": "99", "priceCurrency": "AUD"}, {"@type": "Offer", "name": "Pro", "price": "299", "priceCurrency": "AUD"}]}]}</script>
+</head>
+<body>
+<header class="topbar"><div class="topbar-inner">
+  <a class="brand" href="/ratewatch-au/"><span class="brand-mark">RW</span><span class="brand-name">RateWatch <em>AU</em></span></a>
+  <nav class="nav" aria-label="Main"><a href="/ratewatch-au/">Home</a><a href="/ratewatch-au/lenders">Lenders</a><a href="/ratewatch-au/best">Best rates</a><a href="/ratewatch-au/rba">RBA cash rate</a><a href="/ratewatch-au/changes">Rate changes</a><a href="/ratewatch-au/about">About</a><a href="/ratewatch-au/api" class="active">Data API</a></nav>
+  <a class="tool-link" href="/app/">Open the rate tool →</a>
+</div></header>
+<main class="wrap">
+<h1>Mortgage rate data API and CSV</h1>
+<p class="lede">The dataset behind the tracker — 4,596 live products from 63 lenders, refreshed hourly, with rate history and change events — available as JSON and CSV. Put a live rate board on your own site, or feed your newsletter, app or research.</p>
+<div class="cards"><a class="card" href="/app/#/api"><div class="t">Demo — $0</div><div class="r">200 requests/day</div><div class="s">Free key to test the endpoints</div></a><a class="card" href="/app/#/api"><div class="t">Starter — $99/month</div><div class="r">10,000 requests/day</div><div class="s">All products, filters, CSV export</div></a><a class="card" href="/app/#/api"><div class="t">Pro — $299/month</div><div class="r">100,000 requests/day</div><div class="s">History, changes, highest limits</div></a></div>
+<p class="note">Keys are issued by hand and billed through Stripe. <a href="/app/#/api">Request a key in the tool</a>.</p>
+<h2>What you get</h2>
+<ul class="plain"><li><strong>All active products</strong> — lender, product, interest rate, comparison rate, fixed term, owner-occupier/investor, P&amp;I/interest-only, LVR band, fees, features, source and source URL.</li><li><strong>Filters and sorting</strong> — <code>type</code>, <code>term</code>, <code>purpose</code>, <code>repayment</code>, <code>kind</code>, <code>lender</code>, <code>lvr</code>, <code>feature</code>, <code>sort</code>, <code>limit</code>, <code>offset</code>.</li><li><strong>History and change events</strong> — every recorded rate move with old value, new value and delta.</li><li><strong>RBA aggregates</strong> — cash rate and official average lending rates included.</li><li><strong>Refresh hourly</strong>, with a per-key daily request cap.</li></ul>
+<h2>Endpoints and examples</h2>
+<ul class="plain"><li><code>GET /api/v1/products?type=fixed&amp;term=3&amp;purpose=owner_occupier&amp;limit=5</code> — Three-year fixed owner-occupier loans, cheapest first</li><li><code>GET /api/v1/products?loan_amount=600000&amp;lvr=80&amp;sort=cost&amp;limit=10</code> — What $600k at 80% LVR really costs over 3 years</li><li><code>GET /api/v1/lenders</code> — Every lender with its lowest rates</li><li><code>GET /api/v1/lender-stats</code> — Per-lender best/avg rates and market rank</li><li><code>GET /api/v1/changes?days=30&amp;limit=100</code> — Rate moves in the last 30 days</li><li><code>GET /api/v1/changes/digest?since=2027-01-01T00:00:00Z</code> — Digest: counts by lender and day, biggest moves</li><li><code>GET /api/v1/rba</code> — RBA cash rate and official average lending rates</li><li><code>GET /api/v1/history/123</code> — One product&#x27;s rate history and change events</li><li><code>GET /api/v1/history.csv?since=2026-01-01</code> — Full rate-history export</li><li><code>GET /api/v1/export.csv?lender=cba&amp;limit=500</code> — Filtered products as CSV</li><li><code>POST /api/v1/webhooks</code> — Register a webhook: {&quot;url&quot;: &quot;https://example.com/hook&quot;} — secret shown once</li><li><code>GET /api/v1/webhooks</code> — List your webhook endpoints</li><li><code>POST /api/v1/webhooks/{id}/test</code> — Send a signed test event now</li><li><code>DELETE /api/v1/webhooks/{id}</code> — Deactivate a webhook</li><li><code>POST /api/v1/key/rotate</code> — Get a new key; the old one stops working immediately</li></ul>
+<p>Authenticate with the <code>X-API-Key</code> header on every request. Prefix every path above with your RateWatch host:</p>
+<pre style="background:#0c1b2a;color:#e8eef3;padding:12px 14px;border-radius:10px;overflow-x:auto;font-size:12.5px">curl -H &quot;X-API-Key: &lt;your key&gt;&quot; &quot;https://your-ratewatch-host/api/v1/products?type=fixed&amp;term=3&amp;purpose=owner_occupier&amp;limit=5&quot;</pre
+<p class="note">Machine-readable description: <a href="/app/api/v1/openapi.json">OpenAPI 3.0 JSON</a> (public, no key needed).</p>
+<h2>Webhooks and signature check</h2>
+<p>Register an <code>https://</code> URL with <code>POST /api/v1/webhooks</code> (the secret is shown once). After each hourly refresh we POST new interest-rate moves — up to 200 per delivery — signed with HMAC-SHA256 over the exact request body. Verify the signature before parsing, with a constant-time compare.</p>
+<pre style="background:#0c1b2a;color:#e8eef3;padding:12px 14px;border-radius:10px;overflow-x:auto;font-size:12.5px">{
+  &quot;event&quot;: &quot;rate_changes&quot;,
+  &quot;generated_at&quot;: &quot;2027-01-01T05:00:00Z&quot;,
+  &quot;count&quot;: 2,
+  &quot;changes&quot;: [
+    {&quot;lender&quot;: &quot;Commonwealth Bank&quot;, &quot;lender_slug&quot;: &quot;cba&quot;, &quot;product&quot;: &quot;Fixed Rate (3yr fixed)&quot;,
+     &quot;rate_type&quot;: &quot;fixed&quot;, &quot;fixed_term_years&quot;: 3, &quot;purpose&quot;: &quot;owner_occupier&quot;,
+     &quot;repayment_type&quot;: &quot;principal_and_interest&quot;, &quot;lvr_band&quot;: null,
+     &quot;old_value&quot;: 5.99, &quot;new_value&quot;: 5.89, &quot;delta&quot;: -0.1, &quot;observed_at&quot;: &quot;2027-01-01T04:10:00Z&quot;}
+  ]
+}</pre
+<p class="note">Python (Django / FastAPI / Flask):</p>
+<pre style="background:#0c1b2a;color:#e8eef3;padding:12px 14px;border-radius:10px;overflow-x:auto;font-size:12.5px">import hmac, hashlib
+
+secret = &quot;whsec_rw_...&quot;            # from POST /api/v1/webhooks (shown once)
+raw = await request.body()          # exact bytes received, before any JSON parsing
+expected = &quot;sha256=&quot; + hmac.new(secret.encode(), raw, hashlib.sha256).hexdigest()
+given = request.headers.get(&quot;X-RateWatch-Signature&quot;, &quot;&quot;)
+if not hmac.compare_digest(expected, given):
+    return HttpResponse(status=400)</pre
+<p class="note">Node (Express with a raw body):</p>
+<pre style="background:#0c1b2a;color:#e8eef3;padding:12px 14px;border-radius:10px;overflow-x:auto;font-size:12.5px">const crypto = require(&quot;crypto&quot;);
+
+// rawBody must be the exact bytes received (e.g. bodyParser.raw({type:&quot;application/json&quot;}))
+const expected = &quot;sha256=&quot; + crypto.createHmac(&quot;sha256&quot;, secret).update(rawBody).digest(&quot;hex&quot;);
+const given = req.headers[&quot;x-ratewatch-signature&quot;] || &quot;&quot;;
+const ok = given.length === expected.length &amp;&amp;
+  crypto.timingSafeEqual(Buffer.from(given), Buffer.from(expected));
+if (!ok) return res.status(400).send(&quot;bad signature&quot;);</pre
+<h2>Rotate your key</h2>
+<p>Lost or leaked your key? Call <code>POST /api/v1/key/rotate</code> with your current key in the <code>X-API-Key</code> header. The response returns a fresh key once; the old key stops working immediately. Plan, daily cap, usage counters and registered webhooks stay attached. Rate-limited to 5 rotations per hour.</p>
+<pre style="background:#0c1b2a;color:#e8eef3;padding:12px 14px;border-radius:10px;overflow-x:auto;font-size:12.5px">curl -X POST -H &quot;X-API-Key: &lt;your key&gt;&quot; &quot;https://your-ratewatch-host/api/v1/key/rotate&quot;</pre
+<p class="note"><a href="/app/">Explore the tracker</a> · <a href="/ratewatch-au/about">method and sources</a> · <a href="/ratewatch-au/">today's lowest rates</a></p>
+<h2>Free on your own site</h2>
+<p>Not ready for an API key? The <a href="/ratewatch-au/widget">embeddable rate widget</a> puts one category's lowest rates on your broker or property site with a single script tag, attributed and linked back. Free, updated hourly.</p>
+</main>
+<footer><div class="footer-inner">
+  <div class="footer-links"><a href="/ratewatch-au/">Home</a><a href="/ratewatch-au/lenders">All lenders</a><a href="/ratewatch-au/compare">Compare lenders</a><a href="/ratewatch-au/best">Best rates</a><a href="/ratewatch-au/rate-match">Rate match</a><a href="/ratewatch-au/refinance">Refinance</a><a href="/ratewatch-au/rba">RBA cash rate</a><a href="/ratewatch-au/rba/pass-through">RBA pass-through</a><a href="/ratewatch-au/news">Monthly updates</a><a href="/ratewatch-au/changes">Rate changes</a><a href="/ratewatch-au/about">Methodology</a><a href="/ratewatch-au/api">Data API</a><a href="/app/">Rate tool</a></div>
+  <p>RateWatch AU is not a credit adviser or mortgage broker. We show advertised rates and facts only; we do not recommend a loan and we do not assess whether you qualify.</p>
+  <p class="fineprint">RateWatch AU may receive a referral fee if a partner broker assists you — it never changes the rates shown.</p>
+  <p class="fineprint">Rates checked 1 Jan 2027, 4:46 pm AEDT · 4,596 products from 63 lenders · 41 sources · updated hourly · <a href="/ratewatch-au/about">sources and method</a></p>
+</div></footer>
+</body>
+</html>

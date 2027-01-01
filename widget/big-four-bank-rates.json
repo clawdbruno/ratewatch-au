@@ -1,0 +1,58 @@
+{
+ "widget_version": "0.1",
+ "slug": "big-four-bank-rates",
+ "title": "Lowest big four bank home loan rates",
+ "h1": "Big four bank home loan rates",
+ "url": "https://clawdbruno.github.io/ratewatch-au/best/big-four-bank-rates",
+ "generated_at": "2027-01-01T05:46:54Z",
+ "checked": "1 Jan 2027",
+ "total_products": 133,
+ "best_rate": 6.39,
+ "rows": [
+  {
+   "rank": 1,
+   "lender": "ANZ",
+   "lender_slug": "anz",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/anz",
+   "product": "Simplicity PLUS (Owner Occupier, Principal and Interest, max lvr 60%)",
+   "rate": 6.39,
+   "comparison": 6.39,
+   "lvr": "≤60%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/big-four-bank-rates"
+  },
+  {
+   "rank": 2,
+   "lender": "NAB",
+   "lender_slug": "nab",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/nab",
+   "product": "NAB Tailored Home Loan - Principal and Interest - Owner Occupier (3yr fixed)",
+   "rate": 6.44,
+   "comparison": 7.16,
+   "lvr": "≤60%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/big-four-bank-rates"
+  },
+  {
+   "rank": 3,
+   "lender": "Westpac",
+   "lender_slug": "westpac",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/westpac",
+   "product": "Flexi First Option Home Loan (Online Offer)",
+   "rate": 6.49,
+   "comparison": 6.5,
+   "lvr": "≤70%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/big-four-bank-rates"
+  },
+  {
+   "rank": 4,
+   "lender": "Commonwealth Bank",
+   "lender_slug": "commonwealth-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/commonwealth-bank",
+   "product": "Fixed Rate with Wealth Package (Owner Occupier, Principal and Interest, max lvr 95%) (1 year)",
+   "rate": 6.49,
+   "comparison": 8.28,
+   "lvr": "≤95%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/big-four-bank-rates"
+  }
+ ],
+ "note": "RateWatch AU is not a credit adviser or mortgage broker. We show advertised rates and facts only; we do not recommend a loan and we do not assess whether you qualify."
+}

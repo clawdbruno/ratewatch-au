@@ -1,0 +1,6 @@
+/widget/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=300
+/widget.js
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=300

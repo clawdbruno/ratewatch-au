@@ -1,0 +1,124 @@
+{
+ "widget_version": "0.1",
+ "slug": "no-annual-fee",
+ "title": "Lowest no-annual-fee home loan rates",
+ "h1": "Lowest home loan rates with no annual fee",
+ "url": "https://clawdbruno.github.io/ratewatch-au/best/no-annual-fee",
+ "generated_at": "2027-01-01T05:46:54Z",
+ "checked": "1 Jan 2027",
+ "total_products": 1897,
+ "best_rate": 5.99,
+ "rows": [
+  {
+   "rank": 1,
+   "lender": "Summerland Bank",
+   "lender_slug": "summerland-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/summerland-bank",
+   "product": "Basic Home Loan Special Offer (LVR < 60%)",
+   "rate": 5.99,
+   "comparison": 6.05,
+   "lvr": "≤60%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/no-annual-fee"
+  },
+  {
+   "rank": 2,
+   "lender": "Unity Bank",
+   "lender_slug": "unity-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/unity-bank",
+   "product": "Momentum Home Loan",
+   "rate": 6.24,
+   "comparison": 6.29,
+   "lvr": "≤60%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/no-annual-fee"
+  },
+  {
+   "rank": 3,
+   "lender": "Macquarie Bank",
+   "lender_slug": "macquarie",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/macquarie",
+   "product": "Basic Home Loan (3yr fixed)",
+   "rate": 6.24,
+   "comparison": 6.48,
+   "lvr": "≤70%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/no-annual-fee"
+  },
+  {
+   "rank": 4,
+   "lender": "loans.com.au",
+   "lender_slug": "loans-com-au",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/loans-com-au",
+   "product": "Variable Bare Home Loan",
+   "rate": 6.34,
+   "comparison": 6.34,
+   "lvr": "≤75%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/no-annual-fee"
+  },
+  {
+   "rank": 5,
+   "lender": "Virgin Money",
+   "lender_slug": "virgin-money",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/virgin-money",
+   "product": "Lite Home Loan (loan >$150k)",
+   "rate": 6.34,
+   "comparison": 6.37,
+   "lvr": "≤60%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/no-annual-fee"
+  },
+  {
+   "rank": 6,
+   "lender": "Police Bank",
+   "lender_slug": "police-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/police-bank",
+   "product": "First Home Loan (5% Deposit Scheme)",
+   "rate": 6.34,
+   "comparison": 6.41,
+   "lvr": ">80%-98%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/no-annual-fee"
+  },
+  {
+   "rank": 7,
+   "lender": "BankVic",
+   "lender_slug": "bankvic",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bankvic",
+   "product": "Fixed Rate (2yr fixed)",
+   "rate": 6.34,
+   "comparison": 6.6,
+   "lvr": null,
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/no-annual-fee"
+  },
+  {
+   "rank": 8,
+   "lender": "Unloan",
+   "lender_slug": "unloan",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/unloan",
+   "product": "Unloan Home Loan",
+   "rate": 6.39,
+   "comparison": 6.32,
+   "lvr": "≤80%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/no-annual-fee"
+  },
+  {
+   "rank": 9,
+   "lender": "ANZ",
+   "lender_slug": "anz",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/anz",
+   "product": "Simplicity PLUS (Owner Occupier, Principal and Interest, max lvr 60%)",
+   "rate": 6.39,
+   "comparison": 6.39,
+   "lvr": "≤60%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/no-annual-fee"
+  },
+  {
+   "rank": 10,
+   "lender": "Greater Bank",
+   "lender_slug": "greater-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/greater-bank",
+   "product": "Great Rate Home Loan",
+   "rate": 6.39,
+   "comparison": 6.4,
+   "lvr": "≤80%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/no-annual-fee"
+  }
+ ],
+ "note": "RateWatch AU is not a credit adviser or mortgage broker. We show advertised rates and facts only; we do not recommend a loan and we do not assess whether you qualify."
+}

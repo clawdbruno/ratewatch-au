@@ -1,0 +1,124 @@
+{
+ "widget_version": "0.1",
+ "slug": "interest-only",
+ "title": "Lowest interest-only home loan rates",
+ "h1": "Lowest interest-only home loan rates in Australia",
+ "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only",
+ "generated_at": "2027-01-01T05:46:54Z",
+ "checked": "1 Jan 2027",
+ "total_products": 1937,
+ "best_rate": 6.34,
+ "rows": [
+  {
+   "rank": 1,
+   "lender": "Police Bank",
+   "lender_slug": "police-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/police-bank",
+   "product": "First Home Loan – Interest Only (5% Deposit Scheme)",
+   "rate": 6.34,
+   "comparison": 6.41,
+   "lvr": ">80%-98%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
+  },
+  {
+   "rank": 2,
+   "lender": "BankVic",
+   "lender_slug": "bankvic",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bankvic",
+   "product": "Special Offer Variable Rate",
+   "rate": 6.49,
+   "comparison": 6.49,
+   "lvr": null,
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
+  },
+  {
+   "rank": 3,
+   "lender": "Bank Orange",
+   "lender_slug": "bank-orange",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bank-orange",
+   "product": "Bank Orange Premium Fixed Home Loan",
+   "rate": 6.54,
+   "comparison": 6.99,
+   "lvr": null,
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
+  },
+  {
+   "rank": 4,
+   "lender": "NAB",
+   "lender_slug": "nab",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/nab",
+   "product": "NAB Tailored Home Loan - Interest Only in Advance - Residential Investor (3yr fixed)",
+   "rate": 6.54,
+   "comparison": 7.51,
+   "lvr": "≤60%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
+  },
+  {
+   "rank": 5,
+   "lender": "Bendigo Bank",
+   "lender_slug": "bendigo-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bendigo-bank",
+   "product": "Express Home Loan (Investor)",
+   "rate": 6.59,
+   "comparison": 6.73,
+   "lvr": null,
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
+  },
+  {
+   "rank": 6,
+   "lender": "Macquarie Bank",
+   "lender_slug": "macquarie",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/macquarie",
+   "product": "Basic Home Loan (3yr fixed)",
+   "rate": 6.59,
+   "comparison": 6.79,
+   "lvr": "≤70%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
+  },
+  {
+   "rank": 7,
+   "lender": "UBank",
+   "lender_slug": "ubank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/ubank",
+   "product": "Flex Fixed Rate Home Loan (3yr fixed)",
+   "rate": 6.59,
+   "comparison": 6.82,
+   "lvr": "≤60%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
+  },
+  {
+   "rank": 8,
+   "lender": "Commonwealth Bank",
+   "lender_slug": "commonwealth-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/commonwealth-bank",
+   "product": "Digi Home Loan (Owner Occupier, Interest Only, max lvr 80%)",
+   "rate": 6.63,
+   "comparison": 6.47,
+   "lvr": "≤80%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
+  },
+  {
+   "rank": 9,
+   "lender": "Teachers Mutual Bank",
+   "lender_slug": "teachers-mutual-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/teachers-mutual-bank",
+   "product": "Your Way Plus Home Loan (1yr fixed)",
+   "rate": 6.64,
+   "comparison": 6.75,
+   "lvr": "≤60%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
+  },
+  {
+   "rank": 10,
+   "lender": "UniBank",
+   "lender_slug": "unibank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/unibank",
+   "product": "Your Way Plus Home Loan (1yr fixed)",
+   "rate": 6.64,
+   "comparison": 6.75,
+   "lvr": "≤60%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
+  }
+ ],
+ "note": "RateWatch AU is not a credit adviser or mortgage broker. We show advertised rates and facts only; we do not recommend a loan and we do not assess whether you qualify."
+}

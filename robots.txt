@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /ratewatch-au/api/
+Disallow: /ratewatch-au/go/
+Disallow: /ratewatch-au/app
+Disallow: /ratewatch-au/app/
+Disallow: /go/
+Disallow: /app/
+
+Sitemap: https://clawdbruno.github.io/ratewatch-au/sitemap.xml

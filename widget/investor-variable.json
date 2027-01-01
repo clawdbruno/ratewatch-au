@@ -1,0 +1,124 @@
+{
+ "widget_version": "0.1",
+ "slug": "investor-variable",
+ "title": "Lowest investor variable home loan rates",
+ "h1": "Lowest investor variable home loan rates in Australia",
+ "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable",
+ "generated_at": "2027-01-01T05:46:54Z",
+ "checked": "1 Jan 2027",
+ "total_products": 399,
+ "best_rate": 6.49,
+ "rows": [
+  {
+   "rank": 1,
+   "lender": "Virgin Money",
+   "lender_slug": "virgin-money",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/virgin-money",
+   "product": "Lite Home Loan (loan >$150k, Investor)",
+   "rate": 6.49,
+   "comparison": 6.52,
+   "lvr": "≤60%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable"
+  },
+  {
+   "rank": 2,
+   "lender": "Unloan",
+   "lender_slug": "unloan",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/unloan",
+   "product": "Unloan Home Loan (Investor)",
+   "rate": 6.54,
+   "comparison": 6.47,
+   "lvr": "≤80%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable"
+  },
+  {
+   "rank": 3,
+   "lender": "Bank Australia",
+   "lender_slug": "bank-australia",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bank-australia",
+   "product": "Clean Energy Home Loan (New Build) (Investor)",
+   "rate": 6.54,
+   "comparison": 6.83,
+   "lvr": "≤90%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable"
+  },
+  {
+   "rank": 4,
+   "lender": "Tiimely Home",
+   "lender_slug": "tiimely-home",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/tiimely-home",
+   "product": "Variable Home Loan INV P&I",
+   "rate": 6.59,
+   "comparison": 6.59,
+   "lvr": "≤70%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable"
+  },
+  {
+   "rank": 5,
+   "lender": "ING",
+   "lender_slug": "ing",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/ing",
+   "product": "Mortgage Simplifier (Investor)",
+   "rate": 6.59,
+   "comparison": 6.62,
+   "lvr": "≤60%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable"
+  },
+  {
+   "rank": 6,
+   "lender": "AMP",
+   "lender_slug": "amp",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/amp",
+   "product": "AMP Essential Home Loan (Investor, Loan $750,000+)",
+   "rate": 6.59,
+   "comparison": 6.62,
+   "lvr": "≤60%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable"
+  },
+  {
+   "rank": 7,
+   "lender": "Bank First",
+   "lender_slug": "bank-first",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bank-first",
+   "product": "Basic Home Loan (Investor)",
+   "rate": 6.59,
+   "comparison": 6.64,
+   "lvr": "≤60%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable"
+  },
+  {
+   "rank": 8,
+   "lender": "Bendigo Bank",
+   "lender_slug": "bendigo-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bendigo-bank",
+   "product": "Express Home Loan (Investor)",
+   "rate": 6.59,
+   "comparison": 6.74,
+   "lvr": null,
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable"
+  },
+  {
+   "rank": 9,
+   "lender": "Up",
+   "lender_slug": "up",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/up",
+   "product": "Up Home Variable Rate Loan (Investor)",
+   "rate": 6.6,
+   "comparison": 6.6,
+   "lvr": null,
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable"
+  },
+  {
+   "rank": 10,
+   "lender": "Unity Bank",
+   "lender_slug": "unity-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/unity-bank",
+   "product": "Momentum Home Loan (Investor)",
+   "rate": 6.6,
+   "comparison": 6.65,
+   "lvr": "≤60%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable"
+  }
+ ],
+ "note": "RateWatch AU is not a credit adviser or mortgage broker. We show advertised rates and facts only; we do not recommend a loan and we do not assess whether you qualify."
+}

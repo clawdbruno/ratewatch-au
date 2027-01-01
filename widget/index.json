@@ -1,0 +1,150 @@
+{
+ "widget_version": "0.1",
+ "generated_at": "2027-01-01T05:46:54Z",
+ "default_category": "variable-owner-occupier",
+ "script": "https://clawdbruno.github.io/ratewatch-au/widget.js",
+ "categories": [
+  {
+   "slug": "variable-owner-occupier",
+   "title": "Lowest variable home loan rates",
+   "noun": "variable home loan",
+   "best_rate": 5.99,
+   "total_products": 486,
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/variable-owner-occupier",
+   "file": "https://clawdbruno.github.io/ratewatch-au/widget/variable-owner-occupier.json"
+  },
+  {
+   "slug": "fixed-rate",
+   "title": "Lowest fixed home loan rates",
+   "noun": "fixed home loan",
+   "best_rate": 6.24,
+   "total_products": 955,
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/fixed-rate",
+   "file": "https://clawdbruno.github.io/ratewatch-au/widget/fixed-rate.json"
+  },
+  {
+   "slug": "fixed-1-year",
+   "title": "Lowest 1-year fixed home loan rates",
+   "noun": "1-year fixed home loan",
+   "best_rate": 6.34,
+   "total_products": 198,
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/fixed-1-year",
+   "file": "https://clawdbruno.github.io/ratewatch-au/widget/fixed-1-year.json"
+  },
+  {
+   "slug": "fixed-2-year",
+   "title": "Lowest 2-year fixed home loan rates",
+   "noun": "2-year fixed home loan",
+   "best_rate": 6.29,
+   "total_products": 192,
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/fixed-2-year",
+   "file": "https://clawdbruno.github.io/ratewatch-au/widget/fixed-2-year.json"
+  },
+  {
+   "slug": "fixed-3-year",
+   "title": "Lowest 3-year fixed home loan rates",
+   "noun": "3-year fixed home loan",
+   "best_rate": 6.24,
+   "total_products": 204,
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/fixed-3-year",
+   "file": "https://clawdbruno.github.io/ratewatch-au/widget/fixed-3-year.json"
+  },
+  {
+   "slug": "fixed-4-year",
+   "title": "Lowest 4-year fixed home loan rates",
+   "noun": "4-year fixed home loan",
+   "best_rate": 6.29,
+   "total_products": 164,
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/fixed-4-year",
+   "file": "https://clawdbruno.github.io/ratewatch-au/widget/fixed-4-year.json"
+  },
+  {
+   "slug": "fixed-5-year",
+   "title": "Lowest 5-year fixed home loan rates",
+   "noun": "5-year fixed home loan",
+   "best_rate": 6.29,
+   "total_products": 193,
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/fixed-5-year",
+   "file": "https://clawdbruno.github.io/ratewatch-au/widget/fixed-5-year.json"
+  },
+  {
+   "slug": "investor-variable",
+   "title": "Lowest investor variable home loan rates",
+   "noun": "investor variable home loan",
+   "best_rate": 6.49,
+   "total_products": 399,
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable",
+   "file": "https://clawdbruno.github.io/ratewatch-au/widget/investor-variable.json"
+  },
+  {
+   "slug": "investor-fixed-3-year",
+   "title": "Lowest investor 3-year fixed home loan rates",
+   "noun": "investor 3-year fixed home loan",
+   "best_rate": 6.39,
+   "total_products": 174,
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-fixed-3-year",
+   "file": "https://clawdbruno.github.io/ratewatch-au/widget/investor-fixed-3-year.json"
+  },
+  {
+   "slug": "interest-only",
+   "title": "Lowest interest-only home loan rates",
+   "noun": "interest-only home loan",
+   "best_rate": 6.34,
+   "total_products": 1937,
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only",
+   "file": "https://clawdbruno.github.io/ratewatch-au/widget/interest-only.json"
+  },
+  {
+   "slug": "offset",
+   "title": "Lowest offset home loan rates",
+   "noun": "offset home loan",
+   "best_rate": 6.24,
+   "total_products": 1564,
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/offset",
+   "file": "https://clawdbruno.github.io/ratewatch-au/widget/offset.json"
+  },
+  {
+   "slug": "no-annual-fee",
+   "title": "Lowest no-annual-fee home loan rates",
+   "noun": "no-annual-fee home loan",
+   "best_rate": 5.99,
+   "total_products": 1897,
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/no-annual-fee",
+   "file": "https://clawdbruno.github.io/ratewatch-au/widget/no-annual-fee.json"
+  },
+  {
+   "slug": "high-lvr",
+   "title": "Lowest low-deposit home loan rates",
+   "noun": "low-deposit home loan",
+   "best_rate": 6.34,
+   "total_products": 1541,
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/high-lvr",
+   "file": "https://clawdbruno.github.io/ratewatch-au/widget/high-lvr.json"
+  },
+  {
+   "slug": "big-four-bank-rates",
+   "title": "Lowest big four bank home loan rates",
+   "noun": "big four bank home loan",
+   "best_rate": 6.39,
+   "total_products": 133,
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/big-four-bank-rates",
+   "file": "https://clawdbruno.github.io/ratewatch-au/widget/big-four-bank-rates.json"
+  },
+  {
+   "slug": "first-home-buyer",
+   "title": "Lowest first home buyer home loan rates",
+   "noun": "first home buyer home loan",
+   "best_rate": 6.34,
+   "total_products": 116,
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/first-home-buyer",
+   "file": "https://clawdbruno.github.io/ratewatch-au/widget/first-home-buyer.json"
+  }
+ ],
+ "aliases": {
+  "cheapest-variable": "variable-owner-occupier",
+  "3-year-fixed": "fixed-3-year",
+  "no-fee": "no-annual-fee",
+  "low-deposit": "high-lvr",
+  "investor": "investor-variable"
+ }
+}

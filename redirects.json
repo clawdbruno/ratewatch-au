@@ -1,0 +1,15 @@
+{
+ "lenders": {
+  "up-home": "up",
+  "up-home-loan": "up",
+  "homestar": "homestar-finance",
+  "reduce-home-loans": "reduce"
+ },
+ "best": {
+  "cheapest-variable": "variable-owner-occupier",
+  "3-year-fixed": "fixed-3-year",
+  "no-fee": "no-annual-fee",
+  "low-deposit": "high-lvr",
+  "investor": "investor-variable"
+ }
+}
