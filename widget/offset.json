@@ -4,9 +4,9 @@
  "title": "Lowest offset home loan rates",
  "h1": "Lowest home loan rates with an offset account",
  "url": "https://clawdbruno.github.io/ratewatch-au/best/offset",
- "generated_at": "2027-01-01T05:52:00Z",
+ "generated_at": "2027-01-01T07:35:11Z",
  "checked": "1 Jan 2027",
- "total_products": 1564,
+ "total_products": 1731,
  "best_rate": 6.24,
  "rows": [
   {
@@ -69,10 +69,10 @@
    "lender": "Gateway Bank",
    "lender_slug": "gateway-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/gateway-bank",
-   "product": "Green Plus Home Loans",
+   "product": "Green Plus Home Loan",
    "rate": 6.35,
    "comparison": 6.63,
-   "lvr": "≤80%",
+   "lvr": null,
    "url": "https://clawdbruno.github.io/ratewatch-au/best/offset"
   },
   {

@@ -4,9 +4,9 @@
  "title": "Lowest variable home loan rates",
  "h1": "Lowest variable home loan rates in Australia",
  "url": "https://clawdbruno.github.io/ratewatch-au/best/variable-owner-occupier",
- "generated_at": "2027-01-01T05:52:00Z",
+ "generated_at": "2027-01-01T07:35:11Z",
  "checked": "1 Jan 2027",
- "total_products": 486,
+ "total_products": 523,
  "best_rate": 5.99,
  "rows": [
   {
@@ -55,6 +55,17 @@
   },
   {
    "rank": 5,
+   "lender": "BCU Bank",
+   "lender_slug": "bcu-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bcu-bank",
+   "product": "OMG Home Loan (online rate)",
+   "rate": 6.34,
+   "comparison": 6.37,
+   "lvr": "≤60%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/variable-owner-occupier"
+  },
+  {
+   "rank": 6,
    "lender": "Police Bank",
    "lender_slug": "police-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/police-bank",
@@ -65,18 +76,18 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/variable-owner-occupier"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "lender": "Gateway Bank",
    "lender_slug": "gateway-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/gateway-bank",
-   "product": "Green Plus Home Loans",
+   "product": "Green Plus Home Loan",
    "rate": 6.35,
    "comparison": 6.63,
-   "lvr": "≤80%",
+   "lvr": null,
    "url": "https://clawdbruno.github.io/ratewatch-au/best/variable-owner-occupier"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "lender": "Bank Australia",
    "lender_slug": "bank-australia",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bank-australia",
@@ -87,7 +98,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/variable-owner-occupier"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "lender": "Unloan",
    "lender_slug": "unloan",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/unloan",
@@ -98,7 +109,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/variable-owner-occupier"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "lender": "ANZ",
    "lender_slug": "anz",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/anz",
@@ -106,17 +117,6 @@
    "rate": 6.39,
    "comparison": 6.39,
    "lvr": "≤60%",
-   "url": "https://clawdbruno.github.io/ratewatch-au/best/variable-owner-occupier"
-  },
-  {
-   "rank": 10,
-   "lender": "Greater Bank",
-   "lender_slug": "greater-bank",
-   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/greater-bank",
-   "product": "Great Rate Home Loan",
-   "rate": 6.39,
-   "comparison": 6.4,
-   "lvr": "≤80%",
    "url": "https://clawdbruno.github.io/ratewatch-au/best/variable-owner-occupier"
   }
  ],

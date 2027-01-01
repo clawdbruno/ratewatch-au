@@ -4,9 +4,9 @@
  "title": "Lowest no-annual-fee home loan rates",
  "h1": "Lowest home loan rates with no annual fee",
  "url": "https://clawdbruno.github.io/ratewatch-au/best/no-annual-fee",
- "generated_at": "2027-01-01T05:52:00Z",
+ "generated_at": "2027-01-01T07:35:11Z",
  "checked": "1 Jan 2027",
- "total_products": 1897,
+ "total_products": 2030,
  "best_rate": 5.99,
  "rows": [
   {
@@ -66,6 +66,17 @@
   },
   {
    "rank": 6,
+   "lender": "BCU Bank",
+   "lender_slug": "bcu-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bcu-bank",
+   "product": "OMG Home Loan (online rate)",
+   "rate": 6.34,
+   "comparison": 6.37,
+   "lvr": "≤60%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/no-annual-fee"
+  },
+  {
+   "rank": 7,
    "lender": "Police Bank",
    "lender_slug": "police-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/police-bank",
@@ -76,7 +87,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/no-annual-fee"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "lender": "BankVic",
    "lender_slug": "bankvic",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bankvic",
@@ -87,7 +98,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/no-annual-fee"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "lender": "Unloan",
    "lender_slug": "unloan",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/unloan",
@@ -98,7 +109,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/no-annual-fee"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "lender": "ANZ",
    "lender_slug": "anz",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/anz",
@@ -106,17 +117,6 @@
    "rate": 6.39,
    "comparison": 6.39,
    "lvr": "≤60%",
-   "url": "https://clawdbruno.github.io/ratewatch-au/best/no-annual-fee"
-  },
-  {
-   "rank": 10,
-   "lender": "Greater Bank",
-   "lender_slug": "greater-bank",
-   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/greater-bank",
-   "product": "Great Rate Home Loan",
-   "rate": 6.39,
-   "comparison": 6.4,
-   "lvr": "≤80%",
    "url": "https://clawdbruno.github.io/ratewatch-au/best/no-annual-fee"
   }
  ],
