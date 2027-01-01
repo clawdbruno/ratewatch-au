@@ -4,9 +4,9 @@
  "title": "Lowest no-annual-fee home loan rates",
  "h1": "Lowest home loan rates with no annual fee",
  "url": "https://clawdbruno.github.io/ratewatch-au/best/no-annual-fee",
- "generated_at": "2027-01-01T13:35:21Z",
+ "generated_at": "2027-01-01T15:35:16Z",
  "checked": "2 Jan 2027",
- "total_products": 2349,
+ "total_products": 2380,
  "best_rate": 5.99,
  "rows": [
   {
@@ -110,12 +110,12 @@
   },
   {
    "rank": 10,
-   "lender": "Unloan",
-   "lender_slug": "unloan",
-   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/unloan",
-   "product": "Unloan Home Loan",
-   "rate": 6.39,
-   "comparison": 6.32,
+   "lender": "The Capricornian",
+   "lender_slug": "the-capricornian",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/the-capricornian",
+   "product": "Premium Choice Home Loan (2yr fixed)",
+   "rate": 6.34,
+   "comparison": 7.14,
    "lvr": "≤80%",
    "url": "https://clawdbruno.github.io/ratewatch-au/best/no-annual-fee"
   }

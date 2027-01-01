@@ -1,21 +1,21 @@
 {
- "built_at": "2027-01-01T13:35:21+00:00",
- "built_at_aedt": "2027-01-02T00:35:21+11:00",
+ "built_at": "2027-01-01T15:35:16+00:00",
+ "built_at_aedt": "2027-01-02T02:35:16+11:00",
  "base_url": "https://clawdbruno.github.io",
  "base_path": "/ratewatch-au",
  "forced_noindex": false,
  "site_dir": "site-pages",
  "counts": {
-  "products": 7551,
+  "products": 7755,
   "lenders_raw_rows": 72,
   "lenders_canonical_with_products": 66,
-  "sources": 51,
+  "sources": 53,
   "rba_observations": 57963,
   "changes_rows_90d": 0,
   "categories": 16,
   "categories_indexable": 15,
   "lender_pages": 66,
-  "lender_pages_indexable": 53,
+  "lender_pages_indexable": 55,
   "html_pages": 166,
   "widget_categories": 15,
   "rba_decision_pages": 24,
@@ -72,7 +72,7 @@
    "label": "January 2027",
    "current": true,
    "snapshot_date": "2 Jan 2027",
-   "n_products": 7551
+   "n_products": 7755
   },
   {
    "ym": "2026-12",
@@ -86,7 +86,7 @@
   "version": "0.1",
   "script": "https://clawdbruno.github.io/ratewatch-au/widget.js",
   "script_bytes": 10030,
-  "payload_bytes": 64275,
+  "payload_bytes": 64320,
   "default_category": "variable-owner-occupier",
   "top_n": 10,
   "dedupe": "one row per lender (best rate; official lender row wins ties)",
@@ -391,35 +391,35 @@
  "categories": [
   {
    "slug": "variable-owner-occupier",
-   "n": 856,
+   "n": 890,
    "best_rate": 5.99,
    "indexable": true,
    "snapshot_n": 236
   },
   {
    "slug": "fixed-rate",
-   "n": 1553,
+   "n": 1562,
    "best_rate": 6.14,
    "indexable": true,
    "snapshot_n": 476
   },
   {
    "slug": "fixed-1-year",
-   "n": 323,
+   "n": 326,
    "best_rate": 6.34,
    "indexable": true,
    "snapshot_n": 101
   },
   {
    "slug": "fixed-2-year",
-   "n": 317,
+   "n": 320,
    "best_rate": 6.29,
    "indexable": true,
    "snapshot_n": 91
   },
   {
    "slug": "fixed-3-year",
-   "n": 331,
+   "n": 334,
    "best_rate": 6.14,
    "indexable": true,
    "snapshot_n": 99
@@ -440,49 +440,49 @@
   },
   {
    "slug": "investor-variable",
-   "n": 723,
+   "n": 752,
    "best_rate": 6.49,
    "indexable": true,
    "snapshot_n": 137
   },
   {
    "slug": "investor-fixed-3-year",
-   "n": 270,
+   "n": 278,
    "best_rate": 6.32,
    "indexable": true,
    "snapshot_n": 74
   },
   {
    "slug": "interest-only",
-   "n": 3141,
+   "n": 3249,
    "best_rate": 6.34,
    "indexable": true,
    "snapshot_n": 816
   },
   {
    "slug": "offset",
-   "n": 2791,
+   "n": 2874,
    "best_rate": 6.24,
    "indexable": true,
    "snapshot_n": 547
   },
   {
    "slug": "no-annual-fee",
-   "n": 2349,
+   "n": 2380,
    "best_rate": 5.99,
    "indexable": true,
    "snapshot_n": 207
   },
   {
    "slug": "high-lvr",
-   "n": 2445,
+   "n": 2510,
    "best_rate": 6.29,
    "indexable": true,
    "snapshot_n": 505
   },
   {
    "slug": "big-four-bank-rates",
-   "n": 251,
+   "n": 258,
    "best_rate": 6.39,
    "indexable": true,
    "snapshot_n": 133
@@ -515,7 +515,7 @@
    "slug": "amp",
    "name": "AMP",
    "kind": "bank",
-   "n": 302,
+   "n": 332,
    "indexable": true,
    "aliases": []
   },
@@ -683,8 +683,8 @@
    "slug": "first-option-bank",
    "name": "First Option Bank",
    "kind": "bank",
-   "n": 2,
-   "indexable": false,
+   "n": 14,
+   "indexable": true,
    "aliases": []
   },
   {
@@ -797,7 +797,7 @@
    "slug": "me-bank",
    "name": "ME Bank",
    "kind": "bank",
-   "n": 494,
+   "n": 514,
    "indexable": true,
    "aliases": []
   },
@@ -829,7 +829,7 @@
    "slug": "nab",
    "name": "NAB",
    "kind": "big4",
-   "n": 320,
+   "n": 328,
    "indexable": true,
    "aliases": []
   },
@@ -861,7 +861,7 @@
    "slug": "pepper-money",
    "name": "Pepper Money",
    "kind": "non_bank",
-   "n": 292,
+   "n": 300,
    "indexable": true,
    "aliases": []
   },
@@ -919,7 +919,7 @@
    "slug": "st-george",
    "name": "St.George Bank",
    "kind": "bank",
-   "n": 254,
+   "n": 333,
    "indexable": true,
    "aliases": []
   },
@@ -942,9 +942,9 @@
   {
    "slug": "the-capricornian",
    "name": "The Capricornian",
-   "kind": "non_bank",
-   "n": 1,
-   "indexable": false,
+   "kind": "bank",
+   "n": 27,
+   "indexable": true,
    "aliases": []
   },
   {
@@ -1018,7 +1018,7 @@
    "slug": "westpac",
    "name": "Westpac",
    "kind": "big4",
-   "n": 364,
+   "n": 385,
    "indexable": true,
    "aliases": []
   },
@@ -1043,7 +1043,7 @@
   {
    "path": "/",
    "file": "index.html",
-   "title": "Australian mortgage rates: 7,551 loans, 66 lenders",
+   "title": "Australian mortgage rates: 7,755 loans, 66 lenders",
    "title_len": 50,
    "desc_len": 147,
    "gate_indexable": true,
@@ -1683,11 +1683,11 @@
   {
    "path": "/lenders/first-option-bank",
    "file": "lenders/first-option-bank.html",
-   "title": "First Option Bank home loan rates from 6.59% | RateWatch AU",
+   "title": "First Option Bank home loan rates from 6.49% | RateWatch AU",
    "title_len": 59,
-   "desc_len": 145,
-   "gate_indexable": false,
-   "noindex": true,
+   "desc_len": 146,
+   "gate_indexable": true,
+   "noindex": false,
    "lastmod": "2027-01-02"
   },
   {
@@ -1973,7 +1973,7 @@
   {
    "path": "/lenders/st-george",
    "file": "lenders/st-george.html",
-   "title": "St.George Bank home loan rates from 6.68% | RateWatch AU",
+   "title": "St.George Bank home loan rates from 6.64% | RateWatch AU",
    "title_len": 56,
    "desc_len": 144,
    "gate_indexable": true,
@@ -2005,9 +2005,9 @@
    "file": "lenders/the-capricornian.html",
    "title": "The Capricornian home loan rates from 6.34% | RateWatch AU",
    "title_len": 58,
-   "desc_len": 144,
-   "gate_indexable": false,
-   "noindex": true,
+   "desc_len": 145,
+   "gate_indexable": true,
+   "noindex": false,
    "lastmod": "2027-01-02"
   },
   {
@@ -2613,7 +2613,7 @@
   "/best/investor": "/best/investor-variable"
  },
  "sitemap": {
-  "count": 139,
+  "count": 141,
   "urls": [
    "https://clawdbruno.github.io/ratewatch-au/",
    "https://clawdbruno.github.io/ratewatch-au/lenders",
@@ -2673,6 +2673,7 @@
    "https://clawdbruno.github.io/ratewatch-au/lenders/beyond-bank",
    "https://clawdbruno.github.io/ratewatch-au/lenders/commonwealth-bank",
    "https://clawdbruno.github.io/ratewatch-au/lenders/firefighters-mutual-bank",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/first-option-bank",
    "https://clawdbruno.github.io/ratewatch-au/lenders/gateway-bank",
    "https://clawdbruno.github.io/ratewatch-au/lenders/great-southern-bank",
    "https://clawdbruno.github.io/ratewatch-au/lenders/greater-bank",
@@ -2699,6 +2700,7 @@
    "https://clawdbruno.github.io/ratewatch-au/lenders/st-george",
    "https://clawdbruno.github.io/ratewatch-au/lenders/summerland-bank",
    "https://clawdbruno.github.io/ratewatch-au/lenders/teachers-mutual-bank",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/the-capricornian",
    "https://clawdbruno.github.io/ratewatch-au/lenders/ubank",
    "https://clawdbruno.github.io/ratewatch-au/lenders/unibank",
    "https://clawdbruno.github.io/ratewatch-au/lenders/unity-bank",
@@ -2757,7 +2759,7 @@
   ]
  },
  "validation": {
-  "links_checked": 13343,
+  "links_checked": 13439,
   "errors": []
  },
  "warnings": []
