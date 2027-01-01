@@ -1,21 +1,21 @@
 {
- "built_at": "2027-01-01T17:35:16+00:00",
- "built_at_aedt": "2027-01-02T04:35:16+11:00",
+ "built_at": "2027-01-01T19:35:16+00:00",
+ "built_at_aedt": "2027-01-02T06:35:16+11:00",
  "base_url": "https://clawdbruno.github.io",
  "base_path": "/ratewatch-au",
  "forced_noindex": false,
  "site_dir": "site-pages",
  "counts": {
-  "products": 7803,
+  "products": 9794,
   "lenders_raw_rows": 72,
   "lenders_canonical_with_products": 66,
-  "sources": 54,
+  "sources": 59,
   "rba_observations": 57963,
   "changes_rows_90d": 0,
   "categories": 16,
   "categories_indexable": 15,
   "lender_pages": 66,
-  "lender_pages_indexable": 55,
+  "lender_pages_indexable": 56,
   "html_pages": 166,
   "widget_categories": 15,
   "rba_decision_pages": 24,
@@ -72,7 +72,7 @@
    "label": "January 2027",
    "current": true,
    "snapshot_date": "2 Jan 2027",
-   "n_products": 7803
+   "n_products": 9794
   },
   {
    "ym": "2026-12",
@@ -86,7 +86,7 @@
   "version": "0.1",
   "script": "https://clawdbruno.github.io/ratewatch-au/widget.js",
   "script_bytes": 10030,
-  "payload_bytes": 64302,
+  "payload_bytes": 64368,
   "default_category": "variable-owner-occupier",
   "top_n": 10,
   "dedupe": "one row per lender (best rate; official lender row wins ties)",
@@ -391,98 +391,98 @@
  "categories": [
   {
    "slug": "variable-owner-occupier",
-   "n": 904,
+   "n": 1083,
    "best_rate": 5.99,
    "indexable": true,
    "snapshot_n": 236
   },
   {
    "slug": "fixed-rate",
-   "n": 1562,
+   "n": 1980,
    "best_rate": 6.14,
    "indexable": true,
    "snapshot_n": 476
   },
   {
    "slug": "fixed-1-year",
-   "n": 326,
+   "n": 342,
    "best_rate": 6.34,
    "indexable": true,
    "snapshot_n": 101
   },
   {
    "slug": "fixed-2-year",
-   "n": 320,
+   "n": 404,
    "best_rate": 6.29,
    "indexable": true,
    "snapshot_n": 91
   },
   {
    "slug": "fixed-3-year",
-   "n": 334,
+   "n": 418,
    "best_rate": 6.14,
    "indexable": true,
    "snapshot_n": 99
   },
   {
    "slug": "fixed-4-year",
-   "n": 260,
+   "n": 275,
    "best_rate": 6.29,
    "indexable": true,
    "snapshot_n": 91
   },
   {
    "slug": "fixed-5-year",
-   "n": 318,
+   "n": 401,
    "best_rate": 6.29,
    "indexable": true,
    "snapshot_n": 94
   },
   {
    "slug": "investor-variable",
-   "n": 775,
+   "n": 921,
    "best_rate": 6.49,
    "indexable": true,
    "snapshot_n": 137
   },
   {
    "slug": "investor-fixed-3-year",
-   "n": 278,
+   "n": 361,
    "best_rate": 6.32,
    "indexable": true,
    "snapshot_n": 74
   },
   {
    "slug": "interest-only",
-   "n": 3260,
+   "n": 4095,
    "best_rate": 6.34,
    "indexable": true,
    "snapshot_n": 816
   },
   {
    "slug": "offset",
-   "n": 2895,
+   "n": 3629,
    "best_rate": 6.24,
    "indexable": true,
    "snapshot_n": 547
   },
   {
    "slug": "no-annual-fee",
-   "n": 2400,
+   "n": 2649,
    "best_rate": 5.99,
    "indexable": true,
    "snapshot_n": 207
   },
   {
    "slug": "high-lvr",
-   "n": 2521,
+   "n": 3017,
    "best_rate": 6.29,
    "indexable": true,
    "snapshot_n": 505
   },
   {
    "slug": "big-four-bank-rates",
-   "n": 260,
+   "n": 262,
    "best_rate": 6.39,
    "indexable": true,
    "snapshot_n": 133
@@ -507,7 +507,7 @@
    "slug": "afg-home-loans-alpha",
    "name": "AFG Home Loans - Alpha",
    "kind": "non_bank",
-   "n": 222,
+   "n": 318,
    "indexable": true,
    "aliases": []
   },
@@ -587,8 +587,8 @@
    "slug": "bank-orange",
    "name": "Bank Orange",
    "kind": "bank",
-   "n": 1,
-   "indexable": false,
+   "n": 31,
+   "indexable": true,
    "aliases": []
   },
   {
@@ -747,7 +747,7 @@
    "slug": "homestar-finance",
    "name": "Homestar Finance",
    "kind": "non_bank",
-   "n": 3,
+   "n": 95,
    "indexable": true,
    "aliases": [
     "homestar"
@@ -829,7 +829,7 @@
    "slug": "nab",
    "name": "NAB",
    "kind": "big4",
-   "n": 336,
+   "n": 344,
    "indexable": true,
    "aliases": []
   },
@@ -837,7 +837,7 @@
    "slug": "nrma-home-loans",
    "name": "NRMA Home Loans",
    "kind": "non_bank",
-   "n": 5,
+   "n": 221,
    "indexable": true,
    "aliases": []
   },
@@ -861,7 +861,7 @@
    "slug": "pepper-money",
    "name": "Pepper Money",
    "kind": "non_bank",
-   "n": 300,
+   "n": 1849,
    "indexable": true,
    "aliases": []
   },
@@ -1043,7 +1043,7 @@
   {
    "path": "/",
    "file": "index.html",
-   "title": "Australian mortgage rates: 7,803 loans, 66 lenders",
+   "title": "Australian mortgage rates: 9,794 loans, 66 lenders",
    "title_len": 50,
    "desc_len": 147,
    "gate_indexable": true,
@@ -1563,11 +1563,11 @@
   {
    "path": "/lenders/bank-orange",
    "file": "lenders/bank-orange.html",
-   "title": "Bank Orange home loan rates from 6.54% | RateWatch AU",
+   "title": "Bank Orange home loan rates from 6.44% | RateWatch AU",
    "title_len": 53,
-   "desc_len": 155,
-   "gate_indexable": false,
-   "noindex": true,
+   "desc_len": 140,
+   "gate_indexable": true,
+   "noindex": false,
    "lastmod": "2027-01-02"
   },
   {
@@ -1763,9 +1763,9 @@
   {
    "path": "/lenders/homestar-finance",
    "file": "lenders/homestar-finance.html",
-   "title": "Homestar Finance home loan rates from 6.47% | RateWatch AU",
+   "title": "Homestar Finance home loan rates from 6.38% | RateWatch AU",
    "title_len": 58,
-   "desc_len": 144,
+   "desc_len": 145,
    "gate_indexable": true,
    "noindex": false,
    "lastmod": "2027-01-02"
@@ -1875,7 +1875,7 @@
    "file": "lenders/nrma-home-loans.html",
    "title": "NRMA Home Loans home loan rates from 6.44% | RateWatch AU",
    "title_len": 57,
-   "desc_len": 143,
+   "desc_len": 145,
    "gate_indexable": true,
    "noindex": false,
    "lastmod": "2027-01-02"
@@ -1905,7 +1905,7 @@
    "file": "lenders/pepper-money.html",
    "title": "Pepper Money home loan rates from 7.09% | RateWatch AU",
    "title_len": 54,
-   "desc_len": 142,
+   "desc_len": 143,
    "gate_indexable": true,
    "noindex": false,
    "lastmod": "2027-01-02"
@@ -2125,7 +2125,7 @@
    "file": "best/variable-owner-occupier.html",
    "title": "Lowest variable home loan rates: 5.99% | RateWatch AU",
    "title_len": 53,
-   "desc_len": 142,
+   "desc_len": 143,
    "gate_indexable": true,
    "noindex": false,
    "lastmod": "2027-01-02"
@@ -2613,7 +2613,7 @@
   "/best/investor": "/best/investor-variable"
  },
  "sitemap": {
-  "count": 141,
+  "count": 142,
   "urls": [
    "https://clawdbruno.github.io/ratewatch-au/",
    "https://clawdbruno.github.io/ratewatch-au/lenders",
@@ -2663,6 +2663,7 @@
    "https://clawdbruno.github.io/ratewatch-au/lenders/bcu-bank",
    "https://clawdbruno.github.io/ratewatch-au/lenders/bank-australia",
    "https://clawdbruno.github.io/ratewatch-au/lenders/bank-first",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/bank-orange",
    "https://clawdbruno.github.io/ratewatch-au/lenders/bank-of-melbourne",
    "https://clawdbruno.github.io/ratewatch-au/lenders/bank-of-queensland",
    "https://clawdbruno.github.io/ratewatch-au/lenders/bank-of-us",
@@ -2759,7 +2760,7 @@
   ]
  },
  "validation": {
-  "links_checked": 13496,
+  "links_checked": 13863,
   "errors": []
  },
  "warnings": []

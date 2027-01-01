@@ -4,9 +4,9 @@
  "title": "Lowest variable home loan rates",
  "h1": "Lowest variable home loan rates in Australia",
  "url": "https://clawdbruno.github.io/ratewatch-au/best/variable-owner-occupier",
- "generated_at": "2027-01-01T17:35:16Z",
+ "generated_at": "2027-01-01T19:35:16Z",
  "checked": "2 Jan 2027",
- "total_products": 904,
+ "total_products": 1083,
  "best_rate": 5.99,
  "rows": [
   {
@@ -99,6 +99,17 @@
   },
   {
    "rank": 9,
+   "lender": "Homestar Finance",
+   "lender_slug": "homestar-finance",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/homestar-finance",
+   "product": "Star Essentials Home Loan",
+   "rate": 6.38,
+   "comparison": 6.38,
+   "lvr": "≤60%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/variable-owner-occupier"
+  },
+  {
+   "rank": 10,
    "lender": "Bank Australia",
    "lender_slug": "bank-australia",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bank-australia",
@@ -106,17 +117,6 @@
    "rate": 6.38,
    "comparison": 6.7,
    "lvr": "≤90%",
-   "url": "https://clawdbruno.github.io/ratewatch-au/best/variable-owner-occupier"
-  },
-  {
-   "rank": 10,
-   "lender": "Unloan",
-   "lender_slug": "unloan",
-   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/unloan",
-   "product": "Unloan Home Loan",
-   "rate": 6.39,
-   "comparison": 6.32,
-   "lvr": "≤80%",
    "url": "https://clawdbruno.github.io/ratewatch-au/best/variable-owner-occupier"
   }
  ],

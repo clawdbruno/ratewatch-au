@@ -4,9 +4,9 @@
  "title": "Lowest interest-only home loan rates",
  "h1": "Lowest interest-only home loan rates in Australia",
  "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only",
- "generated_at": "2027-01-01T17:35:16Z",
+ "generated_at": "2027-01-01T19:35:16Z",
  "checked": "2 Jan 2027",
- "total_products": 3260,
+ "total_products": 4095,
  "best_rate": 6.34,
  "rows": [
   {
@@ -69,7 +69,7 @@
    "lender": "Bank Orange",
    "lender_slug": "bank-orange",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bank-orange",
-   "product": "Bank Orange Premium Fixed Home Loan",
+   "product": "Premium Fixed Home Loan (1yr fixed, interest only)",
    "rate": 6.54,
    "comparison": 6.99,
    "lvr": null,
@@ -88,6 +88,17 @@
   },
   {
    "rank": 8,
+   "lender": "Homestar Finance",
+   "lender_slug": "homestar-finance",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/homestar-finance",
+   "product": "Star Essentials Home Loan",
+   "rate": 6.58,
+   "comparison": 6.58,
+   "lvr": "≤60%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
+  },
+  {
+   "rank": 9,
    "lender": "AFG Home Loans - Alpha",
    "lender_slug": "afg-home-loans-alpha",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/afg-home-loans-alpha",
@@ -98,7 +109,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "lender": "Bendigo Bank",
    "lender_slug": "bendigo-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bendigo-bank",
@@ -106,17 +117,6 @@
    "rate": 6.59,
    "comparison": 6.73,
    "lvr": null,
-   "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
-  },
-  {
-   "rank": 10,
-   "lender": "Macquarie Bank",
-   "lender_slug": "macquarie",
-   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/macquarie",
-   "product": "Basic Home Loan (3yr fixed)",
-   "rate": 6.59,
-   "comparison": 6.79,
-   "lvr": "≤70%",
    "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only"
   }
  ],

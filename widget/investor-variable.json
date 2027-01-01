@@ -4,9 +4,9 @@
  "title": "Lowest investor variable home loan rates",
  "h1": "Lowest investor variable home loan rates in Australia",
  "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable",
- "generated_at": "2027-01-01T17:35:16Z",
+ "generated_at": "2027-01-01T19:35:16Z",
  "checked": "2 Jan 2027",
- "total_products": 775,
+ "total_products": 921,
  "best_rate": 6.49,
  "rows": [
   {
@@ -55,6 +55,17 @@
   },
   {
    "rank": 5,
+   "lender": "Homestar Finance",
+   "lender_slug": "homestar-finance",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/homestar-finance",
+   "product": "Star Nova Home Loan (Investor)",
+   "rate": 6.57,
+   "comparison": 6.6,
+   "lvr": "≤60%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable"
+  },
+  {
+   "rank": 6,
    "lender": "Tiimely Home",
    "lender_slug": "tiimely-home",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/tiimely-home",
@@ -65,7 +76,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "lender": "ING",
    "lender_slug": "ing",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/ing",
@@ -76,7 +87,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "lender": "AMP",
    "lender_slug": "amp",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/amp",
@@ -87,7 +98,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "lender": "Reduce",
    "lender_slug": "reduce",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/reduce",
@@ -98,24 +109,13 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "lender": "Bank First",
    "lender_slug": "bank-first",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bank-first",
    "product": "Basic Home Loan (Investor)",
    "rate": 6.59,
    "comparison": 6.64,
-   "lvr": "≤60%",
-   "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable"
-  },
-  {
-   "rank": 10,
-   "lender": "Summerland Bank",
-   "lender_slug": "summerland-bank",
-   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/summerland-bank",
-   "product": "Eco Home Loan (Investor, Special Offer)",
-   "rate": 6.59,
-   "comparison": 6.65,
    "lvr": "≤60%",
    "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable"
   }
