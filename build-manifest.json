@@ -1,21 +1,21 @@
 {
- "built_at": "2027-01-01T11:35:15+00:00",
- "built_at_aedt": "2027-01-01T22:35:15+11:00",
+ "built_at": "2027-01-01T13:35:21+00:00",
+ "built_at_aedt": "2027-01-02T00:35:21+11:00",
  "base_url": "https://clawdbruno.github.io",
  "base_path": "/ratewatch-au",
  "forced_noindex": false,
  "site_dir": "site-pages",
  "counts": {
-  "products": 7431,
+  "products": 7551,
   "lenders_raw_rows": 72,
   "lenders_canonical_with_products": 66,
-  "sources": 49,
+  "sources": 51,
   "rba_observations": 57963,
   "changes_rows_90d": 0,
   "categories": 16,
   "categories_indexable": 15,
   "lender_pages": 66,
-  "lender_pages_indexable": 51,
+  "lender_pages_indexable": 53,
   "html_pages": 166,
   "widget_categories": 15,
   "rba_decision_pages": 24,
@@ -35,7 +35,7 @@
    "start": "2027-02-08",
    "end": "2027-02-09",
    "decision_date": "2027-02-09",
-   "days_away": 39
+   "days_away": 38
   },
   "indexable_decisions": [
    "2026-11-04",
@@ -71,8 +71,8 @@
    "ym": "2027-01",
    "label": "January 2027",
    "current": true,
-   "snapshot_date": "1 Jan 2027",
-   "n_products": 7431
+   "snapshot_date": "2 Jan 2027",
+   "n_products": 7551
   },
   {
    "ym": "2026-12",
@@ -86,7 +86,7 @@
   "version": "0.1",
   "script": "https://clawdbruno.github.io/ratewatch-au/widget.js",
   "script_bytes": 10030,
-  "payload_bytes": 64032,
+  "payload_bytes": 64275,
   "default_category": "variable-owner-occupier",
   "top_n": 10,
   "dedupe": "one row per lender (best rate; official lender row wins ties)",
@@ -391,92 +391,92 @@
  "categories": [
   {
    "slug": "variable-owner-occupier",
-   "n": 831,
+   "n": 856,
    "best_rate": 5.99,
    "indexable": true,
    "snapshot_n": 236
   },
   {
    "slug": "fixed-rate",
-   "n": 1528,
-   "best_rate": 6.24,
+   "n": 1553,
+   "best_rate": 6.14,
    "indexable": true,
    "snapshot_n": 476
   },
   {
    "slug": "fixed-1-year",
-   "n": 318,
+   "n": 323,
    "best_rate": 6.34,
    "indexable": true,
    "snapshot_n": 101
   },
   {
    "slug": "fixed-2-year",
-   "n": 312,
+   "n": 317,
    "best_rate": 6.29,
    "indexable": true,
    "snapshot_n": 91
   },
   {
    "slug": "fixed-3-year",
-   "n": 326,
-   "best_rate": 6.24,
+   "n": 331,
+   "best_rate": 6.14,
    "indexable": true,
    "snapshot_n": 99
   },
   {
    "slug": "fixed-4-year",
-   "n": 255,
+   "n": 260,
    "best_rate": 6.29,
    "indexable": true,
    "snapshot_n": 91
   },
   {
    "slug": "fixed-5-year",
-   "n": 313,
+   "n": 318,
    "best_rate": 6.29,
    "indexable": true,
    "snapshot_n": 94
   },
   {
    "slug": "investor-variable",
-   "n": 710,
+   "n": 723,
    "best_rate": 6.49,
    "indexable": true,
    "snapshot_n": 137
   },
   {
    "slug": "investor-fixed-3-year",
-   "n": 266,
-   "best_rate": 6.39,
+   "n": 270,
+   "best_rate": 6.32,
    "indexable": true,
    "snapshot_n": 74
   },
   {
    "slug": "interest-only",
-   "n": 3104,
+   "n": 3141,
    "best_rate": 6.34,
    "indexable": true,
    "snapshot_n": 816
   },
   {
    "slug": "offset",
-   "n": 2761,
+   "n": 2791,
    "best_rate": 6.24,
    "indexable": true,
    "snapshot_n": 547
   },
   {
    "slug": "no-annual-fee",
-   "n": 2262,
+   "n": 2349,
    "best_rate": 5.99,
    "indexable": true,
    "snapshot_n": 207
   },
   {
    "slug": "high-lvr",
-   "n": 2402,
-   "best_rate": 6.34,
+   "n": 2445,
+   "best_rate": 6.29,
    "indexable": true,
    "snapshot_n": 505
   },
@@ -489,14 +489,14 @@
   },
   {
    "slug": "green-home-loans",
-   "n": 25,
+   "n": 32,
    "best_rate": 6.04,
    "indexable": false,
    "snapshot_n": 11
   },
   {
    "slug": "first-home-buyer",
-   "n": 176,
+   "n": 193,
    "best_rate": 6.24,
    "indexable": true,
    "snapshot_n": 115
@@ -885,8 +885,8 @@
    "slug": "qudos-bank",
    "name": "Qudos Bank",
    "kind": "bank",
-   "n": 1,
-   "indexable": false,
+   "n": 65,
+   "indexable": true,
    "aliases": []
   },
   {
@@ -927,8 +927,8 @@
    "slug": "summerland-bank",
    "name": "Summerland Bank",
    "kind": "bank",
-   "n": 2,
-   "indexable": false,
+   "n": 58,
+   "indexable": true,
    "aliases": []
   },
   {
@@ -1043,12 +1043,12 @@
   {
    "path": "/",
    "file": "index.html",
-   "title": "Australian mortgage rates: 7,431 loans, 66 lenders",
+   "title": "Australian mortgage rates: 7,551 loans, 66 lenders",
    "title_len": 50,
    "desc_len": 147,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders",
@@ -1058,7 +1058,7 @@
    "desc_len": 150,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/best",
@@ -1068,7 +1068,7 @@
    "desc_len": 153,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/rba",
@@ -1098,7 +1098,7 @@
    "desc_len": 151,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/rba/decisions/2026-11-04",
@@ -1348,7 +1348,7 @@
    "desc_len": 146,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/news/rba/2026-12-08",
@@ -1398,7 +1398,7 @@
    "desc_len": 145,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/news/2026-12",
@@ -1418,7 +1418,7 @@
    "desc_len": 141,
    "gate_indexable": false,
    "noindex": true,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/about",
@@ -1428,7 +1428,7 @@
    "desc_len": 144,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/api",
@@ -1438,7 +1438,7 @@
    "desc_len": 144,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/rate-match",
@@ -1448,7 +1448,7 @@
    "desc_len": 153,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/refinance",
@@ -1458,7 +1458,7 @@
    "desc_len": 147,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/afg-home-loans-alpha",
@@ -1468,7 +1468,7 @@
    "desc_len": 152,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/amp",
@@ -1478,7 +1478,7 @@
    "desc_len": 149,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/anz",
@@ -1488,7 +1488,7 @@
    "desc_len": 149,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/athena-home-loans",
@@ -1498,7 +1498,7 @@
    "desc_len": 145,
    "gate_indexable": false,
    "noindex": true,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/aussie",
@@ -1508,7 +1508,7 @@
    "desc_len": 150,
    "gate_indexable": false,
    "noindex": true,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/australian-mutual-bank",
@@ -1518,7 +1518,7 @@
    "desc_len": 152,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/auswide-bank",
@@ -1528,7 +1528,7 @@
    "desc_len": 142,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/bcu-bank",
@@ -1538,7 +1538,7 @@
    "desc_len": 153,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/bank-australia",
@@ -1548,7 +1548,7 @@
    "desc_len": 144,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/bank-first",
@@ -1558,7 +1558,7 @@
    "desc_len": 140,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/bank-orange",
@@ -1568,7 +1568,7 @@
    "desc_len": 155,
    "gate_indexable": false,
    "noindex": true,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/bank-of-melbourne",
@@ -1578,7 +1578,7 @@
    "desc_len": 147,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/bank-of-queensland",
@@ -1588,7 +1588,7 @@
    "desc_len": 147,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/bank-of-us",
@@ -1598,7 +1598,7 @@
    "desc_len": 155,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/banksa",
@@ -1608,7 +1608,7 @@
    "desc_len": 152,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/bankvic",
@@ -1618,7 +1618,7 @@
    "desc_len": 152,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/bankwest",
@@ -1628,7 +1628,7 @@
    "desc_len": 154,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/bendigo-bank",
@@ -1638,7 +1638,7 @@
    "desc_len": 142,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/beyond-bank",
@@ -1648,7 +1648,7 @@
    "desc_len": 150,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/commonwealth-bank",
@@ -1658,7 +1658,7 @@
    "desc_len": 147,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/dnister",
@@ -1668,7 +1668,7 @@
    "desc_len": 151,
    "gate_indexable": false,
    "noindex": true,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/firefighters-mutual-bank",
@@ -1678,7 +1678,7 @@
    "desc_len": 154,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/first-option-bank",
@@ -1688,7 +1688,7 @@
    "desc_len": 145,
    "gate_indexable": false,
    "noindex": true,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/freedom-lend",
@@ -1698,7 +1698,7 @@
    "desc_len": 140,
    "gate_indexable": false,
    "noindex": true,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/gateway-bank",
@@ -1708,7 +1708,7 @@
    "desc_len": 142,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/great-southern-bank",
@@ -1718,7 +1718,7 @@
    "desc_len": 148,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/greater-bank",
@@ -1728,7 +1728,7 @@
    "desc_len": 141,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/hsbc",
@@ -1738,7 +1738,7 @@
    "desc_len": 150,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/health-professionals-bank",
@@ -1748,7 +1748,7 @@
    "desc_len": 155,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/heritage-bank",
@@ -1758,7 +1758,7 @@
    "desc_len": 142,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/homestar-finance",
@@ -1768,7 +1768,7 @@
    "desc_len": 144,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/horizon-bank",
@@ -1778,7 +1778,7 @@
    "desc_len": 141,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/hume-bank",
@@ -1788,7 +1788,7 @@
    "desc_len": 155,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/imb",
@@ -1798,7 +1798,7 @@
    "desc_len": 148,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/ing",
@@ -1808,7 +1808,7 @@
    "desc_len": 149,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/liberty-financial",
@@ -1818,7 +1818,7 @@
    "desc_len": 145,
    "gate_indexable": false,
    "noindex": true,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/me-bank",
@@ -1828,7 +1828,7 @@
    "desc_len": 153,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/macquarie",
@@ -1838,7 +1838,7 @@
    "desc_len": 144,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/movebank",
@@ -1848,7 +1848,7 @@
    "desc_len": 152,
    "gate_indexable": false,
    "noindex": true,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/mystate-bank",
@@ -1858,7 +1858,7 @@
    "desc_len": 141,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/nab",
@@ -1868,7 +1868,7 @@
    "desc_len": 149,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/nrma-home-loans",
@@ -1878,7 +1878,7 @@
    "desc_len": 143,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/newcastle-permanent",
@@ -1888,7 +1888,7 @@
    "desc_len": 149,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/people-first-bank",
@@ -1898,7 +1898,7 @@
    "desc_len": 146,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/pepper-money",
@@ -1908,7 +1908,7 @@
    "desc_len": 142,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/police-bank",
@@ -1918,7 +1918,7 @@
    "desc_len": 141,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/qbank",
@@ -1928,17 +1928,17 @@
    "desc_len": 149,
    "gate_indexable": false,
    "noindex": true,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/qudos-bank",
    "file": "lenders/qudos-bank.html",
-   "title": "Qudos Bank home loan rates from 6.89% | RateWatch AU",
+   "title": "Qudos Bank home loan rates from 6.63% | RateWatch AU",
    "title_len": 52,
-   "desc_len": 154,
-   "gate_indexable": false,
-   "noindex": true,
-   "lastmod": "2027-01-01"
+   "desc_len": 155,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/reduce",
@@ -1948,7 +1948,7 @@
    "desc_len": 150,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/regional-australia-bank",
@@ -1958,7 +1958,7 @@
    "desc_len": 151,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/skip",
@@ -1968,7 +1968,7 @@
    "desc_len": 148,
    "gate_indexable": false,
    "noindex": true,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/st-george",
@@ -1978,17 +1978,17 @@
    "desc_len": 144,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/summerland-bank",
    "file": "lenders/summerland-bank.html",
    "title": "Summerland Bank home loan rates from 5.99% | RateWatch AU",
    "title_len": 57,
-   "desc_len": 143,
-   "gate_indexable": false,
-   "noindex": true,
-   "lastmod": "2027-01-01"
+   "desc_len": 144,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/teachers-mutual-bank",
@@ -1998,7 +1998,7 @@
    "desc_len": 150,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/the-capricornian",
@@ -2008,7 +2008,7 @@
    "desc_len": 144,
    "gate_indexable": false,
    "noindex": true,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/tiimely-home",
@@ -2018,7 +2018,7 @@
    "desc_len": 140,
    "gate_indexable": false,
    "noindex": true,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/ubank",
@@ -2028,7 +2028,7 @@
    "desc_len": 151,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/unibank",
@@ -2038,7 +2038,7 @@
    "desc_len": 153,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/unity-bank",
@@ -2048,7 +2048,7 @@
    "desc_len": 155,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/unloan",
@@ -2058,7 +2058,7 @@
    "desc_len": 150,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/up",
@@ -2068,7 +2068,7 @@
    "desc_len": 147,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/virgin-money",
@@ -2078,7 +2078,7 @@
    "desc_len": 142,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/wlth",
@@ -2088,7 +2088,7 @@
    "desc_len": 148,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/westpac",
@@ -2098,7 +2098,7 @@
    "desc_len": 153,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/homeloans-com-au",
@@ -2108,7 +2108,7 @@
    "desc_len": 144,
    "gate_indexable": false,
    "noindex": true,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/lenders/loans-com-au",
@@ -2118,7 +2118,7 @@
    "desc_len": 141,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/best/variable-owner-occupier",
@@ -2128,17 +2128,17 @@
    "desc_len": 142,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/best/fixed-rate",
    "file": "best/fixed-rate.html",
-   "title": "Lowest fixed home loan rates: 6.24% | RateWatch AU",
+   "title": "Lowest fixed home loan rates: 6.14% | RateWatch AU",
    "title_len": 50,
    "desc_len": 140,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/best/fixed-1-year",
@@ -2148,7 +2148,7 @@
    "desc_len": 146,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/best/fixed-2-year",
@@ -2158,17 +2158,17 @@
    "desc_len": 146,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/best/fixed-3-year",
    "file": "best/fixed-3-year.html",
-   "title": "Lowest 3-year fixed home loan rates: 6.24% | RateWatch AU",
+   "title": "Lowest 3-year fixed home loan rates: 6.14% | RateWatch AU",
    "title_len": 57,
    "desc_len": 146,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/best/fixed-4-year",
@@ -2178,7 +2178,7 @@
    "desc_len": 146,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/best/fixed-5-year",
@@ -2188,7 +2188,7 @@
    "desc_len": 146,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/best/investor-variable",
@@ -2198,17 +2198,17 @@
    "desc_len": 151,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/best/investor-fixed-3-year",
    "file": "best/investor-fixed-3-year.html",
-   "title": "Lowest investor 3-year fixed home loan rates: 6.39%",
+   "title": "Lowest investor 3-year fixed home loan rates: 6.32%",
    "title_len": 51,
    "desc_len": 155,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/best/interest-only",
@@ -2218,7 +2218,7 @@
    "desc_len": 148,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/best/offset",
@@ -2228,7 +2228,7 @@
    "desc_len": 141,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/best/no-annual-fee",
@@ -2238,17 +2238,17 @@
    "desc_len": 148,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/best/high-lvr",
    "file": "best/high-lvr.html",
-   "title": "Lowest low-deposit home loan rates: 6.34% | RateWatch AU",
+   "title": "Lowest low-deposit home loan rates: 6.29% | RateWatch AU",
    "title_len": 56,
    "desc_len": 146,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/best/big-four-bank-rates",
@@ -2258,7 +2258,7 @@
    "desc_len": 147,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/best/green-home-loans",
@@ -2268,7 +2268,7 @@
    "desc_len": 148,
    "gate_indexable": false,
    "noindex": true,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/best/first-home-buyer",
@@ -2278,7 +2278,7 @@
    "desc_len": 150,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/compare",
@@ -2288,7 +2288,7 @@
    "desc_len": 151,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/compare/anz-vs-nab",
@@ -2298,7 +2298,7 @@
    "desc_len": 141,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/compare/anz-vs-westpac",
@@ -2308,7 +2308,7 @@
    "desc_len": 143,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/compare/commonwealth-bank-vs-anz",
@@ -2318,7 +2318,7 @@
    "desc_len": 149,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/compare/commonwealth-bank-vs-nab",
@@ -2328,7 +2328,7 @@
    "desc_len": 149,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/compare/commonwealth-bank-vs-westpac",
@@ -2338,7 +2338,7 @@
    "desc_len": 153,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/compare/nab-vs-westpac",
@@ -2348,7 +2348,7 @@
    "desc_len": 143,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/compare/anz-vs-ing",
@@ -2358,7 +2358,7 @@
    "desc_len": 141,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/compare/anz-vs-macquarie",
@@ -2368,7 +2368,7 @@
    "desc_len": 146,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/compare/bank-of-queensland-vs-anz",
@@ -2378,7 +2378,7 @@
    "desc_len": 150,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/compare/bank-of-queensland-vs-commonwealth-bank",
@@ -2388,7 +2388,7 @@
    "desc_len": 148,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/compare/commonwealth-bank-vs-bendigo-bank",
@@ -2398,7 +2398,7 @@
    "desc_len": 142,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/compare/commonwealth-bank-vs-ing",
@@ -2408,7 +2408,7 @@
    "desc_len": 149,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/compare/commonwealth-bank-vs-macquarie",
@@ -2418,7 +2418,7 @@
    "desc_len": 144,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/compare/commonwealth-bank-vs-ubank",
@@ -2428,7 +2428,7 @@
    "desc_len": 151,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/compare/nab-vs-bendigo-bank",
@@ -2438,7 +2438,7 @@
    "desc_len": 144,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/compare/nab-vs-ing",
@@ -2448,7 +2448,7 @@
    "desc_len": 141,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/compare/nab-vs-macquarie",
@@ -2458,7 +2458,7 @@
    "desc_len": 146,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/compare/westpac-vs-ing",
@@ -2468,7 +2468,7 @@
    "desc_len": 143,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/compare/westpac-vs-macquarie",
@@ -2478,7 +2478,7 @@
    "desc_len": 150,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/compare/amp-vs-ing",
@@ -2488,7 +2488,7 @@
    "desc_len": 141,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/compare/bendigo-bank-vs-bank-of-queensland",
@@ -2498,7 +2498,7 @@
    "desc_len": 143,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/compare/great-southern-bank-vs-bendigo-bank",
@@ -2508,7 +2508,7 @@
    "desc_len": 144,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/compare/ing-vs-bendigo-bank",
@@ -2518,7 +2518,7 @@
    "desc_len": 144,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/compare/ing-vs-ubank",
@@ -2528,7 +2528,7 @@
    "desc_len": 141,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/compare/macquarie-vs-bendigo-bank",
@@ -2538,7 +2538,7 @@
    "desc_len": 155,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/compare/macquarie-vs-ing",
@@ -2548,7 +2548,7 @@
    "desc_len": 146,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/compare/macquarie-vs-ubank",
@@ -2558,7 +2558,7 @@
    "desc_len": 148,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/compare/mystate-bank-vs-people-first-bank",
@@ -2568,7 +2568,7 @@
    "desc_len": 142,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/compare/teachers-mutual-bank-vs-australian-mutual-bank",
@@ -2578,7 +2578,7 @@
    "desc_len": 155,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/compare/loans-com-au-vs-ubank",
@@ -2588,7 +2588,7 @@
    "desc_len": 146,
    "gate_indexable": true,
    "noindex": false,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   },
   {
    "path": "/widget",
@@ -2598,7 +2598,7 @@
    "desc_len": 150,
    "gate_indexable": false,
    "noindex": true,
-   "lastmod": "2027-01-01"
+   "lastmod": "2027-01-02"
   }
  ],
  "alias_stubs": {
@@ -2613,7 +2613,7 @@
   "/best/investor": "/best/investor-variable"
  },
  "sitemap": {
-  "count": 137,
+  "count": 139,
   "urls": [
    "https://clawdbruno.github.io/ratewatch-au/",
    "https://clawdbruno.github.io/ratewatch-au/lenders",
@@ -2693,9 +2693,11 @@
    "https://clawdbruno.github.io/ratewatch-au/lenders/people-first-bank",
    "https://clawdbruno.github.io/ratewatch-au/lenders/pepper-money",
    "https://clawdbruno.github.io/ratewatch-au/lenders/police-bank",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/qudos-bank",
    "https://clawdbruno.github.io/ratewatch-au/lenders/reduce",
    "https://clawdbruno.github.io/ratewatch-au/lenders/regional-australia-bank",
    "https://clawdbruno.github.io/ratewatch-au/lenders/st-george",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/summerland-bank",
    "https://clawdbruno.github.io/ratewatch-au/lenders/teachers-mutual-bank",
    "https://clawdbruno.github.io/ratewatch-au/lenders/ubank",
    "https://clawdbruno.github.io/ratewatch-au/lenders/unibank",
@@ -2755,7 +2757,7 @@
   ]
  },
  "validation": {
-  "links_checked": 13096,
+  "links_checked": 13343,
   "errors": []
  },
  "warnings": []

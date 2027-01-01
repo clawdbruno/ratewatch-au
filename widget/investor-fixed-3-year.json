@@ -4,13 +4,24 @@
  "title": "Lowest investor 3-year fixed home loan rates",
  "h1": "Lowest investor 3-year fixed home loan rates in Australia",
  "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-fixed-3-year",
- "generated_at": "2027-01-01T11:35:15Z",
- "checked": "1 Jan 2027",
- "total_products": 266,
- "best_rate": 6.39,
+ "generated_at": "2027-01-01T13:35:21Z",
+ "checked": "2 Jan 2027",
+ "total_products": 270,
+ "best_rate": 6.32,
  "rows": [
   {
    "rank": 1,
+   "lender": "Summerland Bank",
+   "lender_slug": "summerland-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/summerland-bank",
+   "product": "Fixed Rate Home Loan (Investor, 3yr fixed, Special Offer)",
+   "rate": 6.32,
+   "comparison": 7.06,
+   "lvr": "≤60%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-fixed-3-year"
+  },
+  {
+   "rank": 2,
    "lender": "Macquarie Bank",
    "lender_slug": "macquarie",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/macquarie",
@@ -21,7 +32,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-fixed-3-year"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "lender": "BankVic",
    "lender_slug": "bankvic",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bankvic",
@@ -32,7 +43,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-fixed-3-year"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "lender": "UBank",
    "lender_slug": "ubank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/ubank",
@@ -43,7 +54,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-fixed-3-year"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "lender": "NAB",
    "lender_slug": "nab",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/nab",
@@ -54,7 +65,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-fixed-3-year"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "lender": "Unity Bank",
    "lender_slug": "unity-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/unity-bank",
@@ -65,7 +76,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-fixed-3-year"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "lender": "Police Bank",
    "lender_slug": "police-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/police-bank",
@@ -76,7 +87,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-fixed-3-year"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "lender": "IMB",
    "lender_slug": "imb",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/imb",
@@ -87,7 +98,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-fixed-3-year"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "lender": "Bank First",
    "lender_slug": "bank-first",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bank-first",
@@ -98,24 +109,13 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-fixed-3-year"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "lender": "Horizon Bank",
    "lender_slug": "horizon-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/horizon-bank",
    "product": "Investment Fixed Home Loan (3yr fixed)",
    "rate": 6.59,
    "comparison": 7.15,
-   "lvr": "≤70%",
-   "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-fixed-3-year"
-  },
-  {
-   "rank": 10,
-   "lender": "ING",
-   "lender_slug": "ing",
-   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/ing",
-   "product": "3 Year Fixed >$150k <70% LVR Investment P&I",
-   "rate": 6.64,
-   "comparison": 6.73,
    "lvr": "≤70%",
    "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-fixed-3-year"
   }

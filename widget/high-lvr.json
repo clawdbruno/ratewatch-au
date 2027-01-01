@@ -4,13 +4,24 @@
  "title": "Lowest low-deposit home loan rates",
  "h1": "Lowest home loan rates for 80%+ LVR (small deposit)",
  "url": "https://clawdbruno.github.io/ratewatch-au/best/high-lvr",
- "generated_at": "2027-01-01T11:35:15Z",
- "checked": "1 Jan 2027",
- "total_products": 2402,
- "best_rate": 6.34,
+ "generated_at": "2027-01-01T13:35:21Z",
+ "checked": "2 Jan 2027",
+ "total_products": 2445,
+ "best_rate": 6.29,
  "rows": [
   {
    "rank": 1,
+   "lender": "Summerland Bank",
+   "lender_slug": "summerland-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/summerland-bank",
+   "product": "Fixed Rate Home Loan (3yr fixed, First Home Buyer)",
+   "rate": 6.29,
+   "comparison": 6.91,
+   "lvr": "≤95%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/high-lvr"
+  },
+  {
+   "rank": 2,
    "lender": "Police Bank",
    "lender_slug": "police-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/police-bank",
@@ -21,7 +32,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/high-lvr"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "lender": "BankVic",
    "lender_slug": "bankvic",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bankvic",
@@ -32,7 +43,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/high-lvr"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "lender": "Bank Australia",
    "lender_slug": "bank-australia",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bank-australia",
@@ -43,7 +54,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/high-lvr"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "lender": "Greater Bank",
    "lender_slug": "greater-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/greater-bank",
@@ -54,7 +65,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/high-lvr"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "lender": "Horizon Bank",
    "lender_slug": "horizon-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/horizon-bank",
@@ -65,7 +76,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/high-lvr"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "lender": "loans.com.au",
    "lender_slug": "loans-com-au",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/loans-com-au",
@@ -76,7 +87,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/high-lvr"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "lender": "Unity Bank",
    "lender_slug": "unity-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/unity-bank",
@@ -87,7 +98,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/high-lvr"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "lender": "Up",
    "lender_slug": "up",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/up",
@@ -98,7 +109,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/high-lvr"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "lender": "Hume Bank",
    "lender_slug": "hume-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/hume-bank",
@@ -106,17 +117,6 @@
    "rate": 6.49,
    "comparison": 6.5,
    "lvr": "≤98%",
-   "url": "https://clawdbruno.github.io/ratewatch-au/best/high-lvr"
-  },
-  {
-   "rank": 10,
-   "lender": "IMB",
-   "lender_slug": "imb",
-   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/imb",
-   "product": "Fixed Rate Home Loan (3yr fixed)",
-   "rate": 6.49,
-   "comparison": 6.74,
-   "lvr": "≤95%",
    "url": "https://clawdbruno.github.io/ratewatch-au/best/high-lvr"
   }
  ],

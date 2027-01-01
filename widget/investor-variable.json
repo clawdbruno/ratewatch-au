@@ -4,9 +4,9 @@
  "title": "Lowest investor variable home loan rates",
  "h1": "Lowest investor variable home loan rates in Australia",
  "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable",
- "generated_at": "2027-01-01T11:35:15Z",
- "checked": "1 Jan 2027",
- "total_products": 710,
+ "generated_at": "2027-01-01T13:35:21Z",
+ "checked": "2 Jan 2027",
+ "total_products": 723,
  "best_rate": 6.49,
  "rows": [
   {
@@ -99,23 +99,23 @@
   },
   {
    "rank": 9,
+   "lender": "Summerland Bank",
+   "lender_slug": "summerland-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/summerland-bank",
+   "product": "Eco Home Loan (Investor, Special Offer)",
+   "rate": 6.59,
+   "comparison": 6.65,
+   "lvr": "≤60%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable"
+  },
+  {
+   "rank": 10,
    "lender": "Bendigo Bank",
    "lender_slug": "bendigo-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bendigo-bank",
    "product": "Express Home Loan (Investor)",
    "rate": 6.59,
    "comparison": 6.74,
-   "lvr": null,
-   "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable"
-  },
-  {
-   "rank": 10,
-   "lender": "Up",
-   "lender_slug": "up",
-   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/up",
-   "product": "Up Home Variable Rate Loan (Investor)",
-   "rate": 6.6,
-   "comparison": 6.6,
    "lvr": null,
    "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable"
   }
