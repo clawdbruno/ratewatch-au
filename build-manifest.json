@@ -1,21 +1,21 @@
 {
- "built_at": "2027-01-01T21:35:16+00:00",
- "built_at_aedt": "2027-01-02T08:35:16+11:00",
+ "built_at": "2027-01-01T22:09:52+00:00",
+ "built_at_aedt": "2027-01-02T09:09:52+11:00",
  "base_url": "https://clawdbruno.github.io",
  "base_path": "/ratewatch-au",
  "forced_noindex": false,
  "site_dir": "site-pages",
  "counts": {
-  "products": 9926,
+  "products": 9995,
   "lenders_raw_rows": 72,
   "lenders_canonical_with_products": 66,
-  "sources": 60,
+  "sources": 61,
   "rba_observations": 57963,
   "changes_rows_90d": 0,
   "categories": 16,
   "categories_indexable": 15,
   "lender_pages": 66,
-  "lender_pages_indexable": 57,
+  "lender_pages_indexable": 58,
   "html_pages": 166,
   "widget_categories": 15,
   "rba_decision_pages": 24,
@@ -72,7 +72,7 @@
    "label": "January 2027",
    "current": true,
    "snapshot_date": "2 Jan 2027",
-   "n_products": 9926
+   "n_products": 9995
   },
   {
    "ym": "2026-12",
@@ -86,7 +86,7 @@
   "version": "0.1",
   "script": "https://clawdbruno.github.io/ratewatch-au/widget.js",
   "script_bytes": 10030,
-  "payload_bytes": 64368,
+  "payload_bytes": 64249,
   "default_category": "variable-owner-occupier",
   "top_n": 10,
   "dedupe": "one row per lender (best rate; official lender row wins ties)",
@@ -115,18 +115,18 @@
     "a": "anz",
     "b": "nab",
     "shared_scenarios": 12,
-    "best_variable_a": 6.39,
+    "best_variable_a": 6.89,
     "best_variable_b": 6.54,
-    "lower": "anz"
+    "lower": "nab"
    },
    {
     "slug": "anz-vs-westpac",
     "a": "anz",
     "b": "westpac",
     "shared_scenarios": 12,
-    "best_variable_a": 6.39,
+    "best_variable_a": 6.89,
     "best_variable_b": 6.49,
-    "lower": "anz"
+    "lower": "westpac"
    },
    {
     "slug": "commonwealth-bank-vs-anz",
@@ -134,8 +134,8 @@
     "b": "anz",
     "shared_scenarios": 12,
     "best_variable_a": 6.59,
-    "best_variable_b": 6.39,
-    "lower": "anz"
+    "best_variable_b": 6.89,
+    "lower": "commonwealth-bank"
    },
    {
     "slug": "commonwealth-bank-vs-nab",
@@ -169,18 +169,18 @@
     "a": "anz",
     "b": "ing",
     "shared_scenarios": 12,
-    "best_variable_a": 6.39,
+    "best_variable_a": 6.89,
     "best_variable_b": 6.49,
-    "lower": "anz"
+    "lower": "ing"
    },
    {
     "slug": "anz-vs-macquarie",
     "a": "anz",
     "b": "macquarie",
     "shared_scenarios": 12,
-    "best_variable_a": 6.39,
+    "best_variable_a": 6.89,
     "best_variable_b": 6.54,
-    "lower": "anz"
+    "lower": "macquarie"
    },
    {
     "slug": "bank-of-queensland-vs-anz",
@@ -188,8 +188,8 @@
     "b": "anz",
     "shared_scenarios": 10,
     "best_variable_a": 6.53,
-    "best_variable_b": 6.39,
-    "lower": "anz"
+    "best_variable_b": 6.89,
+    "lower": "bank-of-queensland"
    },
    {
     "slug": "bank-of-queensland-vs-commonwealth-bank",
@@ -391,35 +391,35 @@
  "categories": [
   {
    "slug": "variable-owner-occupier",
-   "n": 1121,
-   "best_rate": 5.99,
+   "n": 1123,
+   "best_rate": 6.24,
    "indexable": true,
    "snapshot_n": 236
   },
   {
    "slug": "fixed-rate",
-   "n": 1987,
+   "n": 1997,
    "best_rate": 6.14,
    "indexable": true,
    "snapshot_n": 476
   },
   {
    "slug": "fixed-1-year",
-   "n": 343,
+   "n": 346,
    "best_rate": 6.34,
    "indexable": true,
    "snapshot_n": 101
   },
   {
    "slug": "fixed-2-year",
-   "n": 405,
+   "n": 409,
    "best_rate": 6.29,
    "indexable": true,
    "snapshot_n": 91
   },
   {
    "slug": "fixed-3-year",
-   "n": 421,
+   "n": 424,
    "best_rate": 6.14,
    "indexable": true,
    "snapshot_n": 99
@@ -440,57 +440,57 @@
   },
   {
    "slug": "investor-variable",
-   "n": 956,
+   "n": 964,
    "best_rate": 6.49,
    "indexable": true,
    "snapshot_n": 137
   },
   {
    "slug": "investor-fixed-3-year",
-   "n": 362,
+   "n": 366,
    "best_rate": 6.32,
    "indexable": true,
    "snapshot_n": 74
   },
   {
    "slug": "interest-only",
-   "n": 4142,
+   "n": 4179,
    "best_rate": 6.34,
    "indexable": true,
    "snapshot_n": 816
   },
   {
    "slug": "offset",
-   "n": 3719,
+   "n": 3732,
    "best_rate": 6.24,
    "indexable": true,
    "snapshot_n": 547
   },
   {
    "slug": "no-annual-fee",
-   "n": 2674,
-   "best_rate": 5.99,
+   "n": 2746,
+   "best_rate": 6.14,
    "indexable": true,
    "snapshot_n": 207
   },
   {
    "slug": "high-lvr",
-   "n": 3045,
+   "n": 3042,
    "best_rate": 6.29,
    "indexable": true,
    "snapshot_n": 505
   },
   {
    "slug": "big-four-bank-rates",
-   "n": 262,
-   "best_rate": 6.39,
+   "n": 257,
+   "best_rate": 6.44,
    "indexable": true,
    "snapshot_n": 133
   },
   {
    "slug": "green-home-loans",
-   "n": 32,
-   "best_rate": 6.04,
+   "n": 31,
+   "best_rate": 6.34,
    "indexable": false,
    "snapshot_n": 11
   },
@@ -523,7 +523,7 @@
    "slug": "anz",
    "name": "ANZ",
    "kind": "big4",
-   "n": 172,
+   "n": 167,
    "indexable": true,
    "aliases": []
   },
@@ -531,8 +531,8 @@
    "slug": "athena-home-loans",
    "name": "Athena Home Loans",
    "kind": "non_bank",
-   "n": 2,
-   "indexable": false,
+   "n": 82,
+   "indexable": true,
    "aliases": []
   },
   {
@@ -659,7 +659,7 @@
    "slug": "commonwealth-bank",
    "name": "Commonwealth Bank",
    "kind": "big4",
-   "n": 144,
+   "n": 142,
    "indexable": true,
    "aliases": []
   },
@@ -829,7 +829,7 @@
    "slug": "nab",
    "name": "NAB",
    "kind": "big4",
-   "n": 344,
+   "n": 343,
    "indexable": true,
    "aliases": []
   },
@@ -861,7 +861,7 @@
    "slug": "pepper-money",
    "name": "Pepper Money",
    "kind": "non_bank",
-   "n": 1929,
+   "n": 1928,
    "indexable": true,
    "aliases": []
   },
@@ -927,7 +927,7 @@
    "slug": "summerland-bank",
    "name": "Summerland Bank",
    "kind": "bank",
-   "n": 58,
+   "n": 56,
    "indexable": true,
    "aliases": []
   },
@@ -1043,7 +1043,7 @@
   {
    "path": "/",
    "file": "index.html",
-   "title": "Australian mortgage rates: 9,926 loans, 66 lenders",
+   "title": "Australian mortgage rates: 9,995 loans, 66 lenders",
    "title_len": 50,
    "desc_len": 147,
    "gate_indexable": true,
@@ -1483,7 +1483,7 @@
   {
    "path": "/lenders/anz",
    "file": "lenders/anz.html",
-   "title": "ANZ home loan rates from 6.39% | RateWatch AU",
+   "title": "ANZ home loan rates from 6.64% | RateWatch AU",
    "title_len": 45,
    "desc_len": 149,
    "gate_indexable": true,
@@ -1493,11 +1493,11 @@
   {
    "path": "/lenders/athena-home-loans",
    "file": "lenders/athena-home-loans.html",
-   "title": "Athena Home Loans home loan rates from 7.09% | RateWatch AU",
+   "title": "Athena Home Loans home loan rates from 6.74% | RateWatch AU",
    "title_len": 59,
-   "desc_len": 145,
-   "gate_indexable": false,
-   "noindex": true,
+   "desc_len": 146,
+   "gate_indexable": true,
+   "noindex": false,
    "lastmod": "2027-01-02"
   },
   {
@@ -1653,7 +1653,7 @@
   {
    "path": "/lenders/commonwealth-bank",
    "file": "lenders/commonwealth-bank.html",
-   "title": "Commonwealth Bank home loan rates from 6.49% | RateWatch AU",
+   "title": "Commonwealth Bank home loan rates from 6.59% | RateWatch AU",
    "title_len": 59,
    "desc_len": 147,
    "gate_indexable": true,
@@ -1903,7 +1903,7 @@
   {
    "path": "/lenders/pepper-money",
    "file": "lenders/pepper-money.html",
-   "title": "Pepper Money home loan rates from 7.09% | RateWatch AU",
+   "title": "Pepper Money home loan rates from 7.24% | RateWatch AU",
    "title_len": 54,
    "desc_len": 143,
    "gate_indexable": true,
@@ -1983,7 +1983,7 @@
   {
    "path": "/lenders/summerland-bank",
    "file": "lenders/summerland-bank.html",
-   "title": "Summerland Bank home loan rates from 5.99% | RateWatch AU",
+   "title": "Summerland Bank home loan rates from 6.14% | RateWatch AU",
    "title_len": 57,
    "desc_len": 144,
    "gate_indexable": true,
@@ -2123,7 +2123,7 @@
   {
    "path": "/best/variable-owner-occupier",
    "file": "best/variable-owner-occupier.html",
-   "title": "Lowest variable home loan rates: 5.99% | RateWatch AU",
+   "title": "Lowest variable home loan rates: 6.24% | RateWatch AU",
    "title_len": 53,
    "desc_len": 143,
    "gate_indexable": true,
@@ -2233,7 +2233,7 @@
   {
    "path": "/best/no-annual-fee",
    "file": "best/no-annual-fee.html",
-   "title": "Lowest no-annual-fee home loan rates: 5.99% | RateWatch AU",
+   "title": "Lowest no-annual-fee home loan rates: 6.14% | RateWatch AU",
    "title_len": 58,
    "desc_len": 148,
    "gate_indexable": true,
@@ -2253,7 +2253,7 @@
   {
    "path": "/best/big-four-bank-rates",
    "file": "best/big-four-bank-rates.html",
-   "title": "Lowest big four bank home loan rates: 6.39% | RateWatch AU",
+   "title": "Lowest big four bank home loan rates: 6.44% | RateWatch AU",
    "title_len": 58,
    "desc_len": 147,
    "gate_indexable": true,
@@ -2263,7 +2263,7 @@
   {
    "path": "/best/green-home-loans",
    "file": "best/green-home-loans.html",
-   "title": "Lowest green home loan rates: 6.04% | RateWatch AU",
+   "title": "Lowest green home loan rates: 6.34% | RateWatch AU",
    "title_len": 50,
    "desc_len": 148,
    "gate_indexable": false,
@@ -2613,7 +2613,7 @@
   "/best/investor": "/best/investor-variable"
  },
  "sitemap": {
-  "count": 143,
+  "count": 144,
   "urls": [
    "https://clawdbruno.github.io/ratewatch-au/",
    "https://clawdbruno.github.io/ratewatch-au/lenders",
@@ -2658,6 +2658,7 @@
    "https://clawdbruno.github.io/ratewatch-au/lenders/afg-home-loans-alpha",
    "https://clawdbruno.github.io/ratewatch-au/lenders/amp",
    "https://clawdbruno.github.io/ratewatch-au/lenders/anz",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/athena-home-loans",
    "https://clawdbruno.github.io/ratewatch-au/lenders/australian-mutual-bank",
    "https://clawdbruno.github.io/ratewatch-au/lenders/auswide-bank",
    "https://clawdbruno.github.io/ratewatch-au/lenders/bcu-bank",
@@ -2761,7 +2762,7 @@
   ]
  },
  "validation": {
-  "links_checked": 13944,
+  "links_checked": 14074,
   "errors": []
  },
  "warnings": []

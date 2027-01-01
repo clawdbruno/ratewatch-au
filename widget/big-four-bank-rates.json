@@ -4,24 +4,13 @@
  "title": "Lowest big four bank home loan rates",
  "h1": "Big four bank home loan rates",
  "url": "https://clawdbruno.github.io/ratewatch-au/best/big-four-bank-rates",
- "generated_at": "2027-01-01T21:35:16Z",
+ "generated_at": "2027-01-01T22:09:52Z",
  "checked": "2 Jan 2027",
- "total_products": 262,
- "best_rate": 6.39,
+ "total_products": 257,
+ "best_rate": 6.44,
  "rows": [
   {
    "rank": 1,
-   "lender": "ANZ",
-   "lender_slug": "anz",
-   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/anz",
-   "product": "Simplicity PLUS (Owner Occupier, Principal and Interest, max lvr 60%)",
-   "rate": 6.39,
-   "comparison": 6.39,
-   "lvr": "≤60%",
-   "url": "https://clawdbruno.github.io/ratewatch-au/best/big-four-bank-rates"
-  },
-  {
-   "rank": 2,
    "lender": "NAB",
    "lender_slug": "nab",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/nab",
@@ -32,7 +21,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/big-four-bank-rates"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "lender": "Westpac",
    "lender_slug": "westpac",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/westpac",
@@ -43,14 +32,25 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/big-four-bank-rates"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "lender": "Commonwealth Bank",
    "lender_slug": "commonwealth-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/commonwealth-bank",
-   "product": "Fixed Rate with Wealth Package (Owner Occupier, Principal and Interest, max lvr 95%) (1 year)",
-   "rate": 6.49,
-   "comparison": 8.28,
-   "lvr": "≤95%",
+   "product": "Digi Home Loan",
+   "rate": 6.59,
+   "comparison": 6.61,
+   "lvr": "≤60%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/big-four-bank-rates"
+  },
+  {
+   "rank": 4,
+   "lender": "ANZ",
+   "lender_slug": "anz",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/anz",
+   "product": "ANZ Fixed Rate Home Loan (1yr fixed)",
+   "rate": 6.69,
+   "comparison": 7.63,
+   "lvr": "≤80%",
    "url": "https://clawdbruno.github.io/ratewatch-au/best/big-four-bank-rates"
   }
  ],

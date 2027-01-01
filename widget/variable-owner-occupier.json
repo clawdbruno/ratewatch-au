@@ -4,24 +4,13 @@
  "title": "Lowest variable home loan rates",
  "h1": "Lowest variable home loan rates in Australia",
  "url": "https://clawdbruno.github.io/ratewatch-au/best/variable-owner-occupier",
- "generated_at": "2027-01-01T21:35:16Z",
+ "generated_at": "2027-01-01T22:09:52Z",
  "checked": "2 Jan 2027",
- "total_products": 1121,
- "best_rate": 5.99,
+ "total_products": 1123,
+ "best_rate": 6.24,
  "rows": [
   {
    "rank": 1,
-   "lender": "Summerland Bank",
-   "lender_slug": "summerland-bank",
-   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/summerland-bank",
-   "product": "Basic Home Loan Special Offer (LVR < 60%)",
-   "rate": 5.99,
-   "comparison": 6.05,
-   "lvr": "≤60%",
-   "url": "https://clawdbruno.github.io/ratewatch-au/best/variable-owner-occupier"
-  },
-  {
-   "rank": 2,
    "lender": "Horizon Bank",
    "lender_slug": "horizon-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/horizon-bank",
@@ -32,7 +21,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/variable-owner-occupier"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "lender": "Unity Bank",
    "lender_slug": "unity-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/unity-bank",
@@ -43,7 +32,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/variable-owner-occupier"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "lender": "loans.com.au",
    "lender_slug": "loans-com-au",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/loans-com-au",
@@ -54,7 +43,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/variable-owner-occupier"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "lender": "Virgin Money",
    "lender_slug": "virgin-money",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/virgin-money",
@@ -65,13 +54,24 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/variable-owner-occupier"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "lender": "BCU Bank",
    "lender_slug": "bcu-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bcu-bank",
    "product": "OMG Home Loan (online rate)",
    "rate": 6.34,
    "comparison": 6.37,
+   "lvr": "≤60%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/variable-owner-occupier"
+  },
+  {
+   "rank": 6,
+   "lender": "Summerland Bank",
+   "lender_slug": "summerland-bank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/summerland-bank",
+   "product": "Eco Home Loan (Special Offer)",
+   "rate": 6.34,
+   "comparison": 6.4,
    "lvr": "≤60%",
    "url": "https://clawdbruno.github.io/ratewatch-au/best/variable-owner-occupier"
   },
