@@ -1,6 +1,6 @@
 {
  "widget_version": "0.1",
- "generated_at": "2027-01-02T03:35:06Z",
+ "generated_at": "2027-01-02T04:25:52Z",
  "default_category": "variable-owner-occupier",
  "script": "https://clawdbruno.github.io/ratewatch-au/widget.js",
  "categories": [
@@ -9,7 +9,7 @@
    "title": "Lowest variable home loan rates",
    "noun": "variable home loan",
    "best_rate": 6.24,
-   "total_products": 1285,
+   "total_products": 1290,
    "url": "https://clawdbruno.github.io/ratewatch-au/best/variable-owner-occupier",
    "file": "https://clawdbruno.github.io/ratewatch-au/widget/variable-owner-occupier.json"
   },
@@ -72,7 +72,7 @@
    "title": "Lowest investor variable home loan rates",
    "noun": "investor variable home loan",
    "best_rate": 6.44,
-   "total_products": 1103,
+   "total_products": 1108,
    "url": "https://clawdbruno.github.io/ratewatch-au/best/investor-variable",
    "file": "https://clawdbruno.github.io/ratewatch-au/widget/investor-variable.json"
   },
@@ -90,7 +90,7 @@
    "title": "Lowest interest-only home loan rates",
    "noun": "interest-only home loan",
    "best_rate": 6.34,
-   "total_products": 4614,
+   "total_products": 4621,
    "url": "https://clawdbruno.github.io/ratewatch-au/best/interest-only",
    "file": "https://clawdbruno.github.io/ratewatch-au/widget/interest-only.json"
   },
@@ -117,7 +117,7 @@
    "title": "Lowest low-deposit home loan rates",
    "noun": "low-deposit home loan",
    "best_rate": 6.29,
-   "total_products": 3304,
+   "total_products": 3309,
    "url": "https://clawdbruno.github.io/ratewatch-au/best/high-lvr",
    "file": "https://clawdbruno.github.io/ratewatch-au/widget/high-lvr.json"
   },
