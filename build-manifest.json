@@ -1,6 +1,6 @@
 {
- "built_at": "2027-01-02T08:54:04+00:00",
- "built_at_aedt": "2027-01-02T19:54:04+11:00",
+ "built_at": "2027-01-02T09:26:32+00:00",
+ "built_at_aedt": "2027-01-02T20:26:32+11:00",
  "base_url": "https://clawdbruno.github.io",
  "base_path": "/ratewatch-au",
  "forced_noindex": false,
@@ -16,7 +16,7 @@
   "categories_indexable": 15,
   "lender_pages": 67,
   "lender_pages_indexable": 63,
-  "html_pages": 197,
+  "html_pages": 198,
   "widget_categories": 15,
   "rba_decision_pages": 24,
   "rba_decision_pages_indexable": 23,
@@ -1739,6 +1739,16 @@
    "lastmod": "2027-01-02"
   },
   {
+   "path": "/rate-alerts",
+   "file": "rate-alerts.html",
+   "title": "Home loan rate alerts: email when lenders move",
+   "title_len": 46,
+   "desc_len": 165,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-02"
+  },
+  {
    "path": "/lenders/afg-home-loans-alpha",
    "file": "lenders/afg-home-loans-alpha.html",
    "title": "AFG Home Loans - Alpha home loan rates from 6.59%",
@@ -3201,7 +3211,7 @@
   "/best/investor": "/best/investor-variable"
  },
  "sitemap": {
-  "count": 180,
+  "count": 181,
   "urls": [
    "https://clawdbruno.github.io/ratewatch-au/",
    "https://clawdbruno.github.io/ratewatch-au/lenders",
@@ -3243,6 +3253,7 @@
    "https://clawdbruno.github.io/ratewatch-au/api",
    "https://clawdbruno.github.io/ratewatch-au/rate-match",
    "https://clawdbruno.github.io/ratewatch-au/refinance",
+   "https://clawdbruno.github.io/ratewatch-au/rate-alerts",
    "https://clawdbruno.github.io/ratewatch-au/lenders/afg-home-loans-alpha",
    "https://clawdbruno.github.io/ratewatch-au/lenders/amp",
    "https://clawdbruno.github.io/ratewatch-au/lenders/anz",
@@ -3386,8 +3397,11 @@
   ]
  },
  "validation": {
-  "links_checked": 16334,
+  "links_checked": 16552,
   "errors": []
  },
- "warnings": []
+ "warnings": [
+  "description rate-alerts: length 165 outside 140-155",
+  "description length 165: /rate-alerts"
+ ]
 }
