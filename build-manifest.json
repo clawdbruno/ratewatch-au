@@ -1,6 +1,6 @@
 {
- "built_at": "2027-01-02T09:29:11+00:00",
- "built_at_aedt": "2027-01-02T20:29:11+11:00",
+ "built_at": "2027-01-02T09:30:35+00:00",
+ "built_at_aedt": "2027-01-02T20:30:35+11:00",
  "base_url": "https://clawdbruno.github.io",
  "base_path": "/ratewatch-au",
  "forced_noindex": false,
@@ -3597,7 +3597,7 @@
   ]
  },
  "validation": {
-  "links_checked": 17056,
+  "links_checked": 8778,
   "errors": []
  },
  "warnings": [

@@ -4,7 +4,7 @@ Disallow: /ratewatch-au/api/
 Disallow: /ratewatch-au/go/
 Disallow: /ratewatch-au/app
 Disallow: /ratewatch-au/app/
-Disallow: /go/
-Disallow: /app/
+Disallow: https://brunos-mac-studio.tail020f11.ts.net:10000/rates/go/
+Disallow: https://brunos-mac-studio.tail020f11.ts.net:10000/rates/
 
 Sitemap: https://clawdbruno.github.io/ratewatch-au/sitemap.xml
