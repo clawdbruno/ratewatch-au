@@ -1,21 +1,21 @@
 {
- "built_at": "2027-01-01T23:35:16+00:00",
- "built_at_aedt": "2027-01-02T10:35:16+11:00",
+ "built_at": "2027-01-02T00:38:10+00:00",
+ "built_at_aedt": "2027-01-02T11:38:10+11:00",
  "base_url": "https://clawdbruno.github.io",
  "base_path": "/ratewatch-au",
  "forced_noindex": false,
  "site_dir": "site-pages",
  "counts": {
-  "products": 10227,
+  "products": 10248,
   "lenders_raw_rows": 72,
   "lenders_canonical_with_products": 66,
-  "sources": 62,
+  "sources": 63,
   "rba_observations": 57963,
   "changes_rows_90d": 0,
   "categories": 16,
   "categories_indexable": 15,
   "lender_pages": 66,
-  "lender_pages_indexable": 59,
+  "lender_pages_indexable": 60,
   "html_pages": 166,
   "widget_categories": 15,
   "rba_decision_pages": 24,
@@ -72,7 +72,7 @@
    "label": "January 2027",
    "current": true,
    "snapshot_date": "2 Jan 2027",
-   "n_products": 10227
+   "n_products": 10248
   },
   {
    "ym": "2026-12",
@@ -391,84 +391,84 @@
  "categories": [
   {
    "slug": "variable-owner-occupier",
-   "n": 1137,
+   "n": 1141,
    "best_rate": 6.24,
    "indexable": true,
    "snapshot_n": 236
   },
   {
    "slug": "fixed-rate",
-   "n": 2042,
+   "n": 2048,
    "best_rate": 6.14,
    "indexable": true,
    "snapshot_n": 476
   },
   {
    "slug": "fixed-1-year",
-   "n": 355,
+   "n": 356,
    "best_rate": 6.34,
    "indexable": true,
    "snapshot_n": 101
   },
   {
    "slug": "fixed-2-year",
-   "n": 418,
+   "n": 420,
    "best_rate": 6.29,
    "indexable": true,
    "snapshot_n": 91
   },
   {
    "slug": "fixed-3-year",
-   "n": 433,
+   "n": 434,
    "best_rate": 6.14,
    "indexable": true,
    "snapshot_n": 99
   },
   {
    "slug": "fixed-4-year",
-   "n": 285,
+   "n": 286,
    "best_rate": 6.29,
    "indexable": true,
    "snapshot_n": 91
   },
   {
    "slug": "fixed-5-year",
-   "n": 411,
+   "n": 412,
    "best_rate": 6.29,
    "indexable": true,
    "snapshot_n": 94
   },
   {
    "slug": "investor-variable",
-   "n": 977,
+   "n": 979,
    "best_rate": 6.49,
    "indexable": true,
    "snapshot_n": 137
   },
   {
    "slug": "investor-fixed-3-year",
-   "n": 375,
+   "n": 376,
    "best_rate": 6.32,
    "indexable": true,
    "snapshot_n": 74
   },
   {
    "slug": "interest-only",
-   "n": 4294,
+   "n": 4298,
    "best_rate": 6.34,
    "indexable": true,
    "snapshot_n": 816
   },
   {
    "slug": "offset",
-   "n": 3852,
+   "n": 3866,
    "best_rate": 6.24,
    "indexable": true,
    "snapshot_n": 547
   },
   {
    "slug": "no-annual-fee",
-   "n": 2841,
+   "n": 2859,
    "best_rate": 6.14,
    "indexable": true,
    "snapshot_n": 207
@@ -665,10 +665,10 @@
   },
   {
    "slug": "dnister",
-   "name": "Dnister",
-   "kind": "non_bank",
-   "n": 1,
-   "indexable": false,
+   "name": "Dnister Bank",
+   "kind": "credit_union",
+   "n": 22,
+   "indexable": true,
    "aliases": []
   },
   {
@@ -1043,9 +1043,9 @@
   {
    "path": "/",
    "file": "index.html",
-   "title": "Australian mortgage rates: 10,227 loans, 66 lenders",
+   "title": "Australian mortgage rates: 10,248 loans, 66 lenders",
    "title_len": 51,
-   "desc_len": 148,
+   "desc_len": 146,
    "gate_indexable": true,
    "noindex": false,
    "lastmod": "2027-01-02"
@@ -1455,7 +1455,7 @@
    "file": "refinance.html",
    "title": "Refinance calculator: what switching could save",
    "title_len": 47,
-   "desc_len": 147,
+   "desc_len": 151,
    "gate_indexable": true,
    "noindex": false,
    "lastmod": "2027-01-02"
@@ -1663,11 +1663,11 @@
   {
    "path": "/lenders/dnister",
    "file": "lenders/dnister.html",
-   "title": "Dnister home loan rates from 6.72% | RateWatch AU",
-   "title_len": 49,
-   "desc_len": 151,
-   "gate_indexable": false,
-   "noindex": true,
+   "title": "Dnister Bank home loan rates from 6.49% | RateWatch AU",
+   "title_len": 54,
+   "desc_len": 141,
+   "gate_indexable": true,
+   "noindex": false,
    "lastmod": "2027-01-02"
   },
   {
@@ -2613,7 +2613,7 @@
   "/best/investor": "/best/investor-variable"
  },
  "sitemap": {
-  "count": 145,
+  "count": 146,
   "urls": [
    "https://clawdbruno.github.io/ratewatch-au/",
    "https://clawdbruno.github.io/ratewatch-au/lenders",
@@ -2674,6 +2674,7 @@
    "https://clawdbruno.github.io/ratewatch-au/lenders/bendigo-bank",
    "https://clawdbruno.github.io/ratewatch-au/lenders/beyond-bank",
    "https://clawdbruno.github.io/ratewatch-au/lenders/commonwealth-bank",
+   "https://clawdbruno.github.io/ratewatch-au/lenders/dnister",
    "https://clawdbruno.github.io/ratewatch-au/lenders/firefighters-mutual-bank",
    "https://clawdbruno.github.io/ratewatch-au/lenders/first-option-bank",
    "https://clawdbruno.github.io/ratewatch-au/lenders/gateway-bank",
@@ -2763,7 +2764,7 @@
   ]
  },
  "validation": {
-  "links_checked": 14203,
+  "links_checked": 14255,
   "errors": []
  },
  "warnings": []
