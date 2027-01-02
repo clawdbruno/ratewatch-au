@@ -4,9 +4,9 @@
  "title": "Lowest variable home loan rates",
  "h1": "Lowest variable home loan rates in Australia",
  "url": "https://clawdbruno.github.io/ratewatch-au/best/variable-owner-occupier",
- "generated_at": "2027-01-02T01:36:24Z",
+ "generated_at": "2027-01-02T03:35:06Z",
  "checked": "2 Jan 2027",
- "total_products": 1247,
+ "total_products": 1285,
  "best_rate": 6.24,
  "rows": [
   {
@@ -33,6 +33,17 @@
   },
   {
    "rank": 3,
+   "lender": "MoveBank",
+   "lender_slug": "movebank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/movebank",
+   "product": "Everyday Variable Home Loan",
+   "rate": 6.29,
+   "comparison": 6.35,
+   "lvr": "≤80%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/variable-owner-occupier"
+  },
+  {
+   "rank": 4,
    "lender": "loans.com.au",
    "lender_slug": "loans-com-au",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/loans-com-au",
@@ -43,7 +54,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/variable-owner-occupier"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "lender": "Virgin Money",
    "lender_slug": "virgin-money",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/virgin-money",
@@ -54,7 +65,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/variable-owner-occupier"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "lender": "BCU Bank",
    "lender_slug": "bcu-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bcu-bank",
@@ -65,7 +76,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/variable-owner-occupier"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "lender": "Summerland Bank",
    "lender_slug": "summerland-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/summerland-bank",
@@ -76,7 +87,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/variable-owner-occupier"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "lender": "Police Bank",
    "lender_slug": "police-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/police-bank",
@@ -87,7 +98,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/variable-owner-occupier"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "lender": "Gateway Bank",
    "lender_slug": "gateway-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/gateway-bank",
@@ -98,7 +109,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/variable-owner-occupier"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "lender": "Homestar Finance",
    "lender_slug": "homestar-finance",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/homestar-finance",
@@ -106,17 +117,6 @@
    "rate": 6.38,
    "comparison": 6.38,
    "lvr": "≤60%",
-   "url": "https://clawdbruno.github.io/ratewatch-au/best/variable-owner-occupier"
-  },
-  {
-   "rank": 10,
-   "lender": "Bank Australia",
-   "lender_slug": "bank-australia",
-   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bank-australia",
-   "product": "Clean Energy Home Loan (New Build)",
-   "rate": 6.38,
-   "comparison": 6.7,
-   "lvr": "≤90%",
    "url": "https://clawdbruno.github.io/ratewatch-au/best/variable-owner-occupier"
   }
  ],

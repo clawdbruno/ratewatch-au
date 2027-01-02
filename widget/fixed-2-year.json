@@ -4,9 +4,9 @@
  "title": "Lowest 2-year fixed home loan rates",
  "h1": "Lowest 2-year fixed home loan rates in Australia",
  "url": "https://clawdbruno.github.io/ratewatch-au/best/fixed-2-year",
- "generated_at": "2027-01-02T01:36:24Z",
+ "generated_at": "2027-01-02T03:35:06Z",
  "checked": "2 Jan 2027",
- "total_products": 430,
+ "total_products": 446,
  "best_rate": 6.29,
  "rows": [
   {
@@ -22,6 +22,17 @@
   },
   {
    "rank": 2,
+   "lender": "MoveBank",
+   "lender_slug": "movebank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/movebank",
+   "product": "Everyday Fixed Home Loan (2yr fixed)",
+   "rate": 6.34,
+   "comparison": 6.36,
+   "lvr": null,
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/fixed-2-year"
+  },
+  {
+   "rank": 3,
    "lender": "BankVic",
    "lender_slug": "bankvic",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bankvic",
@@ -32,7 +43,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/fixed-2-year"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "lender": "Horizon Bank",
    "lender_slug": "horizon-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/horizon-bank",
@@ -43,7 +54,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/fixed-2-year"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "lender": "The Capricornian",
    "lender_slug": "the-capricornian",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/the-capricornian",
@@ -54,7 +65,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/fixed-2-year"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "lender": "Unity Bank",
    "lender_slug": "unity-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/unity-bank",
@@ -65,7 +76,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/fixed-2-year"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "lender": "Summerland Bank",
    "lender_slug": "summerland-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/summerland-bank",
@@ -76,7 +87,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/fixed-2-year"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "lender": "Police Bank",
    "lender_slug": "police-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/police-bank",
@@ -87,7 +98,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/fixed-2-year"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "lender": "UBank",
    "lender_slug": "ubank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/ubank",
@@ -98,24 +109,13 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/fixed-2-year"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "lender": "Up",
    "lender_slug": "up",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/up",
    "product": "Up Home Fixed Term Loan (2yr fixed)",
    "rate": 6.45,
    "comparison": 6.45,
-   "lvr": null,
-   "url": "https://clawdbruno.github.io/ratewatch-au/best/fixed-2-year"
-  },
-  {
-   "rank": 10,
-   "lender": "Bank Orange",
-   "lender_slug": "bank-orange",
-   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bank-orange",
-   "product": "Premium Fixed Home Loan (2yr fixed)",
-   "rate": 6.45,
-   "comparison": 6.85,
    "lvr": null,
    "url": "https://clawdbruno.github.io/ratewatch-au/best/fixed-2-year"
   }

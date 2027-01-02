@@ -4,9 +4,9 @@
  "title": "Lowest no-annual-fee home loan rates",
  "h1": "Lowest home loan rates with no annual fee",
  "url": "https://clawdbruno.github.io/ratewatch-au/best/no-annual-fee",
- "generated_at": "2027-01-02T01:36:24Z",
+ "generated_at": "2027-01-02T03:35:06Z",
  "checked": "2 Jan 2027",
- "total_products": 3033,
+ "total_products": 3059,
  "best_rate": 6.14,
  "rows": [
   {
@@ -55,6 +55,17 @@
   },
   {
    "rank": 5,
+   "lender": "MoveBank",
+   "lender_slug": "movebank",
+   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/movebank",
+   "product": "Everyday Variable Home Loan",
+   "rate": 6.29,
+   "comparison": 6.35,
+   "lvr": "≤80%",
+   "url": "https://clawdbruno.github.io/ratewatch-au/best/no-annual-fee"
+  },
+  {
+   "rank": 6,
    "lender": "loans.com.au",
    "lender_slug": "loans-com-au",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/loans-com-au",
@@ -65,7 +76,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/no-annual-fee"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "lender": "Virgin Money",
    "lender_slug": "virgin-money",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/virgin-money",
@@ -76,7 +87,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/no-annual-fee"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "lender": "BCU Bank",
    "lender_slug": "bcu-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bcu-bank",
@@ -87,7 +98,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/no-annual-fee"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "lender": "Police Bank",
    "lender_slug": "police-bank",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/police-bank",
@@ -98,7 +109,7 @@
    "url": "https://clawdbruno.github.io/ratewatch-au/best/no-annual-fee"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "lender": "BankVic",
    "lender_slug": "bankvic",
    "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/bankvic",
@@ -106,17 +117,6 @@
    "rate": 6.34,
    "comparison": 6.6,
    "lvr": null,
-   "url": "https://clawdbruno.github.io/ratewatch-au/best/no-annual-fee"
-  },
-  {
-   "rank": 10,
-   "lender": "The Capricornian",
-   "lender_slug": "the-capricornian",
-   "lender_url": "https://clawdbruno.github.io/ratewatch-au/lenders/the-capricornian",
-   "product": "Premium Choice Home Loan (2yr fixed)",
-   "rate": 6.34,
-   "comparison": 7.14,
-   "lvr": "≤80%",
    "url": "https://clawdbruno.github.io/ratewatch-au/best/no-annual-fee"
   }
  ],
