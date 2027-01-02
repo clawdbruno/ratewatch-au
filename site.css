@@ -73,3 +73,23 @@ footer { border-top: 1px solid var(--line); background: #fff; margin-top: 24px; 
   .tool-link { margin-left: 0; }
   .wrap { padding: 16px 14px 36px; }
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0e151d; --surface: #151f2a; --ink: #e7eef6; --muted: #9fb0c0;
+    --line: #263241; --line-strong: #34465a;
+    --accent: #4cc9bd; --accent-soft: #123a36; --warm: #f2a65a; --warm-soft: #3a2a17;
+  }
+  body { background: var(--bg); color: var(--ink); }
+  .topbar { background: rgba(14,21,29,.94); }
+  .brand-mark { background: var(--accent); color: #06131a; }
+  .nav a:hover { background: #1c2836; }
+  .nav a.active { background: #1f2c3a; }
+  .tool-link { color: var(--ink); border-color: var(--line-strong); }
+  .lede, .faq p { color: #d5e0ea; }
+  table.rates th { background: #182430; }
+  .badge { background: var(--accent-soft); color: var(--accent); }
+  .badge.held { background: var(--warm-soft); color: var(--warm); }
+  footer { background: var(--surface); }
+  .skip-link { background: var(--accent); color: #06131a; }
+}
