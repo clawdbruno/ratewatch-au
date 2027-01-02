@@ -6,14 +6,14 @@
 <title>Embed live Australian home loan rates on your site</title>
 <meta name="description" content="Free RateWatch AU rate widget: one script tag shows the lowest Australian home loan rates by category on your broker or property site. Updated hourly.">
 <link rel="canonical" href="https://clawdbruno.github.io/ratewatch-au/widget">
-<meta name="robots" content="noindex,follow">
+
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="RateWatch AU">
 <meta property="og:title" content="Embed live Australian home loan rates on your site">
 <meta property="og:description" content="Free RateWatch AU rate widget: one script tag shows the lowest Australian home loan rates by category on your broker or property site. Updated hourly.">
 <meta property="og:url" content="https://clawdbruno.github.io/ratewatch-au/widget">
 <link rel="stylesheet" href="/ratewatch-au/site.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://clawdbruno.github.io/ratewatch-au/widget#webpage", "name": "Embed live Australian home loan rates on your site", "description": "Free RateWatch AU rate widget: one script tag shows the lowest Australian home loan rates by category on your broker or property site. Updated hourly.", "url": "https://clawdbruno.github.io/ratewatch-au/widget", "dateModified": "2027-01-02T05:35:21Z", "inLanguage": "en-AU", "isPartOf": {"@type": "WebSite", "name": "RateWatch AU", "url": "https://clawdbruno.github.io/ratewatch-au/"}, "publisher": {"@type": "Organization", "name": "RateWatch AU", "url": "https://clawdbruno.github.io/ratewatch-au/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://clawdbruno.github.io/ratewatch-au/"}, {"@type": "ListItem", "position": 2, "name": "Embed widget", "item": "https://clawdbruno.github.io/ratewatch-au/widget"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://clawdbruno.github.io/ratewatch-au/widget#webpage", "name": "Embed live Australian home loan rates on your site", "description": "Free RateWatch AU rate widget: one script tag shows the lowest Australian home loan rates by category on your broker or property site. Updated hourly.", "url": "https://clawdbruno.github.io/ratewatch-au/widget", "dateModified": "2027-01-02T06:39:31Z", "inLanguage": "en-AU", "isPartOf": {"@type": "WebSite", "name": "RateWatch AU", "url": "https://clawdbruno.github.io/ratewatch-au/"}, "publisher": {"@type": "Organization", "name": "RateWatch AU", "url": "https://clawdbruno.github.io/ratewatch-au/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://clawdbruno.github.io/ratewatch-au/"}, {"@type": "ListItem", "position": 2, "name": "Embed widget", "item": "https://clawdbruno.github.io/ratewatch-au/widget"}]}]}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -29,8 +29,9 @@
 <div style="margin:10px 0 6px" data-ratewatch-widget data-category="fixed-3-year" data-count="5" data-theme="light"></div>
 <div style="margin:10px 0 6px" data-ratewatch-widget data-category="variable-owner-occupier" data-count="5" data-theme="light" data-lvr="1"></div>
 <h2>The snippet</h2>
-<pre style="background:#0c1b2a;color:#e8eef3;padding:12px 14px;border-radius:10px;overflow-x:auto;font-size:12.5px">&lt;div data-ratewatch-widget data-category="fixed-3-year" data-count="5"&gt;&lt;/div&gt;
+<pre id="wsnip" style="background:#0c1b2a;color:#e8eef3;padding:12px 14px;border-radius:10px;overflow-x:auto;font-size:12.5px">&lt;div data-ratewatch-widget data-category="fixed-3-year" data-count="5"&gt;&lt;/div&gt;
 &lt;script src="https://clawdbruno.github.io/ratewatch-au/widget.js" async&gt;&lt;/script&gt;</pre>
+<p><button type="button" id="wcopy" class="tool-link" style="margin-left:0;cursor:pointer;background:var(--surface);font:inherit;font-size:13.5px">Copy snippet</button> <span id="wcopyst" class="note" aria-live="polite"></span></p>
 <p class="note">Paste it anywhere in your page HTML. The widget sizes to its container and follows your choice of light, dark or auto theme. It renders inside a shadow root, so your CSS and ours do not collide.</p>
 <h2>Options</h2>
 <div class="table-wrap"><table class="rates" style="min-width:520px"><thead><tr><th>Attribute</th><th>What it does</th></tr></thead><tbody><tr><td><code>data-category</code></td><td>Which table to show (see the list below). Default <code>variable-owner-occupier</code>.</td></tr><tr><td><code>data-count</code></td><td>Rows to show, 1–10. Default 5.</td></tr><tr><td><code>data-theme</code></td><td><code>light</code> (default), <code>dark</code> or <code>auto</code> (follows the visitor's system setting).</td></tr><tr><td><code>data-title</code></td><td>Optional heading override, e.g. <code>Today's lowest 3-year fixed rates</code>.</td></tr><tr><td><code>data-lvr</code></td><td><code>1</code> adds the LVR band column.</td></tr><tr><td><code>data-compare</code></td><td><code>0</code> hides the comparison-rate column.</td></tr></tbody></table></div>
@@ -38,19 +39,19 @@
 <p class="note">Each category is a page on this site; the widget shows the same ranking (best rate first, one row per lender).</p>
 <div class="table-wrap"><table class="rates">
 <thead><tr><th>Category</th><th>Page</th><th>Lowest now</th><th>Products</th></tr></thead><tbody>
-<tr><td><code>variable-owner-occupier</code></td><td><a href="/ratewatch-au/best/variable-owner-occupier">Lowest variable home loan rates in Australia</a></td><td class="num">6.24%</td><td class="num">1290</td></tr>
+<tr><td><code>variable-owner-occupier</code></td><td><a href="/ratewatch-au/best/variable-owner-occupier">Lowest variable home loan rates in Australia</a></td><td class="num">6.24%</td><td class="num">1295</td></tr>
 <tr><td><code>fixed-rate</code></td><td><a href="/ratewatch-au/best/fixed-rate">Lowest fixed home loan rates in Australia</a></td><td class="num">6.14%</td><td class="num">2176</td></tr>
 <tr><td><code>fixed-1-year</code></td><td><a href="/ratewatch-au/best/fixed-1-year">Lowest 1-year fixed home loan rates in Australia</a></td><td class="num">6.34%</td><td class="num">382</td></tr>
 <tr><td><code>fixed-2-year</code></td><td><a href="/ratewatch-au/best/fixed-2-year">Lowest 2-year fixed home loan rates in Australia</a></td><td class="num">6.29%</td><td class="num">446</td></tr>
 <tr><td><code>fixed-3-year</code></td><td><a href="/ratewatch-au/best/fixed-3-year">Lowest 3-year fixed home loan rates in Australia</a></td><td class="num">6.14%</td><td class="num">460</td></tr>
 <tr><td><code>fixed-4-year</code></td><td><a href="/ratewatch-au/best/fixed-4-year">Lowest 4-year fixed home loan rates in Australia</a></td><td class="num">6.29%</td><td class="num">310</td></tr>
 <tr><td><code>fixed-5-year</code></td><td><a href="/ratewatch-au/best/fixed-5-year">Lowest 5-year fixed home loan rates in Australia</a></td><td class="num">6.29%</td><td class="num">438</td></tr>
-<tr><td><code>investor-variable</code></td><td><a href="/ratewatch-au/best/investor-variable">Lowest investor variable home loan rates in Australia</a></td><td class="num">6.44%</td><td class="num">1108</td></tr>
+<tr><td><code>investor-variable</code></td><td><a href="/ratewatch-au/best/investor-variable">Lowest investor variable home loan rates in Australia</a></td><td class="num">6.44%</td><td class="num">1113</td></tr>
 <tr><td><code>investor-fixed-3-year</code></td><td><a href="/ratewatch-au/best/investor-fixed-3-year">Lowest investor 3-year fixed home loan rates in Australia</a></td><td class="num">6.32%</td><td class="num">408</td></tr>
-<tr><td><code>interest-only</code></td><td><a href="/ratewatch-au/best/interest-only">Lowest interest-only home loan rates in Australia</a></td><td class="num">6.34%</td><td class="num">4621</td></tr>
+<tr><td><code>interest-only</code></td><td><a href="/ratewatch-au/best/interest-only">Lowest interest-only home loan rates in Australia</a></td><td class="num">6.34%</td><td class="num">4628</td></tr>
 <tr><td><code>offset</code></td><td><a href="/ratewatch-au/best/offset">Lowest home loan rates with an offset account</a></td><td class="num">6.24%</td><td class="num">4439</td></tr>
 <tr><td><code>no-annual-fee</code></td><td><a href="/ratewatch-au/best/no-annual-fee">Lowest home loan rates with no annual fee</a></td><td class="num">6.14%</td><td class="num">3059</td></tr>
-<tr><td><code>high-lvr</code></td><td><a href="/ratewatch-au/best/high-lvr">Lowest home loan rates for 80%+ LVR (small deposit)</a></td><td class="num">6.29%</td><td class="num">3309</td></tr>
+<tr><td><code>high-lvr</code></td><td><a href="/ratewatch-au/best/high-lvr">Lowest home loan rates for 80%+ LVR (small deposit)</a></td><td class="num">6.29%</td><td class="num">3314</td></tr>
 <tr><td><code>big-four-bank-rates</code></td><td><a href="/ratewatch-au/best/big-four-bank-rates">Big four bank home loan rates</a></td><td class="num">6.44%</td><td class="num">257</td></tr>
 <tr><td><code>first-home-buyer</code></td><td><a href="/ratewatch-au/best/first-home-buyer">First home buyer home loan rates in Australia</a></td><td class="num">6.24%</td><td class="num">196</td></tr>
 </tbody></table></div>
@@ -59,11 +60,12 @@
 <p class="note">Questions about embedding: <a href="/ratewatch-au/api">Data API page</a> (the widget is the free, lighter cousin of the paid API).</p>
 </main>
 <footer><div class="footer-inner">
-  <div class="footer-links"><a href="/ratewatch-au/">Home</a><a href="/ratewatch-au/lenders">All lenders</a><a href="/ratewatch-au/compare">Compare lenders</a><a href="/ratewatch-au/best">Best rates</a><a href="/ratewatch-au/rate-match">Rate match</a><a href="/ratewatch-au/refinance">Refinance</a><a href="/ratewatch-au/rba">RBA cash rate</a><a href="/ratewatch-au/rba/pass-through">RBA pass-through</a><a href="/ratewatch-au/news">Monthly updates</a><a href="/ratewatch-au/changes">Rate changes</a><a href="/ratewatch-au/about">Methodology</a><a href="/ratewatch-au/api">Data API</a><a href="/app/">Rate tool</a></div>
+  <div class="footer-links"><a href="/ratewatch-au/">Home</a><a href="/ratewatch-au/lenders">All lenders</a><a href="/ratewatch-au/compare">Compare lenders</a><a href="/ratewatch-au/best">Best rates</a><a href="/ratewatch-au/rate-match">Rate match</a><a href="/ratewatch-au/refinance">Refinance</a><a href="/ratewatch-au/rba">RBA cash rate</a><a href="/ratewatch-au/rba/pass-through">RBA pass-through</a><a href="/ratewatch-au/news">Monthly updates</a><a href="/ratewatch-au/changes">Rate changes</a><a href="/ratewatch-au/about">Methodology</a><a href="/ratewatch-au/api">Data API</a><a href="/ratewatch-au/widget">Widget</a><a href="/app/">Rate tool</a></div>
   <p>RateWatch AU is not a credit adviser or mortgage broker. We show advertised rates and facts only; we do not recommend a loan and we do not assess whether you qualify.</p>
   <p class="fineprint">RateWatch AU may receive a referral fee if a partner broker assists you, it never changes the rates shown.</p>
-  <p class="fineprint">Rates checked 2 Jan 2027, 4:35 pm AEDT, 11,135 products from 67 lenders, 66 sources, updated hourly, <a href="/ratewatch-au/about">sources and method</a></p>
+  <p class="fineprint">Rates checked 2 Jan 2027, 5:39 pm AEDT, 11,152 products from 67 lenders, 66 sources, updated hourly, <a href="/ratewatch-au/about">sources and method</a></p>
 </div></footer>
 <script src="/ratewatch-au/widget.js" async></script>
+<script>document.getElementById("wcopy").addEventListener("click",function(){var t=document.getElementById("wsnip").innerText;var s=document.getElementById("wcopyst");if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){s.textContent="Copied.";},function(){s.textContent="Select the snippet and copy it.";});}else{s.textContent="Select the snippet and copy it.";}});</script>
 </body>
 </html>

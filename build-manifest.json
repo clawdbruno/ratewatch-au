@@ -1,12 +1,12 @@
 {
- "built_at": "2027-01-02T05:35:21+00:00",
- "built_at_aedt": "2027-01-02T16:35:21+11:00",
+ "built_at": "2027-01-02T06:39:31+00:00",
+ "built_at_aedt": "2027-01-02T17:39:31+11:00",
  "base_url": "https://clawdbruno.github.io",
  "base_path": "/ratewatch-au",
  "forced_noindex": false,
  "site_dir": "site-pages",
  "counts": {
-  "products": 11135,
+  "products": 11152,
   "lenders_raw_rows": 73,
   "lenders_canonical_with_products": 67,
   "sources": 66,
@@ -16,7 +16,7 @@
   "categories_indexable": 15,
   "lender_pages": 67,
   "lender_pages_indexable": 63,
-  "html_pages": 177,
+  "html_pages": 187,
   "widget_categories": 15,
   "rba_decision_pages": 24,
   "rba_decision_pages_indexable": 23,
@@ -24,8 +24,8 @@
   "rba_news_indexable": 4,
   "monthly_pages": 2,
   "tool_pages": 2,
-  "compare_pages": 40,
-  "compare_indexable": 40
+  "compare_pages": 50,
+  "compare_indexable": 50
  },
  "pass_through": {
   "decisions": 24,
@@ -72,7 +72,7 @@
    "label": "January 2027",
    "current": true,
    "snapshot_date": "2 Jan 2027",
-   "n_products": 11135
+   "n_products": 11152
   },
   {
    "ym": "2026-12",
@@ -85,7 +85,7 @@
  "widget": {
   "version": "0.1",
   "script": "https://clawdbruno.github.io/ratewatch-au/widget.js",
-  "script_bytes": 10030,
+  "script_bytes": 9894,
   "payload_bytes": 64129,
   "default_category": "variable-owner-occupier",
   "top_n": 10,
@@ -183,6 +183,24 @@
     "lower": "macquarie"
    },
    {
+    "slug": "bank-of-melbourne-vs-anz",
+    "a": "bank-of-melbourne",
+    "b": "anz",
+    "shared_scenarios": 12,
+    "best_variable_a": 6.57,
+    "best_variable_b": 6.89,
+    "lower": "bank-of-melbourne"
+   },
+   {
+    "slug": "bank-of-melbourne-vs-nab",
+    "a": "bank-of-melbourne",
+    "b": "nab",
+    "shared_scenarios": 12,
+    "best_variable_a": 6.57,
+    "best_variable_b": 6.54,
+    "lower": "nab"
+   },
+   {
     "slug": "bank-of-melbourne-vs-westpac",
     "a": "bank-of-melbourne",
     "b": "westpac",
@@ -210,6 +228,15 @@
     "lower": "bank-of-queensland"
    },
    {
+    "slug": "bankwest-vs-anz",
+    "a": "bankwest",
+    "b": "anz",
+    "shared_scenarios": 12,
+    "best_variable_a": 6.69,
+    "best_variable_b": 6.89,
+    "lower": "bankwest"
+   },
+   {
     "slug": "bankwest-vs-commonwealth-bank",
     "a": "bankwest",
     "b": "commonwealth-bank",
@@ -217,6 +244,15 @@
     "best_variable_a": 6.69,
     "best_variable_b": 6.59,
     "lower": "commonwealth-bank"
+   },
+   {
+    "slug": "bankwest-vs-westpac",
+    "a": "bankwest",
+    "b": "westpac",
+    "shared_scenarios": 12,
+    "best_variable_a": 6.69,
+    "best_variable_b": 6.49,
+    "lower": "westpac"
    },
    {
     "slug": "commonwealth-bank-vs-bendigo-bank",
@@ -255,6 +291,24 @@
     "lower": "ubank"
    },
    {
+    "slug": "hsbc-vs-commonwealth-bank",
+    "a": "hsbc",
+    "b": "commonwealth-bank",
+    "shared_scenarios": 12,
+    "best_variable_a": 6.49,
+    "best_variable_b": 6.59,
+    "lower": "hsbc"
+   },
+   {
+    "slug": "hsbc-vs-westpac",
+    "a": "hsbc",
+    "b": "westpac",
+    "shared_scenarios": 12,
+    "best_variable_a": 6.49,
+    "best_variable_b": 6.49,
+    "lower": null
+   },
+   {
     "slug": "nab-vs-bendigo-bank",
     "a": "nab",
     "b": "bendigo-bank",
@@ -280,6 +334,24 @@
     "best_variable_a": 6.54,
     "best_variable_b": 6.54,
     "lower": null
+   },
+   {
+    "slug": "st-george-vs-anz",
+    "a": "st-george",
+    "b": "anz",
+    "shared_scenarios": 12,
+    "best_variable_a": 6.57,
+    "best_variable_b": 6.89,
+    "lower": "st-george"
+   },
+   {
+    "slug": "st-george-vs-nab",
+    "a": "st-george",
+    "b": "nab",
+    "shared_scenarios": 12,
+    "best_variable_a": 6.57,
+    "best_variable_b": 6.54,
+    "lower": "nab"
    },
    {
     "slug": "st-george-vs-westpac",
@@ -399,6 +471,15 @@
     "lower": "ing"
    },
    {
+    "slug": "me-bank-vs-macquarie",
+    "a": "me-bank",
+    "b": "macquarie",
+    "shared_scenarios": 12,
+    "best_variable_a": 6.54,
+    "best_variable_b": 6.54,
+    "lower": null
+   },
+   {
     "slug": "macquarie-vs-bendigo-bank",
     "a": "macquarie",
     "b": "bendigo-bank",
@@ -462,6 +543,15 @@
     "lower": "virgin-money"
    },
    {
+    "slug": "virgin-money-vs-macquarie",
+    "a": "virgin-money",
+    "b": "macquarie",
+    "shared_scenarios": 12,
+    "best_variable_a": 6.34,
+    "best_variable_b": 6.54,
+    "lower": "virgin-money"
+   },
+   {
     "slug": "loans-com-au-vs-ubank",
     "a": "loans-com-au",
     "b": "ubank",
@@ -481,7 +571,7 @@
  "categories": [
   {
    "slug": "variable-owner-occupier",
-   "n": 1290,
+   "n": 1295,
    "best_rate": 6.24,
    "indexable": true,
    "snapshot_n": 236
@@ -530,7 +620,7 @@
   },
   {
    "slug": "investor-variable",
-   "n": 1108,
+   "n": 1113,
    "best_rate": 6.44,
    "indexable": true,
    "snapshot_n": 137
@@ -544,7 +634,7 @@
   },
   {
    "slug": "interest-only",
-   "n": 4621,
+   "n": 4628,
    "best_rate": 6.34,
    "indexable": true,
    "snapshot_n": 816
@@ -565,7 +655,7 @@
   },
   {
    "slug": "high-lvr",
-   "n": 3309,
+   "n": 3314,
    "best_rate": 6.29,
    "indexable": true,
    "snapshot_n": 505
@@ -685,7 +775,7 @@
    "slug": "bank-sa",
    "name": "Bank SA",
    "kind": "bank",
-   "n": 177,
+   "n": 194,
    "indexable": true,
    "aliases": []
   },
@@ -1141,7 +1231,7 @@
   {
    "path": "/",
    "file": "index.html",
-   "title": "Australian mortgage rates: 11,135 loans, 67 lenders",
+   "title": "Australian mortgage rates: 11,152 loans, 67 lenders",
    "title_len": 51,
    "desc_len": 146,
    "gate_indexable": true,
@@ -1671,7 +1761,7 @@
   {
    "path": "/lenders/bank-sa",
    "file": "lenders/bank-sa.html",
-   "title": "Bank SA home loan rates from 6.64% | RateWatch AU",
+   "title": "Bank SA home loan rates from 6.57% | RateWatch AU",
    "title_len": 49,
    "desc_len": 153,
    "gate_indexable": true,
@@ -2479,6 +2569,26 @@
    "lastmod": "2027-01-02"
   },
   {
+   "path": "/compare/bank-of-melbourne-vs-anz",
+   "file": "compare/bank-of-melbourne-vs-anz.html",
+   "title": "Bank of Melbourne vs ANZ home loan rates | RateWatch AU",
+   "title_len": 55,
+   "desc_len": 149,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-02"
+  },
+  {
+   "path": "/compare/bank-of-melbourne-vs-nab",
+   "file": "compare/bank-of-melbourne-vs-nab.html",
+   "title": "Bank of Melbourne vs NAB home loan rates | RateWatch AU",
+   "title_len": 55,
+   "desc_len": 149,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-02"
+  },
+  {
    "path": "/compare/bank-of-melbourne-vs-westpac",
    "file": "compare/bank-of-melbourne-vs-westpac.html",
    "title": "Bank of Melbourne vs Westpac home loan rates | RateWatch AU",
@@ -2509,11 +2619,31 @@
    "lastmod": "2027-01-02"
   },
   {
+   "path": "/compare/bankwest-vs-anz",
+   "file": "compare/bankwest-vs-anz.html",
+   "title": "Bankwest vs ANZ home loan rates | RateWatch AU",
+   "title_len": 46,
+   "desc_len": 140,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-02"
+  },
+  {
    "path": "/compare/bankwest-vs-commonwealth-bank",
    "file": "compare/bankwest-vs-commonwealth-bank.html",
    "title": "Bankwest vs Commonwealth Bank home loan rates | RateWatch AU",
    "title_len": 60,
    "desc_len": 154,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-02"
+  },
+  {
+   "path": "/compare/bankwest-vs-westpac",
+   "file": "compare/bankwest-vs-westpac.html",
+   "title": "Bankwest vs Westpac home loan rates | RateWatch AU",
+   "title_len": 50,
+   "desc_len": 144,
    "gate_indexable": true,
    "noindex": false,
    "lastmod": "2027-01-02"
@@ -2559,6 +2689,26 @@
    "lastmod": "2027-01-02"
   },
   {
+   "path": "/compare/hsbc-vs-commonwealth-bank",
+   "file": "compare/hsbc-vs-commonwealth-bank.html",
+   "title": "HSBC vs Commonwealth Bank home loan rates | RateWatch AU",
+   "title_len": 56,
+   "desc_len": 150,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-02"
+  },
+  {
+   "path": "/compare/hsbc-vs-westpac",
+   "file": "compare/hsbc-vs-westpac.html",
+   "title": "HSBC vs Westpac home loan rates | RateWatch AU",
+   "title_len": 46,
+   "desc_len": 140,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-02"
+  },
+  {
    "path": "/compare/nab-vs-bendigo-bank",
    "file": "compare/nab-vs-bendigo-bank.html",
    "title": "NAB vs Bendigo Bank home loan rates | RateWatch AU",
@@ -2582,6 +2732,26 @@
    "path": "/compare/nab-vs-macquarie",
    "file": "compare/nab-vs-macquarie.html",
    "title": "NAB vs Macquarie Bank home loan rates | RateWatch AU",
+   "title_len": 52,
+   "desc_len": 146,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-02"
+  },
+  {
+   "path": "/compare/st-george-vs-anz",
+   "file": "compare/st-george-vs-anz.html",
+   "title": "St.George Bank vs ANZ home loan rates | RateWatch AU",
+   "title_len": 52,
+   "desc_len": 146,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-02"
+  },
+  {
+   "path": "/compare/st-george-vs-nab",
+   "file": "compare/st-george-vs-nab.html",
+   "title": "St.George Bank vs NAB home loan rates | RateWatch AU",
    "title_len": 52,
    "desc_len": 146,
    "gate_indexable": true,
@@ -2719,6 +2889,16 @@
    "lastmod": "2027-01-02"
   },
   {
+   "path": "/compare/me-bank-vs-macquarie",
+   "file": "compare/me-bank-vs-macquarie.html",
+   "title": "ME Bank vs Macquarie Bank home loan rates | RateWatch AU",
+   "title_len": 56,
+   "desc_len": 150,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-02"
+  },
+  {
    "path": "/compare/macquarie-vs-bendigo-bank",
    "file": "compare/macquarie-vs-bendigo-bank.html",
    "title": "Macquarie Bank vs Bendigo Bank home loan rates",
@@ -2789,6 +2969,16 @@
    "lastmod": "2027-01-02"
   },
   {
+   "path": "/compare/virgin-money-vs-macquarie",
+   "file": "compare/virgin-money-vs-macquarie.html",
+   "title": "Virgin Money vs Macquarie Bank home loan rates",
+   "title_len": 46,
+   "desc_len": 155,
+   "gate_indexable": true,
+   "noindex": false,
+   "lastmod": "2027-01-02"
+  },
+  {
    "path": "/compare/loans-com-au-vs-ubank",
    "file": "compare/loans-com-au-vs-ubank.html",
    "title": "loans.com.au vs UBank home loan rates | RateWatch AU",
@@ -2804,8 +2994,8 @@
    "title": "Embed live Australian home loan rates on your site",
    "title_len": 50,
    "desc_len": 150,
-   "gate_indexable": false,
-   "noindex": true,
+   "gate_indexable": true,
+   "noindex": false,
    "lastmod": "2027-01-02"
   }
  ],
@@ -2821,7 +3011,7 @@
   "/best/investor": "/best/investor-variable"
  },
  "sitemap": {
-  "count": 159,
+  "count": 170,
   "urls": [
    "https://clawdbruno.github.io/ratewatch-au/",
    "https://clawdbruno.github.io/ratewatch-au/lenders",
@@ -2950,17 +3140,25 @@
    "https://clawdbruno.github.io/ratewatch-au/compare/nab-vs-westpac",
    "https://clawdbruno.github.io/ratewatch-au/compare/anz-vs-ing",
    "https://clawdbruno.github.io/ratewatch-au/compare/anz-vs-macquarie",
+   "https://clawdbruno.github.io/ratewatch-au/compare/bank-of-melbourne-vs-anz",
+   "https://clawdbruno.github.io/ratewatch-au/compare/bank-of-melbourne-vs-nab",
    "https://clawdbruno.github.io/ratewatch-au/compare/bank-of-melbourne-vs-westpac",
    "https://clawdbruno.github.io/ratewatch-au/compare/bank-of-queensland-vs-anz",
    "https://clawdbruno.github.io/ratewatch-au/compare/bank-of-queensland-vs-commonwealth-bank",
+   "https://clawdbruno.github.io/ratewatch-au/compare/bankwest-vs-anz",
    "https://clawdbruno.github.io/ratewatch-au/compare/bankwest-vs-commonwealth-bank",
+   "https://clawdbruno.github.io/ratewatch-au/compare/bankwest-vs-westpac",
    "https://clawdbruno.github.io/ratewatch-au/compare/commonwealth-bank-vs-bendigo-bank",
    "https://clawdbruno.github.io/ratewatch-au/compare/commonwealth-bank-vs-ing",
    "https://clawdbruno.github.io/ratewatch-au/compare/commonwealth-bank-vs-macquarie",
    "https://clawdbruno.github.io/ratewatch-au/compare/commonwealth-bank-vs-ubank",
+   "https://clawdbruno.github.io/ratewatch-au/compare/hsbc-vs-commonwealth-bank",
+   "https://clawdbruno.github.io/ratewatch-au/compare/hsbc-vs-westpac",
    "https://clawdbruno.github.io/ratewatch-au/compare/nab-vs-bendigo-bank",
    "https://clawdbruno.github.io/ratewatch-au/compare/nab-vs-ing",
    "https://clawdbruno.github.io/ratewatch-au/compare/nab-vs-macquarie",
+   "https://clawdbruno.github.io/ratewatch-au/compare/st-george-vs-anz",
+   "https://clawdbruno.github.io/ratewatch-au/compare/st-george-vs-nab",
    "https://clawdbruno.github.io/ratewatch-au/compare/st-george-vs-westpac",
    "https://clawdbruno.github.io/ratewatch-au/compare/westpac-vs-ing",
    "https://clawdbruno.github.io/ratewatch-au/compare/westpac-vs-macquarie",
@@ -2974,6 +3172,7 @@
    "https://clawdbruno.github.io/ratewatch-au/compare/ing-vs-bendigo-bank",
    "https://clawdbruno.github.io/ratewatch-au/compare/ing-vs-ubank",
    "https://clawdbruno.github.io/ratewatch-au/compare/me-bank-vs-ing",
+   "https://clawdbruno.github.io/ratewatch-au/compare/me-bank-vs-macquarie",
    "https://clawdbruno.github.io/ratewatch-au/compare/macquarie-vs-bendigo-bank",
    "https://clawdbruno.github.io/ratewatch-au/compare/macquarie-vs-ing",
    "https://clawdbruno.github.io/ratewatch-au/compare/macquarie-vs-ubank",
@@ -2981,11 +3180,13 @@
    "https://clawdbruno.github.io/ratewatch-au/compare/newcastle-permanent-vs-great-southern-bank",
    "https://clawdbruno.github.io/ratewatch-au/compare/teachers-mutual-bank-vs-australian-mutual-bank",
    "https://clawdbruno.github.io/ratewatch-au/compare/virgin-money-vs-ing",
-   "https://clawdbruno.github.io/ratewatch-au/compare/loans-com-au-vs-ubank"
+   "https://clawdbruno.github.io/ratewatch-au/compare/virgin-money-vs-macquarie",
+   "https://clawdbruno.github.io/ratewatch-au/compare/loans-com-au-vs-ubank",
+   "https://clawdbruno.github.io/ratewatch-au/widget"
   ]
  },
  "validation": {
-  "links_checked": 15194,
+  "links_checked": 15848,
   "errors": []
  },
  "warnings": []

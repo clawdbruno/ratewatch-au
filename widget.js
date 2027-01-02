@@ -34,14 +34,14 @@
     ".rw{--rw-bg:#ffffff;--rw-ink:#0c1b2a;--rw-muted:#5a6b7c;--rw-line:#dfe5eb;--rw-accent:#0b6e69;--rw-head:#f7f9fb;",
     "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;font-size:13px;line-height:1.45;",
     "color:var(--rw-ink);background:var(--rw-bg);border:1px solid var(--rw-line);border-radius:12px;overflow:hidden}",
-    ".rw[data-theme='dark']{--rw-bg:#13212e;--rw-ink:#e9eff5;--rw-muted:#9fb0c0;--rw-line:#27394a;--rw-accent:#5fd3c7;--rw-head:#182a39}",
-    "@media (prefers-color-scheme:dark){.rw[data-theme='auto']{--rw-bg:#13212e;--rw-ink:#e9eff5;--rw-muted:#9fb0c0;--rw-line:#27394a;--rw-accent:#5fd3c7;--rw-head:#182a39}}",
+    ".rw[data-theme='dark']{--rw-bg:#151f2a;--rw-ink:#e7eef6;--rw-muted:#9fb0c0;--rw-line:#263241;--rw-accent:#4cc9bd;--rw-head:#1a2733}",
+    "@media (prefers-color-scheme:dark){.rw[data-theme='auto']{--rw-bg:#151f2a;--rw-ink:#e7eef6;--rw-muted:#9fb0c0;--rw-line:#263241;--rw-accent:#4cc9bd;--rw-head:#1a2733}}",
     ".rw-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:11px 14px 9px;border-bottom:1px solid var(--rw-line)}",
     ".rw-title{font-family:ui-serif,Georgia,'Times New Roman',serif;font-size:17px;letter-spacing:-.01em;margin:0}",
-    ".rw-live{font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--rw-accent);white-space:nowrap}",
+    ".rw-live{font-size:11px;color:var(--rw-accent);white-space:nowrap}",
     ".rw-scroll{overflow-x:auto}",
     "table{width:100%;border-collapse:collapse;font-size:13px}",
-    "th{background:var(--rw-head);text-align:left;padding:6px 10px;font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:var(--rw-muted);font-weight:600;white-space:nowrap}",
+    "th{background:var(--rw-head);text-align:left;padding:6px 10px;font-size:11px;color:var(--rw-muted);font-weight:600;white-space:nowrap}",
     "td{padding:7px 10px;border-top:1px solid var(--rw-line);vertical-align:top}",
     "tr:first-child td{border-top:0}",
     "td.r{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}",
@@ -117,7 +117,7 @@
 
     var head = el("div", "rw-head");
     head.appendChild(el("h3", "rw-title", cfg.title || data.title));
-    head.appendChild(el("span", "rw-live", "Live \u00b7 updated hourly"));
+    head.appendChild(el("span", "rw-live", "Updated hourly"));
     box.appendChild(head);
 
     var rows = (data.rows || []).slice(0, cfg.count);
@@ -156,8 +156,8 @@
     foot.appendChild(el("span", null, "Rates from "));
     var a = el("a", "rw-more", "RateWatch AU"); a.href = data.url; a.rel = "noopener";
     foot.appendChild(a);
-    foot.appendChild(el("span", null, " \u00b7 " + data.total_products + " products tracked \u00b7 checked " + data.checked + " \u00b7 "));
-    var all = el("a", null, "See all " + data.total_products + " \u2192"); all.href = data.url; all.rel = "noopener";
+    foot.appendChild(el("span", null, ", " + data.total_products + " products tracked, checked " + data.checked + ", "));
+    var all = el("a", null, "See all " + data.total_products); all.href = data.url; all.rel = "noopener";
     foot.appendChild(all);
     foot.appendChild(el("div", "rw-fine", "Comparison rates are examples only. RateWatch AU is not a credit adviser or mortgage broker; rates are facts, not a recommendation."));
     box.appendChild(foot);
